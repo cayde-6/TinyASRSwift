@@ -2,19 +2,23 @@
 
 [![CI](https://github.com/cayde-6/TinyASRSwift/actions/workflows/ci.yml/badge.svg)](https://github.com/cayde-6/TinyASRSwift/actions/workflows/ci.yml)
 
-Independent Swift wrapper for [Telegram's TinyASR](https://huggingface.co/TelegramMessenger/TinyASR): fully local speech recognition on iOS and macOS.
+Native Swift speech recognition for **iOS 15+ and macOS 12+**, powered by
+[Telegram's TinyASR](https://huggingface.co/TelegramMessenger/TinyASR) by
+[Dmitro Karaush](https://github.com/dkaraush/tinyasr).
 
-TinyASR is developed by [Dmitro Karaush](https://github.com/dkaraush/tinyasr). This Swift package provides RAII-managed native models and recognizers, typed word timestamps and streaming events, and incremental file conversion using AVFoundation. No server or API key is required. Model files are not bundled; download the language packs your app needs.
+**Use TinyASR directly inside your iPhone, iPad or Mac app.** Add the Swift
+package, supply two local model files, and call Swift APIs. The inference
+engine is precompiled in an XCFramework; your app does not need Python,
+shell scripts, a Rust toolchain, a server or an API key. Recognition runs
+offline once the model files are available.
 
-## Requirements
-
-- iOS 15+ or macOS 12+, with Xcode 15+ (Swift 5.9).
-- Native static XCFramework (device arm64, simulator arm64/x86_64, macOS arm64/x86_64).
-- A decompressed TinyASR language pack and Silero VAD model.
+The package supports file and streaming recognition, typed events and word
+timestamps. Android developers can use the companion
+[TinyASRAndroid](https://github.com/cayde-6/TinyASRAndroid) library.
 
 ## Quick Start
 
-### 1. Install the Swift package
+### 1. Add TinyASR to your app
 
 In Xcode, choose **File → Add Package Dependencies…**, enter
 `https://github.com/cayde-6/TinyASRSwift.git`, select version **0.1.0**
@@ -32,69 +36,40 @@ your existing `Package.swift`:
 .product(name: "TinyASR", package: "TinyASRSwift")
 ```
 
-The library is distributed with its native runtime. It does **not** bundle or
-automatically download the model weights. Adding the package in Xcode does not
-put this repository's helper scripts into your app project.
+The XCFramework already contains native code for iOS device (arm64), iOS
+Simulator (arm64 and x86_64) and macOS (arm64 and x86_64). Use Xcode 15+
+(Swift 5.9) or a newer toolchain. No native engine build is required.
 
-### 2. Download the model files
+### 2. Provide two local model files
 
-Open Terminal on your Mac. Make a separate checkout of the published release
-outside your app's repository so you can use its exact download helper:
+The model weights are not part of the Swift package. For English, Russian
+and Ukrainian, obtain these two files from the pinned upstream revision:
 
-```sh
-git clone --branch v0.1.0 --depth 1 https://github.com/cayde-6/TinyASRSwift.git TinyASRSwift-quickstart
-cd TinyASRSwift-quickstart
-git rev-parse HEAD
-# Expected: f85bf5ba860e70cf0ba51b54688661e005a03873
+| Download | Decompressed file used by your app |
+|---|---|
+| [Language pack (.gz)](https://huggingface.co/TelegramMessenger/TinyASR/resolve/0b8ad96c026b90e3d47e20fa2b3d7b0c87a68239/models/en-ru-uk.tzf.gz) | `en-ru-uk.tzf` |
+| [Silero VAD (.gz)](https://huggingface.co/TelegramMessenger/TinyASR/resolve/0b8ad96c026b90e3d47e20fa2b3d7b0c87a68239/models/silero_vad.onnx.gz) | `silero_vad.onnx` |
 
-./Scripts/download-models.sh en-ru-uk
-ls -lh Models/en-ru-uk.tzf Models/silero_vad.onnx
-```
+Download and decompress them on your development Mac (Archive Utility can
+open gzip files), or use the
+[optional developer download helper](#prepare-model-files-on-your-mac).
+You can then bundle them in Xcode as shown in the next step.
 
-The [tagged helper](https://github.com/cayde-6/TinyASRSwift/blob/v0.1.0/Scripts/download-models.sh)
-downloads two gzip-compressed files from the
-[pinned TinyASR model revision](https://huggingface.co/TelegramMessenger/TinyASR/tree/0b8ad96c026b90e3d47e20fa2b3d7b0c87a68239/models)
-and decompresses them into the checkout:
+If you prefer downloading models at runtime instead of bundling them, your
+app must own the download, integrity validation, decompression, updates and
+storage (for example, in Application Support). Pass URLs of the fully
+downloaded and decompressed local files to `Model(asrURL:vadURL:threads:)`;
+the package provides no runtime downloader. Never pass the HTTPS model URLs
+or the compressed `.gz` files directly to the native model initializer.
 
-- `Models/en-ru-uk.tzf` — recognition weights for English, Russian and Ukrainian.
-- `Models/silero_vad.onnx` — voice activity detection weights, required by the recognizer.
+Pass the explicit recognition language (`en`, `ru` or `uk` for this
+pack). Other [language packs](https://huggingface.co/TelegramMessenger/TinyASR/tree/0b8ad96c026b90e3d47e20fa2b3d7b0c87a68239/models)
+are available; for example, `bg-sr-hr-bs-sl-mk` includes Serbian (`sr` for
+Cyrillic and `sr_latn` for Latin). Inspect `model.languages` for the exact
+codes supported by the selected pack. Automatic language identification is
+not included.
 
-You can verify the downloaded, **decompressed** files against the SHA-256
-values of this exact pinned revision:
-
-```sh
-shasum -a 256 Models/en-ru-uk.tzf Models/silero_vad.onnx
-# 78ab8bfdf294829dcc804ec9403283bb9ce4e69483ea59812c49ea5934b7ee69  Models/en-ru-uk.tzf
-# f6f4407b41e05e277e7f5cfd9b9ae957b1dfe763c6076a934734c0b448e09b31  Models/silero_vad.onnx
-```
-
-To download a different language pack, change the helper argument (for example,
-`./Scripts/download-models.sh bg-sr-hr-bs-sl-mk` for the South Slavic pack).
-Pass the explicit language code to each recognition session: `en`, `ru`,
-`uk`, `sr` (Cyrillic) or `sr_latn` (Latin), as appropriate. Inspect
-`model.languages` for the exact codes supported by your chosen pack.
-Automatic language identification is not included.
-
-### 3. Smoke-test offline recognition on macOS
-
-From the same tagged checkout, generate a short recording using macOS text to
-speech and transcribe it:
-
-```sh
-say -v Samantha -o hello-en.aiff "Hello world. This is a local speech recognition test."
-swift run -c release tinyasr-transcribe Models/en-ru-uk.tzf Models/silero_vad.onnx en hello-en.aiff
-
-say -v Milena -o hello-ru.aiff "Привет, мир. Это проверка распознавания речи."
-swift run -c release tinyasr-transcribe Models/en-ru-uk.tzf Models/silero_vad.onnx ru hello-ru.aiff
-```
-
-Expect English and Russian transcripts, respectively (punctuation or individual
-words can differ). If a voice is unavailable, list installed voices with
-`say -v '?'`, install the relevant macOS system voice, or replace the input
-with your own local speech recording in the selected language. No network
-call is made during recognition once the model files and runtime are present.
-
-### 4. Bundle the models in an Xcode app and transcribe a recording
+### 3. Bundle the models and call Swift
 
 Drag both decompressed model files into your Xcode **app project** (not the
 Swift package), copy them into the project when prompted, and select your app
@@ -157,13 +132,6 @@ For repeated recognition, retain and reuse the loaded `Model` instead of
 initializing it for every recording. Model loading and inference are blocking;
 keep them off the UI thread.
 
-If you prefer downloading models at runtime instead of bundling them, your
-app must own the download, integrity validation, decompression, updates and
-storage (for example, in Application Support). Pass URLs of the fully
-downloaded and decompressed local files to `Model(asrURL:vadURL:threads:)`;
-the package provides no runtime downloader. Never pass the HTTPS model URLs
-or the compressed `.gz` files directly to the native model initializer.
-
 File decoding uses AVAudioFile and AVAudioConverter to feed bounded mono 16 kHz
 PCM chunks. Memory required by returned words grows with the transcript.
 The library does not transmit audio.
@@ -187,13 +155,73 @@ let finalEvents = try session.finish()
 
 The caller owns microphone permissions and audio capture; the library is UI-independent. Models hold their native allocation while any associated recognizer exists, and recognizers serialize their native calls. Each recognizer accepts exactly one language per recognition. Do not reuse one recognizer after `finish()`.
 
-## macOS CLI
+## Validation
+
+- Native API version 10; macOS arm64, iOS arm64 and iOS simulator builds are supported by the prebuilt slices.
+- Nine tests passed on Apple Silicon macOS and an iOS simulator, including actual file transcription (English, Russian) and English streaming. A shared South Slavic phrase generated with a Croatian TTS voice was recognized in Serbian Latin and Cyrillic. Both generic iOS device and simulator builds passed; no physical iPhone inference or Intel execution has been tested. These are functional smoke tests, not independent accuracy benchmarks.
+- A separate SwiftPM consumer resolved the published 0.1.0 release and ran the Quick Start function with actual macOS app-bundle resources, transcribing English and Russian.
+- The Rust library and headers are pinned to [upstream c2e03f2](https://github.com/dkaraush/tinyasr/commit/c2e03f26442ab2e4b9e14c3919a85eede2f86d84).
+
+## Developer tools (optional)
+
+These commands run on a developer's Mac, not inside an iOS or macOS app.
+They prepare model files, exercise the test CLI, benchmark the library, or
+rebuild the native engine. They are not required for application inference.
+
+### Prepare model files on your Mac
+
+Open Terminal on your Mac. Make a separate checkout of the published release
+outside your app's repository so you can use its exact download helper:
+
+```sh
+git clone --branch v0.1.0 --depth 1 https://github.com/cayde-6/TinyASRSwift.git TinyASRSwift-quickstart
+cd TinyASRSwift-quickstart
+git rev-parse HEAD
+# Expected: f85bf5ba860e70cf0ba51b54688661e005a03873
+
+./Scripts/download-models.sh en-ru-uk
+ls -lh Models/en-ru-uk.tzf Models/silero_vad.onnx
+```
+
+The [tagged helper](https://github.com/cayde-6/TinyASRSwift/blob/v0.1.0/Scripts/download-models.sh)
+downloads and decompresses the two pinned files into `Models/`. Verify
+the **decompressed** files against the SHA-256 values for this model revision:
+
+```sh
+shasum -a 256 Models/en-ru-uk.tzf Models/silero_vad.onnx
+# 78ab8bfdf294829dcc804ec9403283bb9ce4e69483ea59812c49ea5934b7ee69  Models/en-ru-uk.tzf
+# f6f4407b41e05e277e7f5cfd9b9ae957b1dfe763c6076a934734c0b448e09b31  Models/silero_vad.onnx
+```
+
+For a different language pack, change the helper argument (for example,
+`./Scripts/download-models.sh bg-sr-hr-bs-sl-mk` for the South Slavic pack).
+
+### Smoke-test offline recognition on macOS
+
+From the same tagged checkout, generate a short recording using macOS text to
+speech and transcribe it:
+
+```sh
+say -v Samantha -o hello-en.aiff "Hello world. This is a local speech recognition test."
+swift run -c release tinyasr-transcribe Models/en-ru-uk.tzf Models/silero_vad.onnx en hello-en.aiff
+
+say -v Milena -o hello-ru.aiff "Привет, мир. Это проверка распознавания речи."
+swift run -c release tinyasr-transcribe Models/en-ru-uk.tzf Models/silero_vad.onnx ru hello-ru.aiff
+```
+
+Expect English and Russian transcripts, respectively (punctuation or individual
+words can differ). If a voice is unavailable, list installed voices with
+`say -v '?'`, install the relevant macOS system voice, or replace the input
+with your own local speech recording in the selected language. No network
+call is made during recognition once the model files and runtime are present.
+
+For an existing recording:
 
 ```sh
 swift run -c release tinyasr-transcribe Models/en-ru-uk.tzf Models/silero_vad.onnx en recording.wav
 ```
 
-## Performance benchmark
+### Performance benchmark
 
 The benchmark executable and fixture generator are on the current `main` branch (not in the `v0.1.0` release tag). From a checkout of `main`, measure the Swift wrapper and bundled native TinyASR runtime in a Release build on macOS:
 
@@ -207,7 +235,7 @@ A local Apple M1 Pro run (35.1 s of synthetic English speech, four threads, five
 
 The benchmark reports initialization, file and streaming recognition latency, real-time factors, streaming chunk latency, and peak process resident memory as JSON. See [methodology, measurements and limitations](Benchmarks/README.md).
 
-## Build from source
+### Rebuild the native library from source
 
 The XCFramework contains the pinned upstream runtime (no additional Rust dependencies). To rebuild on macOS, install Xcode and Rust via [rustup](https://rustup.rs), then:
 
@@ -217,12 +245,6 @@ swift test
 ```
 
 Enable model-backed tests by setting `TINYASR_TEST_MODELS` to the absolute path of your unpacked models directory and optionally `TINYASR_TEST_AUDIO` to an English recording beginning with "Hello", and `TINYASR_TEST_PCM` to a 16 kHz mono WAV with that same opening. See [upstream model card](https://huggingface.co/TelegramMessenger/TinyASR) for the full accuracy benchmark.
-
-## Validation
-
-- Native API version 10; macOS arm64, iOS arm64 and iOS simulator builds are supported by the prebuilt slices.
-- Nine tests passed on Apple Silicon macOS and an iOS simulator, including actual file transcription (English, Russian) and English streaming. A shared South Slavic phrase generated with a Croatian TTS voice was recognized in Serbian Latin and Cyrillic. Both generic iOS device and simulator builds passed; no physical iPhone inference or Intel execution has been tested. These are functional smoke tests, not independent accuracy benchmarks.
-- The Rust library and headers are pinned to [upstream c2e03f2](https://github.com/dkaraush/tinyasr/commit/c2e03f26442ab2e4b9e14c3919a85eede2f86d84).
 
 ## License
 
