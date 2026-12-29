@@ -14,5 +14,7 @@ jobs:
         run: ./Scripts/download-models.sh en-ru-uk
       - name: Test native inference
         run: TINYASR_TEST_MODELS="$PWD/Models" swift test
+      - name: Build Release benchmark executable
+        run: swift build -c release --product tinyasr-benchmark
       - name: Build iOS simulator library
         run: xcodebuild -scheme TinyASR -destination 'generic/platform=iOS Simulator' CODE_SIGNING_ALLOWED=NO build

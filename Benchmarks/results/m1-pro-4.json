@@ -1,0 +1,147 @@
+{
+  "beamWidth" : 4,
+  "chunkMilliseconds" : 200,
+  "durationSeconds" : 35.1040625,
+  "fileRuns" : [
+    {
+      "elapsedSeconds" : 0.596511125,
+      "realTimeFactor" : 0.01699265220371574,
+      "wordCount" : 98
+    },
+    {
+      "elapsedSeconds" : 0.544583833,
+      "realTimeFactor" : 0.015513413383422504,
+      "wordCount" : 98
+    },
+    {
+      "elapsedSeconds" : 0.578554875,
+      "realTimeFactor" : 0.016481137332751732,
+      "wordCount" : 98
+    },
+    {
+      "elapsedSeconds" : 0.524936625,
+      "realTimeFactor" : 0.01495372864607907,
+      "wordCount" : 98
+    },
+    {
+      "elapsedSeconds" : 0.788303667,
+      "realTimeFactor" : 0.022456194834999513,
+      "wordCount" : 98
+    }
+  ],
+  "fileSummarySeconds" : {
+    "max" : 0.788303667,
+    "median" : 0.578554875,
+    "min" : 0.524936625,
+    "p95" : 0.788303667
+  },
+  "language" : "en",
+  "logicalProcessorCount" : 10,
+  "modelLoadSeconds" : [
+    0.117786625,
+    0.11722525,
+    0.121465375,
+    0.115451458,
+    0.118061459
+  ],
+  "modelLoadSummarySeconds" : {
+    "max" : 0.121465375,
+    "median" : 0.117786625,
+    "min" : 0.115451458,
+    "p95" : 0.121465375
+  },
+  "nativeVersion" : 10,
+  "operatingSystem" : "Version 27.3.1 (Build 26C91)",
+  "peakResidentBytes" : 337084416,
+  "physicalMemoryBytes" : 34359738368,
+  "streamingRuns" : [
+    {
+      "finalizeMilliseconds" : 119.530333,
+      "firstCommitInputSeconds" : 5.4,
+      "pushCount" : 176,
+      "pushLatencyMilliseconds" : {
+        "max" : 218.483416,
+        "median" : 51.366417,
+        "min" : 0.26687500000000003,
+        "p95" : 131.33183400000001
+      },
+      "run" : {
+        "elapsedSeconds" : 8.702089625,
+        "realTimeFactor" : 0.2478940898934418,
+        "wordCount" : 97
+      }
+    },
+    {
+      "finalizeMilliseconds" : 104.126041,
+      "firstCommitInputSeconds" : 5.4,
+      "pushCount" : 176,
+      "pushLatencyMilliseconds" : {
+        "max" : 134.34562499999998,
+        "median" : 49.2960205,
+        "min" : 0.264625,
+        "p95" : 115.824917
+      },
+      "run" : {
+        "elapsedSeconds" : 8.528041458,
+        "realTimeFactor" : 0.2429360265069036,
+        "wordCount" : 98
+      }
+    },
+    {
+      "finalizeMilliseconds" : 108.33066600000001,
+      "firstCommitInputSeconds" : 5.4,
+      "pushCount" : 176,
+      "pushLatencyMilliseconds" : {
+        "max" : 173.23445900000002,
+        "median" : 53.447521,
+        "min" : 0.27712499999999995,
+        "p95" : 120.247833
+      },
+      "run" : {
+        "elapsedSeconds" : 8.663596291,
+        "realTimeFactor" : 0.24679754062653003,
+        "wordCount" : 98
+      }
+    },
+    {
+      "finalizeMilliseconds" : 187.166,
+      "firstCommitInputSeconds" : 5.4,
+      "pushCount" : 176,
+      "pushLatencyMilliseconds" : {
+        "max" : 169.17475000000002,
+        "median" : 52.13877050000001,
+        "min" : 0.264083,
+        "p95" : 117.853
+      },
+      "run" : {
+        "elapsedSeconds" : 8.452281625,
+        "realTimeFactor" : 0.2407778764922151,
+        "wordCount" : 98
+      }
+    },
+    {
+      "finalizeMilliseconds" : 105.87804200000001,
+      "firstCommitInputSeconds" : 5.4,
+      "pushCount" : 176,
+      "pushLatencyMilliseconds" : {
+        "max" : 184.835834,
+        "median" : 53.040437499999996,
+        "min" : 0.27329200000000003,
+        "p95" : 116.10974999999999
+      },
+      "run" : {
+        "elapsedSeconds" : 9.087017667,
+        "realTimeFactor" : 0.25885943163985653,
+        "wordCount" : 98
+      }
+    }
+  ],
+  "streamingSummarySeconds" : {
+    "max" : 9.087017667,
+    "median" : 8.663596291,
+    "min" : 8.452281625,
+    "p95" : 9.087017667
+  },
+  "threads" : 4,
+  "warmupsPerMode" : 1
+}

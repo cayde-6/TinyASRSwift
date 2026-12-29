@@ -72,6 +72,20 @@ The caller owns microphone permissions and audio capture; the library is UI-inde
 swift run -c release tinyasr-transcribe Models/en-ru-uk.tzf Models/silero_vad.onnx en recording.wav
 ```
 
+## Performance benchmark
+
+Measure the Swift wrapper and bundled native TinyASR runtime in a Release build on macOS:
+
+```sh
+./Scripts/download-models.sh en-ru-uk
+./Scripts/make-benchmark-fixture.sh
+swift run -c release tinyasr-benchmark Models/en-ru-uk.tzf Models/silero_vad.onnx en .build/benchmark/english.wav 4 5 200
+```
+
+A local Apple M1 Pro run (35.1 s of synthetic English speech, four threads, five measured samples) produced a median file transcription time of **0.579 s (60.7× real-time)** and an offline-fed streaming time of **8.664 s (4.05×)**. These are illustrative host-specific measurements, not accuracy or physical-device results.
+
+The benchmark reports initialization, file and streaming recognition latency, real-time factors, streaming chunk latency, and peak process resident memory as JSON. See [methodology, measurements and limitations](Benchmarks/README.md).
+
 ## Build from source
 
 The XCFramework contains the pinned upstream runtime (no additional Rust dependencies). To rebuild on macOS, install Xcode and Rust via [rustup](https://rustup.rs), then:

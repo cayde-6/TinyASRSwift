@@ -7,6 +7,7 @@ let package = Package(
     products: [
         .library(name: "TinyASR", targets: ["TinyASR"]),
         .executable(name: "tinyasr-transcribe", targets: ["TinyASRCLI"]),
+        .executable(name: "tinyasr-benchmark", targets: ["TinyASRBenchmark"]),
     ],
     targets: [
         .binaryTarget(name: "CTinyASR", path: "Vendor/CTinyASR.xcframework"),
@@ -14,6 +15,7 @@ let package = Package(
             .linkedFramework("Security"), .linkedLibrary("iconv"),
         ]),
         .executableTarget(name: "TinyASRCLI", dependencies: ["TinyASR"]),
+        .executableTarget(name: "TinyASRBenchmark", dependencies: ["TinyASR"]),
         .testTarget(name: "TinyASRTests", dependencies: ["TinyASR"]),
     ]
 )
