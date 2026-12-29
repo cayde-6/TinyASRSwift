@@ -1,0 +1,19 @@
+// swift-tools-version: 5.9
+import PackageDescription
+
+let package = Package(
+    name: "TinyASRSwift",
+    platforms: [.iOS(.v15), .macOS(.v12)],
+    products: [
+        .library(name: "TinyASR", targets: ["TinyASR"]),
+        .executable(name: "tinyasr-transcribe", targets: ["TinyASRCLI"]),
+    ],
+    targets: [
+        .binaryTarget(name: "CTinyASR", path: "Vendor/CTinyASR.xcframework"),
+        .target(name: "TinyASR", dependencies: ["CTinyASR"], linkerSettings: [
+            .linkedFramework("Security"), .linkedLibrary("iconv"),
+        ]),
+        .executableTarget(name: "TinyASRCLI", dependencies: ["TinyASR"]),
+        .testTarget(name: "TinyASRTests", dependencies: ["TinyASR"]),
+    ]
+)
