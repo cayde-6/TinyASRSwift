@@ -93,3 +93,5 @@ Same fixtures, Whisper beam 4 / best-of 4, temperature fallback disabled, TinyAS
 For a separate follow-up using the same six synthetic mixed-language clips with and without TinyASR context hints, see [Context biasing: paired mixed-language diagnostic](CONTEXT_BIAS.md).
 
 Raw machine-readable outputs: [Matched decoding](results/matched-beam4.json), [Whisper default control](results/whisper-default.json), [Synthetic target hit details](results/synthetic-targets.json). Source test manifest and reference audio hashes included per record. To regenerate the diagnostic hit report, run `python3 Benchmarks/Comparison/diagnostics.py Benchmarks/Comparison/results/matched-beam4.json Benchmarks/Comparison/results/whisper-default.json` (for new runs, choose distinct report filenames). Model weights, datasets and source audio files are not shipped.
+
+For a larger follow-up on real telephone-channel speech (180 public RESON test utterances, 32m28s, 5 recognizers), see [Russian telephone-channel ASR comparison](TELEPHONE.md). These are segmented excerpts, not full calls.

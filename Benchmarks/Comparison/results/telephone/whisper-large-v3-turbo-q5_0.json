@@ -1,0 +1,4065 @@
+{
+  "dataset_revision": "21301635963415883d3868fd88b26d1df19881e9",
+  "metadata": {
+    "general_quietly": {
+      "rows": 4481,
+      "sha256": "b4b49c431b6c53f736e6a50ebfbd77b37098635ca3ffec8ebd0bca3c8c026352"
+    },
+    "general_noisily": {
+      "rows": 4640,
+      "sha256": "50a283173cc57ef6cd089619f0c014b088d2c9967cbcfdd6b0723e4aabf57428"
+    }
+  },
+  "seed": "20261230",
+  "host": "macOS-27.3.1-arm64-arm-64bit-Mach-O",
+  "engine": "whisper",
+  "records": [
+    {
+      "key": "15f844a763c8279a2d43",
+      "condition": "general_quietly",
+      "seconds": 10.344375,
+      "audio_sha256": "525db9a61e69bc122e7328fa688e9d64ae8a5c756bad46506739364aa2388842",
+      "pcm_sha256": "55d888b72396b2a0106b5191c9d39f2914bafd1ec2ae3723dd2396c8a529d178",
+      "wall_seconds": 1.7553254580125213,
+      "spoken": {
+        "words": 10,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 10,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "b42ca6f70deefd304d30",
+      "condition": "general_quietly",
+      "seconds": 9.03,
+      "audio_sha256": "2d0812ddfcdaa780e4d44caf8191f653aae1ed6e549b8230e0cb392c3545bfe1",
+      "pcm_sha256": "22b642ee7be7a395e3b3cf87cc953c4a763791281580a5994b2f632652239b36",
+      "wall_seconds": 1.3871612919028848,
+      "spoken": {
+        "words": 5,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 5,
+        "errors": 1,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "dc454e8b0ed67c2c4349",
+      "condition": "general_quietly",
+      "seconds": 10.5,
+      "audio_sha256": "3320d234a57f6196004eaa6028f8d5c033f83094eba24098c54277c986e66d81",
+      "pcm_sha256": "6a8c37ff9dbc1bc6187cdd626c38e67747e1d405c0ed4ac0379fe0df97fd824f",
+      "wall_seconds": 1.551476166001521,
+      "spoken": {
+        "words": 15,
+        "errors": 4,
+        "substitutions": 2,
+        "deletions": 2,
+        "insertions": 0
+      },
+      "written": {
+        "words": 14,
+        "errors": 4,
+        "substitutions": 3,
+        "deletions": 1,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "f7201ed45de090bdedbc",
+      "condition": "general_quietly",
+      "seconds": 7.98,
+      "audio_sha256": "f6d4d9ca716a42ef514323a0fc072b90d9a44f94967a618d30625db0ee6b11c4",
+      "pcm_sha256": "9c915c87e666644f05dbe8d4038f97c29b2669e6b746256c7112d4363a750625",
+      "wall_seconds": 1.3435935419984162,
+      "spoken": {
+        "words": 5,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 5,
+        "errors": 1,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "7091754d0b6640f0d977",
+      "condition": "general_quietly",
+      "seconds": 12.12,
+      "audio_sha256": "a23cfa311b2dd6711169d054ffd8f06b569563fc94d80bee782c166a0fef2f99",
+      "pcm_sha256": "a923bf2aece635e93e107c7b1e2c2e193949e7a9c4537cef8726f855adc4c5ef",
+      "wall_seconds": 1.505172915989533,
+      "spoken": {
+        "words": 14,
+        "errors": 10,
+        "substitutions": 6,
+        "deletions": 0,
+        "insertions": 4
+      },
+      "written": {
+        "words": 14,
+        "errors": 10,
+        "substitutions": 6,
+        "deletions": 0,
+        "insertions": 4
+      }
+    },
+    {
+      "key": "7a44b5c565b502fa6a61",
+      "condition": "general_quietly",
+      "seconds": 10.68,
+      "audio_sha256": "2335c7696119c940834894eb8a3881eaa8a4fdde246f63e346ccf12ec9628ec8",
+      "pcm_sha256": "cecbed2e98306a199aede2ccdfa3b3582f5111f37f1bb2b66a2d470042205b62",
+      "wall_seconds": 1.4090112500125542,
+      "spoken": {
+        "words": 11,
+        "errors": 1,
+        "substitutions": 0,
+        "deletions": 1,
+        "insertions": 0
+      },
+      "written": {
+        "words": 11,
+        "errors": 1,
+        "substitutions": 0,
+        "deletions": 1,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "978a9717785ac5028317",
+      "condition": "general_quietly",
+      "seconds": 12.529875,
+      "audio_sha256": "075b491be6a3c88cbd79ea50a6de845aaaa458b96093b444631ca7a520fbf97f",
+      "pcm_sha256": "b2a76089464783959cf93d6b2f18e1972fd36dfba39193337869060b582c75ac",
+      "wall_seconds": 1.4121454170672223,
+      "spoken": {
+        "words": 9,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 9,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "0920ae785b679b01aaa0",
+      "condition": "general_quietly",
+      "seconds": 13.62,
+      "audio_sha256": "6d52872213b2252477e6798b7b4db205be08fd5c3b94c2ac93a9f5a9f6273e60",
+      "pcm_sha256": "3ab21d28792ba296e65a29033a7afd6269138ea9d0ca8b2bc9ce8c99b5dd70d0",
+      "wall_seconds": 1.4825849999906495,
+      "spoken": {
+        "words": 15,
+        "errors": 2,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 1
+      },
+      "written": {
+        "words": 15,
+        "errors": 2,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 1
+      }
+    },
+    {
+      "key": "1b3673eecc8a9b183f25",
+      "condition": "general_quietly",
+      "seconds": 10.44,
+      "audio_sha256": "ec155922a4f25b7b4c494f0629b830335523a306ede7b21310903b8e4b1c0336",
+      "pcm_sha256": "54dbdaf9b30e28804614b9550d86949c95ee7b4fe6311281de4de1ad43dac32c",
+      "wall_seconds": 1.6060372079955414,
+      "spoken": {
+        "words": 12,
+        "errors": 9,
+        "substitutions": 2,
+        "deletions": 0,
+        "insertions": 7
+      },
+      "written": {
+        "words": 13,
+        "errors": 11,
+        "substitutions": 3,
+        "deletions": 1,
+        "insertions": 7
+      }
+    },
+    {
+      "key": "7c8d3dcee4ae3d1c86ff",
+      "condition": "general_quietly",
+      "seconds": 8.13,
+      "audio_sha256": "b1aef4da40809d7af95913b84b452ef2eeb3c0dcfaaad94fc6625e4a2487033a",
+      "pcm_sha256": "f623a227f1abcef2b248c48f77d13b71b4a57803ce20e02b297a5c278c5957bc",
+      "wall_seconds": 1.3400064579909667,
+      "spoken": {
+        "words": 5,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 5,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "9150692ec67514cb16d9",
+      "condition": "general_quietly",
+      "seconds": 9.27,
+      "audio_sha256": "25611a325f5e7c531ebee0265a0a4ce31659d31620ae44ea1bfb9a97cab60509",
+      "pcm_sha256": "4c1d201846c9c4ce18d8416f91a02212fbe0c4cb0ca3412d57cdeb1f7df882c3",
+      "wall_seconds": 1.3712816670304164,
+      "spoken": {
+        "words": 8,
+        "errors": 4,
+        "substitutions": 4,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 8,
+        "errors": 4,
+        "substitutions": 4,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "11eeb7fc0021d53107c3",
+      "condition": "general_quietly",
+      "seconds": 12.84,
+      "audio_sha256": "5e3833a9799f5248ff1f7eb21e11c82ce1b1f2acb90c4241b8ddacc1279a0e29",
+      "pcm_sha256": "2830441cc2a77291afd0fa23ab6d1f6bd9618d64d64e1f96634a5474b57744ab",
+      "wall_seconds": 1.4965392498997971,
+      "spoken": {
+        "words": 13,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 13,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "c4905b9c132040ec3380",
+      "condition": "general_quietly",
+      "seconds": 8.55,
+      "audio_sha256": "f4dee82d99b8c53de1925a3db9ed9f683772123644928d5a7406e6ab02ad34e2",
+      "pcm_sha256": "b26b2f7b311e12552beb687156e2e911aeb218bd93bda5089266605ee7384220",
+      "wall_seconds": 1.371925750048831,
+      "spoken": {
+        "words": 7,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 7,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "7914a9c907a773932299",
+      "condition": "general_quietly",
+      "seconds": 13.35,
+      "audio_sha256": "bdf735a803c56de7672be4e31c9393f1cd1dd6c144a310a3d24686c8610147c2",
+      "pcm_sha256": "83ea48ef3498c294656ad6042be71acc5b24bf5cd746a3e57539575b41456d06",
+      "wall_seconds": 1.4342018750030547,
+      "spoken": {
+        "words": 13,
+        "errors": 1,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 13,
+        "errors": 2,
+        "substitutions": 2,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "5fea013567c6dd3b6818",
+      "condition": "general_quietly",
+      "seconds": 10.35,
+      "audio_sha256": "0c225c3cc5b2aab4db65e69804684533a919dfaeed95901c163da5e28535e29a",
+      "pcm_sha256": "f6420e2af1e339d01c4dba0803fd98c92b0579a780af4cc19870d2032cceec5e",
+      "wall_seconds": 1.41822587500792,
+      "spoken": {
+        "words": 11,
+        "errors": 1,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 11,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "8bdafaac4ae031988e98",
+      "condition": "general_quietly",
+      "seconds": 10.17,
+      "audio_sha256": "e21e529100f1fb7f99905fa952b6e282fc6a9fe23ded8959f50cd6b995a99adf",
+      "pcm_sha256": "241e95e39ae3de91fcedcb5e79204c8ad84ec6f604979b4ddfb2b2c5d8bc15bd",
+      "wall_seconds": 1.4199930831091478,
+      "spoken": {
+        "words": 10,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 10,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "b8ef6c4064f26448bc09",
+      "condition": "general_quietly",
+      "seconds": 11.85,
+      "audio_sha256": "2aafd1f31c544b749c187291040061b49d7f66d238fbb507fcd01320a0cf2679",
+      "pcm_sha256": "0e0ece384093eb921831722ef56f86b78bb8254ed31ebcfd3ae27aad3a8bf137",
+      "wall_seconds": 1.428228290984407,
+      "spoken": {
+        "words": 10,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 10,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "9999d6ec50fd7fd507c4",
+      "condition": "general_quietly",
+      "seconds": 8.1,
+      "audio_sha256": "6ff03c3703f8e248c0d2a8266982de40b227da42a74f762d5e6ffd2cfd4ccc56",
+      "pcm_sha256": "ab1c0e93712a980d09f39e9dea277faee8aaa9b005b778367aa1c718751fad1f",
+      "wall_seconds": 1.338621582952328,
+      "spoken": {
+        "words": 6,
+        "errors": 2,
+        "substitutions": 1,
+        "deletions": 1,
+        "insertions": 0
+      },
+      "written": {
+        "words": 5,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "0b83222f87e472c8d72c",
+      "condition": "general_quietly",
+      "seconds": 9.84,
+      "audio_sha256": "e8a64790aeed611a291e733d02d4ac096af33a19424d18f4110013a95937045f",
+      "pcm_sha256": "ed4e5c99c6fe98e524896545822fec02444fe76ee30c801d13971a37794d8ff6",
+      "wall_seconds": 1.4385671250056475,
+      "spoken": {
+        "words": 8,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 8,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "40a736185a1d2cd65f13",
+      "condition": "general_quietly",
+      "seconds": 8.91,
+      "audio_sha256": "9e7e1855d6c1d9de56562ca35c5a022ff3f9b6c78537d6517568336863aae53b",
+      "pcm_sha256": "49b178c5c24d4e2703fc97f0e980342ff29d017d500a66dce3fcb731f97ad1be",
+      "wall_seconds": 1.3781715829391032,
+      "spoken": {
+        "words": 6,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 6,
+        "errors": 2,
+        "substitutions": 2,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "52259dafac1b377f93ba",
+      "condition": "general_quietly",
+      "seconds": 9.36,
+      "audio_sha256": "359960ee7bd4c3b852872ee4780860b7b25946037e236e68eb88d26f9aa1acc0",
+      "pcm_sha256": "0ab6262f8e51d902a095efd0332506b103b0c864122c8e564948baa79dc737d6",
+      "wall_seconds": 1.3907142500393093,
+      "spoken": {
+        "words": 9,
+        "errors": 2,
+        "substitutions": 2,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 9,
+        "errors": 2,
+        "substitutions": 2,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "664cdbaf860195159557",
+      "condition": "general_quietly",
+      "seconds": 10.62,
+      "audio_sha256": "0dfdce55b208e77ca874ed440753ff463eb90b08bb40801cb9095c118dcd3433",
+      "pcm_sha256": "6f668ea3f5ad4181ce13a2264c70a9418b67c41a3161022570d3fe21bf6725c6",
+      "wall_seconds": 1.4104903329862282,
+      "spoken": {
+        "words": 9,
+        "errors": 1,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 9,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "9ec66c3dcb2b2b32529f",
+      "condition": "general_quietly",
+      "seconds": 11.43,
+      "audio_sha256": "1abd5be6106de0becfe69f46cedbc65f069cf497a3988eab846ab23ef17c3058",
+      "pcm_sha256": "36071dc8dd6bfb749d4b2e9bb8c5a4a80a92f9f2c6984d6cc7dcbe18afe46245",
+      "wall_seconds": 1.415339041966945,
+      "spoken": {
+        "words": 13,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 13,
+        "errors": 3,
+        "substitutions": 3,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "2e08f1ca9f4564f8add3",
+      "condition": "general_quietly",
+      "seconds": 9.39,
+      "audio_sha256": "63cea4a66dfb441b8a3489defba32e1bd931ee13a1950e4c5e6d16ee67d0c32a",
+      "pcm_sha256": "83c46b886787daf738a54b824b791405895bf54159f4aad0d4f9a50f892f3404",
+      "wall_seconds": 1.3547287499532104,
+      "spoken": {
+        "words": 8,
+        "errors": 1,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 8,
+        "errors": 1,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "248d48b4e65b086e2449",
+      "condition": "general_quietly",
+      "seconds": 9.27,
+      "audio_sha256": "62670f248d4c928abc0f315ce24457ff4ef02fd4e55b7c1c31ff2e6199536b63",
+      "pcm_sha256": "13c947928105751d956b4f770f4d86ce00433d3f6ca2be69111c3522a765bb4d",
+      "wall_seconds": 1.3810058330418542,
+      "spoken": {
+        "words": 9,
+        "errors": 1,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 9,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "ea00232674fc1eda5aa6",
+      "condition": "general_quietly",
+      "seconds": 9.45,
+      "audio_sha256": "61e8ac17d33030a9fefa837f43d2e655581b0b5d47211be095590c1dbc9f6207",
+      "pcm_sha256": "eb323e5b23d47d96a65a1d0631771be960765f00e66fbe42dd4861ef6140eec7",
+      "wall_seconds": 1.4017076659947634,
+      "spoken": {
+        "words": 8,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 8,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "f7107ccf3ce624e55496",
+      "condition": "general_quietly",
+      "seconds": 10.38,
+      "audio_sha256": "cc5fec487df7c61daea528bcb6424e93e91fe0d69efd8ccd012b437f580389c2",
+      "pcm_sha256": "3f615359c272b4fea926075ef527184e3823a25fdd68cc68f3fcaad430d4a991",
+      "wall_seconds": 1.428150916006416,
+      "spoken": {
+        "words": 13,
+        "errors": 2,
+        "substitutions": 2,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 13,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "47a7d24db413a129489a",
+      "condition": "general_quietly",
+      "seconds": 9.3,
+      "audio_sha256": "93a08bab70d514125845e52e9bbf0d51be7a09f785b1cfcbda54dad2d808bc52",
+      "pcm_sha256": "31d1d73860eb4d6a70475ce9e01444ecb238afd36cf8de88a01d0174c61460ff",
+      "wall_seconds": 1.4071796670323238,
+      "spoken": {
+        "words": 8,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 8,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "80cd051acf38b7278fc7",
+      "condition": "general_quietly",
+      "seconds": 9.63,
+      "audio_sha256": "db259640e364dcd2258098b31e39dbc0ca4b73ed53c52afa9c88a4f50a04e0ab",
+      "pcm_sha256": "f00dbaa39d84e79326290500382c3abf188ea7595268c2813114b5716206a8dd",
+      "wall_seconds": 1.363369792001322,
+      "spoken": {
+        "words": 8,
+        "errors": 1,
+        "substitutions": 0,
+        "deletions": 1,
+        "insertions": 0
+      },
+      "written": {
+        "words": 8,
+        "errors": 1,
+        "substitutions": 0,
+        "deletions": 1,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "49f97ffe9e9855f3deb8",
+      "condition": "general_quietly",
+      "seconds": 9.24,
+      "audio_sha256": "06e9432a710489317f40749bfe4d41488118949a48b96735c95ced75a8e1eb98",
+      "pcm_sha256": "58224e558d4eb13ae507c98e93daec72b09ce724f90855982c1cf53c06816211",
+      "wall_seconds": 1.3902686249930412,
+      "spoken": {
+        "words": 5,
+        "errors": 3,
+        "substitutions": 2,
+        "deletions": 0,
+        "insertions": 1
+      },
+      "written": {
+        "words": 5,
+        "errors": 3,
+        "substitutions": 2,
+        "deletions": 0,
+        "insertions": 1
+      }
+    },
+    {
+      "key": "4553a16eab8dac11f793",
+      "condition": "general_quietly",
+      "seconds": 8.1,
+      "audio_sha256": "64ae2139c0a3799cba565ae05303c498d5a23500765ec14e3d1031634cc344d9",
+      "pcm_sha256": "e961a4cf8146471e1dd7bd7609c556bf374e5038578a65fcb21f1f2d36a58f93",
+      "wall_seconds": 1.366574958898127,
+      "spoken": {
+        "words": 5,
+        "errors": 2,
+        "substitutions": 2,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 5,
+        "errors": 2,
+        "substitutions": 2,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "6311811fcd378382af45",
+      "condition": "general_quietly",
+      "seconds": 10.08,
+      "audio_sha256": "33c0cb94b075f34a5ca593c89b1e41de9dcb758045bf1fb9de42321f8c7bd633",
+      "pcm_sha256": "39fbd88a6f19ecf30b92d98e62bad0ae989a2a6941f86202bdb5557b005106a3",
+      "wall_seconds": 1.4088693329831585,
+      "spoken": {
+        "words": 8,
+        "errors": 1,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 8,
+        "errors": 1,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "260be9bab98115eca77b",
+      "condition": "general_quietly",
+      "seconds": 8.04,
+      "audio_sha256": "88316ed9bb1dd8475d09899efc5a7c83ee3b15ad8edca5f2987e9f10a586e097",
+      "pcm_sha256": "a6e8f961d90d49e9f685fc0208a09863c7623d444aa7a272da2dc3b7db1e92e0",
+      "wall_seconds": 1.3645777080673724,
+      "spoken": {
+        "words": 5,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 5,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "aa6d4e755a9e2a719af1",
+      "condition": "general_quietly",
+      "seconds": 13.53,
+      "audio_sha256": "47c62b6848fa78dbf1394e10970384b87b7506a775f12dbcb1f0c7c831e1c499",
+      "pcm_sha256": "de92e350898556caa434626195c7568939f91d43a466ccd70b8d15ffda25159a",
+      "wall_seconds": 1.4112097499892116,
+      "spoken": {
+        "words": 11,
+        "errors": 2,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 1
+      },
+      "written": {
+        "words": 11,
+        "errors": 2,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 1
+      }
+    },
+    {
+      "key": "115f063879b855b9b27f",
+      "condition": "general_quietly",
+      "seconds": 9.81,
+      "audio_sha256": "d6210e935edfd2346424561da22ac7b8e06969117260684df9d9bb8d0445155d",
+      "pcm_sha256": "6f678739c9702ec23780dcc65401bf05690a9317bdfc8c25fffc1a274ec465be",
+      "wall_seconds": 1.3564834160497412,
+      "spoken": {
+        "words": 9,
+        "errors": 1,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 8,
+        "errors": 2,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 1
+      }
+    },
+    {
+      "key": "fbb6a026baa8c2bf8abd",
+      "condition": "general_quietly",
+      "seconds": 10.08,
+      "audio_sha256": "d9214b4ce715e95b3415339793899f0d5bf97a14669da7a1b8806b34b6e3e0fd",
+      "pcm_sha256": "cad3d355b88d778089f49d11b0b32a9fb9de0ab9fd718a2d85aec1fbf294c943",
+      "wall_seconds": 1.4568803339498118,
+      "spoken": {
+        "words": 14,
+        "errors": 5,
+        "substitutions": 4,
+        "deletions": 0,
+        "insertions": 1
+      },
+      "written": {
+        "words": 14,
+        "errors": 5,
+        "substitutions": 4,
+        "deletions": 0,
+        "insertions": 1
+      }
+    },
+    {
+      "key": "a35de4316ef413f77b8c",
+      "condition": "general_quietly",
+      "seconds": 9.21,
+      "audio_sha256": "232232aa431b16bb2a4ea8755951b3bbb54e7bae835f0c4040e8749fd1212260",
+      "pcm_sha256": "2ea310f4c1399640301eb5cceba6ae8d1324e828a752a558fb0d379906fa9d00",
+      "wall_seconds": 1.3978625829331577,
+      "spoken": {
+        "words": 9,
+        "errors": 4,
+        "substitutions": 3,
+        "deletions": 1,
+        "insertions": 0
+      },
+      "written": {
+        "words": 9,
+        "errors": 3,
+        "substitutions": 2,
+        "deletions": 1,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "b76e94aa8ef1a555add0",
+      "condition": "general_quietly",
+      "seconds": 12.29825,
+      "audio_sha256": "8c67a4c27da30288908df4f36c60a4483b5167fd45a27f741fb86c8f39030b7c",
+      "pcm_sha256": "f6990c5a5397120196b64b31a258c57201977d4109640b9b842f30926009a674",
+      "wall_seconds": 1.42895187495742,
+      "spoken": {
+        "words": 12,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 12,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "208559c60854ca83d536",
+      "condition": "general_quietly",
+      "seconds": 12.419875,
+      "audio_sha256": "1542c4d11b860d7625980f22d36825035139157036fc06cec317e7f740ad9dd4",
+      "pcm_sha256": "a2fbe070784eadae9859a078250ee8ea7438a0b425f7433238aaf608d34ca9d8",
+      "wall_seconds": 1.5015896250260994,
+      "spoken": {
+        "words": 13,
+        "errors": 1,
+        "substitutions": 0,
+        "deletions": 1,
+        "insertions": 0
+      },
+      "written": {
+        "words": 13,
+        "errors": 1,
+        "substitutions": 0,
+        "deletions": 1,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "794bd8aa9eaeeed3064a",
+      "condition": "general_quietly",
+      "seconds": 8.28,
+      "audio_sha256": "46a294d342bebf0ad428a5c11f627acf065e8e2ebb7da21d3173ec1a05a4cb48",
+      "pcm_sha256": "8dde31d1b6c0bdc693f13969b81ac821f8bb7b5d05f13306959e1cad66c4f96e",
+      "wall_seconds": 2.019783707917668,
+      "spoken": {
+        "words": 9,
+        "errors": 10,
+        "substitutions": 9,
+        "deletions": 0,
+        "insertions": 1
+      },
+      "written": {
+        "words": 9,
+        "errors": 10,
+        "substitutions": 9,
+        "deletions": 0,
+        "insertions": 1
+      }
+    },
+    {
+      "key": "5fc28d0038f05104870a",
+      "condition": "general_quietly",
+      "seconds": 11.7235,
+      "audio_sha256": "17e209f775aa09e5ad7c03a9339ed636c55497ddba8d2c2f88192a1c650adc1a",
+      "pcm_sha256": "6a3bff50b6161cf01a6acd70d6e074dc129828e07b7483cfb1f91bc02bda4106",
+      "wall_seconds": 1.4006526669254526,
+      "spoken": {
+        "words": 7,
+        "errors": 2,
+        "substitutions": 2,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 7,
+        "errors": 3,
+        "substitutions": 3,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "74c06ebff95ec3e4979c",
+      "condition": "general_quietly",
+      "seconds": 20.680625,
+      "audio_sha256": "6a6934082bf045253aa6bfdec5fa67005ce40bff30448382fcc2581b2a2edf0b",
+      "pcm_sha256": "9c6d1ba26e0f73681a17aaded7b75284b27579fec8aae381d507a80effa2ca09",
+      "wall_seconds": 1.5890046670101583,
+      "spoken": {
+        "words": 25,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 25,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "f82a431924ac076c8e95",
+      "condition": "general_quietly",
+      "seconds": 9.84,
+      "audio_sha256": "5662a747ca01ecd3daa0abdb6f5383c150368380f8991644e5ed4fdf9656a743",
+      "pcm_sha256": "f847e449ff786722428a3570780efbe7fc53b35fcf31fa5ef586e0123dce3070",
+      "wall_seconds": 1.4123532919911668,
+      "spoken": {
+        "words": 8,
+        "errors": 2,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 1
+      },
+      "written": {
+        "words": 8,
+        "errors": 2,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 1
+      }
+    },
+    {
+      "key": "51a484ee6fd3d8df0d2a",
+      "condition": "general_quietly",
+      "seconds": 9.48,
+      "audio_sha256": "e68fc4c754ea0449d2f9460b5c67af2eabe0c5de860f31e9b0c891a6e9dac24c",
+      "pcm_sha256": "94beded787a4264ae7e674c6e78a56a6148a6a1bf7bb762e20b5fa40d27b6d15",
+      "wall_seconds": 1.4027632910292596,
+      "spoken": {
+        "words": 10,
+        "errors": 4,
+        "substitutions": 4,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 10,
+        "errors": 2,
+        "substitutions": 2,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "15a4eee9fa4995d4737a",
+      "condition": "general_quietly",
+      "seconds": 10.44,
+      "audio_sha256": "e0f8852c53c7fc087aae3b6c528e21d4c47cbfa5593e10892ce3f7fe44dd87f6",
+      "pcm_sha256": "a55508cacb95b22eda3a6d5962b74e375a194b643cf4415ac8cb74707c0b3ae9",
+      "wall_seconds": 1.4044371249619871,
+      "spoken": {
+        "words": 11,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 11,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "7e45bb1d4487c22840c3",
+      "condition": "general_quietly",
+      "seconds": 19.004125,
+      "audio_sha256": "4f148c0cef4a9db21f61a5ee9333496acdd5ab23e87466ab8358ff5d9a6fa14a",
+      "pcm_sha256": "83c7900dc8385378a3a5912ccebdb1d886dae8d0d75ed0f09fd57fd608875c91",
+      "wall_seconds": 1.6465956249739975,
+      "spoken": {
+        "words": 26,
+        "errors": 5,
+        "substitutions": 3,
+        "deletions": 2,
+        "insertions": 0
+      },
+      "written": {
+        "words": 26,
+        "errors": 5,
+        "substitutions": 3,
+        "deletions": 2,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "d650510381997d6b72a7",
+      "condition": "general_quietly",
+      "seconds": 9.33,
+      "audio_sha256": "6b32803a67282a6b5a60ca25ae0550976d6fc9a47c4d271fb5f27c0b73c1b64e",
+      "pcm_sha256": "6b140f4662501cee57d0b1f50d1a4446050f8438f06eb7aebb2e3a97ef7832f9",
+      "wall_seconds": 1.3704069580417126,
+      "spoken": {
+        "words": 9,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 9,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "252c322ee743b6c11163",
+      "condition": "general_quietly",
+      "seconds": 9.15,
+      "audio_sha256": "468928e2fd59d025e48172e0f3bb11ec9ebb0f9e517e84a072b3aeac245b1112",
+      "pcm_sha256": "b2f10bda8fe8347df1e171755c959270fd572794512233ba02855c14332edb23",
+      "wall_seconds": 1.381875791004859,
+      "spoken": {
+        "words": 7,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 7,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "7beaa7725a41ce8b1081",
+      "condition": "general_quietly",
+      "seconds": 9.66,
+      "audio_sha256": "92e04738383a1dae9ec83ac736d86e81ca9daddaa1bb6e1dbc32f3803e0828a5",
+      "pcm_sha256": "a7d70bbabccd51554c5d93d28930a14d309925f3ac010da7deba57f195a94c9c",
+      "wall_seconds": 1.3766840000171214,
+      "spoken": {
+        "words": 8,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 8,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "0eae6889b08407e0e49c",
+      "condition": "general_quietly",
+      "seconds": 18.550375,
+      "audio_sha256": "0fd1ccc5f4e2aef11acc8fc38b2fb50f7ce662e05e61ed888688382f8fe17010",
+      "pcm_sha256": "08f26f62511081bea828267e7c217b22df55f553038e76cd3aaeafb3a149cfcc",
+      "wall_seconds": 1.5731376250041649,
+      "spoken": {
+        "words": 22,
+        "errors": 1,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 22,
+        "errors": 1,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "87397c0f6459529e09ad",
+      "condition": "general_quietly",
+      "seconds": 14.22,
+      "audio_sha256": "b3ef1b4f430b44a3a15ff6cbaaf917e029d2086059865dcdb67cc71e1efd8534",
+      "pcm_sha256": "9fe6021024621942fb0f6ccc7e733154814534a02abbd8163ff6af8980d6930d",
+      "wall_seconds": 1.5077088749967515,
+      "spoken": {
+        "words": 15,
+        "errors": 3,
+        "substitutions": 1,
+        "deletions": 1,
+        "insertions": 1
+      },
+      "written": {
+        "words": 15,
+        "errors": 3,
+        "substitutions": 1,
+        "deletions": 1,
+        "insertions": 1
+      }
+    },
+    {
+      "key": "872aea62fe55dba4c3c8",
+      "condition": "general_quietly",
+      "seconds": 11.25,
+      "audio_sha256": "ae5ff681288ea8cc3e63410155ab6e7a4bb6d437d8d2baedc6d88b8d8b82c663",
+      "pcm_sha256": "e8fd3d8ef14673b288d48ac7a0b2720590d9a2d8227a8fc8aa33391a0a79d0e4",
+      "wall_seconds": 1.4880292500602081,
+      "spoken": {
+        "words": 14,
+        "errors": 2,
+        "substitutions": 2,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 14,
+        "errors": 2,
+        "substitutions": 2,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "d4b62a38f1beb521ed0b",
+      "condition": "general_quietly",
+      "seconds": 10.95925,
+      "audio_sha256": "a6daf116c6d75a84b73ddb466bc23b401f7e4cd941b9876414f116c4619f73be",
+      "pcm_sha256": "21e806d515a89739c60f77e2419ae0b23ba425cc8c43aba379c769c3f1f8adf0",
+      "wall_seconds": 1.4036492919549346,
+      "spoken": {
+        "words": 9,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 10,
+        "errors": 2,
+        "substitutions": 1,
+        "deletions": 1,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "808db73fa42b92fb205f",
+      "condition": "general_quietly",
+      "seconds": 9.93,
+      "audio_sha256": "79f709400c1cc1ef526a3ed66f7ebe0d654d0df709be9187a341cdeaa8df1a67",
+      "pcm_sha256": "ce1c8feca1db388276bd4b417be5d27e772dbe5fca3fdf867ffd3157c55ab1bc",
+      "wall_seconds": 1.3756344589637592,
+      "spoken": {
+        "words": 6,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 6,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "3c1a35243f89b42238dd",
+      "condition": "general_quietly",
+      "seconds": 10.05,
+      "audio_sha256": "199fab9602243d3958d4d511de8ae38ed9d94e4e55f819f49debd7918f8ec255",
+      "pcm_sha256": "5f8a36aa2b1c46e2b3e8fc5e0ff4274c035af4cc3bfc4068e401b35f5894b835",
+      "wall_seconds": 1.437766250106506,
+      "spoken": {
+        "words": 13,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 13,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "061a049c9d45d14c9447",
+      "condition": "general_quietly",
+      "seconds": 10.29,
+      "audio_sha256": "9532186b2e55018867e7c448704efd5a99f57ef89ae51e3f9d2a0b558a65c9e2",
+      "pcm_sha256": "e41bdb06686a3a3407aa315ec255c722dcda142006b479dfa8c6e249bc79299e",
+      "wall_seconds": 1.4161057500168681,
+      "spoken": {
+        "words": 9,
+        "errors": 3,
+        "substitutions": 3,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 9,
+        "errors": 1,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "7536ffb90791981be1e6",
+      "condition": "general_quietly",
+      "seconds": 10.95,
+      "audio_sha256": "3e4642ad7589b45bf93606f971988749f2779f325b3ea3f3202ffa3ded5b8ce0",
+      "pcm_sha256": "c25b1438eabdff3a0fde53d05fc6abf7ee35ed44e6dc22fbf2aeaa8ce5873c09",
+      "wall_seconds": 1.4732804999221116,
+      "spoken": {
+        "words": 10,
+        "errors": 1,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 10,
+        "errors": 1,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "84b3a1cad837ec1a4677",
+      "condition": "general_quietly",
+      "seconds": 21.247875,
+      "audio_sha256": "491a4cdfb6d3b9a6b0646d8363e34bf935559c1094e19c0a83174ea59f25f431",
+      "pcm_sha256": "1555ebc90638a021b465a354553a68670e9f24b1ee7654efb7ed197a75477f38",
+      "wall_seconds": 1.5875785830430686,
+      "spoken": {
+        "words": 24,
+        "errors": 4,
+        "substitutions": 2,
+        "deletions": 1,
+        "insertions": 1
+      },
+      "written": {
+        "words": 24,
+        "errors": 3,
+        "substitutions": 1,
+        "deletions": 1,
+        "insertions": 1
+      }
+    },
+    {
+      "key": "0a641fe011500ba24a8b",
+      "condition": "general_quietly",
+      "seconds": 11.1,
+      "audio_sha256": "1f9aed4f2461203c2e138528aaa3cfbf132f7d64cde5604b9f02a645b7739cec",
+      "pcm_sha256": "2f47d290138662a22534df323baead07f66561be2ceff10c836d6a59fdaf07f5",
+      "wall_seconds": 1.490806540939957,
+      "spoken": {
+        "words": 16,
+        "errors": 1,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 16,
+        "errors": 2,
+        "substitutions": 2,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "c976ee13c55e279c07c1",
+      "condition": "general_quietly",
+      "seconds": 9.63,
+      "audio_sha256": "babb04c04e83723e4a082490cf1eec30e02b8df6fd66b4e7b1bf7ba74c01d34f",
+      "pcm_sha256": "199b2b2c033c06b9bc80c9765635257706b65f212c0003186f8659e8babd4f5d",
+      "wall_seconds": 1.3904037090251222,
+      "spoken": {
+        "words": 8,
+        "errors": 1,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 8,
+        "errors": 1,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "dd85c322724d8e6b6820",
+      "condition": "general_quietly",
+      "seconds": 7.86,
+      "audio_sha256": "f81b1c0a8eea90aa7da856202b461121579c75f0b48ad5b38da5e2195fdcdce1",
+      "pcm_sha256": "b3464c598bf764bbe183832dc8886b7e31eb40574fb06373e323405ea65d8102",
+      "wall_seconds": 1.3698343749856576,
+      "spoken": {
+        "words": 5,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 5,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "d53fb39c3d58c6203163",
+      "condition": "general_quietly",
+      "seconds": 10.74,
+      "audio_sha256": "3d8673f73f3c8069c9cc58ad26b7f9aebd6fab9634e1e8dd62e5834ec95f3150",
+      "pcm_sha256": "93973bdaddb13c2cf5977f2ff4fe7945b64b899c745dd3278927767db4d7d439",
+      "wall_seconds": 1.4278808329254389,
+      "spoken": {
+        "words": 7,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 7,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "38a3d1e03c92bc3821b5",
+      "condition": "general_quietly",
+      "seconds": 9.84,
+      "audio_sha256": "78c4cc8cee23cd9dbcf71c72435f2b1b3d79c212d0b049d9dca65b3474d83cb1",
+      "pcm_sha256": "d27f4f128d45393f617ce9c2092297c4da5983893a7186548f53efc2fd6da2ef",
+      "wall_seconds": 1.3915802499977872,
+      "spoken": {
+        "words": 10,
+        "errors": 1,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 10,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "eec25c13ed0bfe98d97f",
+      "condition": "general_quietly",
+      "seconds": 11.64,
+      "audio_sha256": "300acc3dc0f716484dc129cdf4f5da45295531dfad42d362d559640c0129e175",
+      "pcm_sha256": "8789203b741a4fbc5df4fa7e70811596c38509557a888f85a4a664897167aaa5",
+      "wall_seconds": 1.4688907919917256,
+      "spoken": {
+        "words": 14,
+        "errors": 3,
+        "substitutions": 3,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 14,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "4626192428c2e304761c",
+      "condition": "general_quietly",
+      "seconds": 9.69,
+      "audio_sha256": "99d63a4c3801df1c17380aca1ef893cf5451459cfc5e793c5c104d5fad5d0d72",
+      "pcm_sha256": "7568f15f19791e6c0365a232831bcda375fc2e4b2fac91b360df1d113e1849ca",
+      "wall_seconds": 1.3551070420071483,
+      "spoken": {
+        "words": 8,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 8,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "285664fbb075f04458dc",
+      "condition": "general_quietly",
+      "seconds": 9.09,
+      "audio_sha256": "6bb3fb8da2778674cd593c5c40f0fb056f15b0f0fa4ffe24a2ea0484bb702506",
+      "pcm_sha256": "09a4bb5fb55dfd4862e4f2b9227b564e4f405ed1967b3271951581e4438861d4",
+      "wall_seconds": 1.3831882079830393,
+      "spoken": {
+        "words": 7,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 7,
+        "errors": 1,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "2e2cc4df49471a731210",
+      "condition": "general_quietly",
+      "seconds": 11.94,
+      "audio_sha256": "33c654f172321ae26c68d120ffc1e0fe3ce90e0842b661149d6b6eae6d322ab6",
+      "pcm_sha256": "3f34f9b03c966561a812121836e20b9013aa9708f0d7cf925156ef4bbb157e0c",
+      "wall_seconds": 1.4327597910305485,
+      "spoken": {
+        "words": 12,
+        "errors": 3,
+        "substitutions": 2,
+        "deletions": 0,
+        "insertions": 1
+      },
+      "written": {
+        "words": 12,
+        "errors": 2,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 1
+      }
+    },
+    {
+      "key": "d654fc1a476c68383db1",
+      "condition": "general_quietly",
+      "seconds": 9.69,
+      "audio_sha256": "36870e67f715d541e9976b32c471c3e7eacc24a9f5d9cfa4200302f0b954dff7",
+      "pcm_sha256": "8b55fbe8ce25eed0a3756441676f3385f1ed0c7c02087adae982b9640313547e",
+      "wall_seconds": 1.3903210420394316,
+      "spoken": {
+        "words": 8,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 8,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "3c10e598143bc7908598",
+      "condition": "general_quietly",
+      "seconds": 17.131625,
+      "audio_sha256": "7563382f7099aef27c7e18e2e5d81dfc51a6190f6431e63f4279ae5223a3649c",
+      "pcm_sha256": "a4269951c5230ccf0108d3ae71d04889902db4cd7246c1a9f07b11ed4db9e20c",
+      "wall_seconds": 1.5818431669613346,
+      "spoken": {
+        "words": 23,
+        "errors": 1,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 23,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "9cc9cea8b3bc2fa787e3",
+      "condition": "general_quietly",
+      "seconds": 11.22,
+      "audio_sha256": "e324bac1180d104d5269993bb17737718581d9b556f419c7d8ee5f9d9877a710",
+      "pcm_sha256": "857ad7062bb3919d04fe56ae95aa0956991e7df1d1f646024574ec124bff8c4a",
+      "wall_seconds": 1.5100371249718592,
+      "spoken": {
+        "words": 16,
+        "errors": 7,
+        "substitutions": 3,
+        "deletions": 1,
+        "insertions": 3
+      },
+      "written": {
+        "words": 16,
+        "errors": 7,
+        "substitutions": 3,
+        "deletions": 1,
+        "insertions": 3
+      }
+    },
+    {
+      "key": "4b69c0af92fd21f918a2",
+      "condition": "general_quietly",
+      "seconds": 9.51,
+      "audio_sha256": "07510b0b1c9e1271012d6e2e1328da5f8b1dcb400a650824d7d373d96f5b1675",
+      "pcm_sha256": "31bb15fb47c6f34bbccd122edf1a88bf33971fb93535eb2823663e209a3a0d7e",
+      "wall_seconds": 1.4256154580507427,
+      "spoken": {
+        "words": 9,
+        "errors": 1,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 9,
+        "errors": 1,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "11fc21916cae91743f8b",
+      "condition": "general_quietly",
+      "seconds": 9.27,
+      "audio_sha256": "26ef00d14a82838acd9c9982af65355b9d5a6a3356886701d4d7a681928aeb9b",
+      "pcm_sha256": "ab433bfe89081f65bdffa7fae2659f589e09bebd8532cb7133b27b4c74b7d603",
+      "wall_seconds": 1.3797684159362689,
+      "spoken": {
+        "words": 9,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 9,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "250e7a34feef4e6e4508",
+      "condition": "general_quietly",
+      "seconds": 9.33,
+      "audio_sha256": "37006af0221412f3aaaf913cf44e53d23eb0cea5ca9e9e7f600bce243c19bdcb",
+      "pcm_sha256": "e1db3c3a26d31c1903c73fb8238c834d2acab92d3c689f1c7ac0a8e5bdd7187d",
+      "wall_seconds": 1.3737591250101104,
+      "spoken": {
+        "words": 8,
+        "errors": 1,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 8,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "59cebabab5d788ce36f2",
+      "condition": "general_quietly",
+      "seconds": 14.205875,
+      "audio_sha256": "ead5d5894cc7b6c08240cc1543862ad9858fd1e0b9c1fd637c6074ebedcd2298",
+      "pcm_sha256": "2f798bbae267a6ed16f4b48e3d65c8ec683137948ac645e20e68103f815b582d",
+      "wall_seconds": 1.417997125070542,
+      "spoken": {
+        "words": 11,
+        "errors": 1,
+        "substitutions": 0,
+        "deletions": 1,
+        "insertions": 0
+      },
+      "written": {
+        "words": 11,
+        "errors": 1,
+        "substitutions": 0,
+        "deletions": 1,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "ef3b5cc1f257ee5958b4",
+      "condition": "general_quietly",
+      "seconds": 11.07,
+      "audio_sha256": "2f97e576e060f22814b4d2af81a157e8e5b5dc9fb08888366e95c4b4ea16e6d5",
+      "pcm_sha256": "14c13318c7659da99a1b4a3e29eaa5fc05438e1c4703423f28de0115d3736ba1",
+      "wall_seconds": 1.371379749965854,
+      "spoken": {
+        "words": 10,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 10,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "47b89c8cc8ae6938a17a",
+      "condition": "general_quietly",
+      "seconds": 10.44,
+      "audio_sha256": "6f2e7b3a37ff10a171417d4dd11f9831372752a76b3b38ff35e1812469c8ef75",
+      "pcm_sha256": "950b58242fe872d403e7e8416b65b2fe6f04d7d9145b152dd8cee6c714e96c2f",
+      "wall_seconds": 1.3987241249997169,
+      "spoken": {
+        "words": 7,
+        "errors": 1,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 7,
+        "errors": 1,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "c0a9440c34feae7e1917",
+      "condition": "general_quietly",
+      "seconds": 9.27,
+      "audio_sha256": "cb0d5a5f8c0c46b88fd836cc039187a93f7aabc29387b95d53beef63ee04c5e1",
+      "pcm_sha256": "c2f2f97326614b7053f6e1d3bdc2355f1273e56bd8e326ea81586cd8c38986e8",
+      "wall_seconds": 1.4001744579290971,
+      "spoken": {
+        "words": 9,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 9,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "ab7546ad045b1acba513",
+      "condition": "general_quietly",
+      "seconds": 9.48,
+      "audio_sha256": "e1eb60b807041a1aa64e81adeb427f9608b6e0b0970aa7cbc6a6170175cf17cc",
+      "pcm_sha256": "3a74e620d472121eda79279da251f0ea1372d5a224934f85f841c74399448e02",
+      "wall_seconds": 1.3791379580507055,
+      "spoken": {
+        "words": 9,
+        "errors": 1,
+        "substitutions": 0,
+        "deletions": 1,
+        "insertions": 0
+      },
+      "written": {
+        "words": 9,
+        "errors": 2,
+        "substitutions": 1,
+        "deletions": 1,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "0e423d5f783fc8cb9e31",
+      "condition": "general_quietly",
+      "seconds": 9.3,
+      "audio_sha256": "7a92043de32d5347b408215ae6b49c079d58a0c5091763b3eee087ebcc607b63",
+      "pcm_sha256": "19965f376bcc3169b60a24d726a66e682bfead89516eeb4f1bfcd4cc98c0a95d",
+      "wall_seconds": 1.3764456249773502,
+      "spoken": {
+        "words": 7,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 7,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "3e1e84a3fa70aca27be8",
+      "condition": "general_quietly",
+      "seconds": 9.36,
+      "audio_sha256": "acec3672a4bd9596487bf2b8e6917c7ad2c92595bdefbb86ca214fb2fbee831a",
+      "pcm_sha256": "0a824a987f166d6af75dcd82e4e9296ac316cbece8ebd6c6eac61250750c6f6f",
+      "wall_seconds": 1.3583967089653015,
+      "spoken": {
+        "words": 5,
+        "errors": 1,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 5,
+        "errors": 1,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "5a2e5268d193b5e4b98c",
+      "condition": "general_quietly",
+      "seconds": 8.34,
+      "audio_sha256": "e8661884199d38797ac7ac94df20049eb291dda6fd81ed4f8713a7c272cfe5fe",
+      "pcm_sha256": "1eee3ddac46b0d8193d079ada34d54f72bc087ad18c415ff3fca1d6370fa61f9",
+      "wall_seconds": 1.3659405830549076,
+      "spoken": {
+        "words": 7,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 7,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "667cfe073ad87a5e56f3",
+      "condition": "general_quietly",
+      "seconds": 9.42,
+      "audio_sha256": "bc3156efa8329ce9e5e2ec599ee35415a20033ee37703115a41f5d825d2a372f",
+      "pcm_sha256": "a724bef2b2069aeb96159f871cf06ba09aefc0a98bec83442bac3405ab06ff4b",
+      "wall_seconds": 1.413957874989137,
+      "spoken": {
+        "words": 9,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 9,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "668fc5ec05753fd3c9cb",
+      "condition": "general_quietly",
+      "seconds": 13.069375,
+      "audio_sha256": "87bf5d88c1d4653473e74ff1479ee906434e88480f89e7e78e9804c5f3bb182c",
+      "pcm_sha256": "4657ec81505d7c739323ab34465b11cbd8365e50636528d15018aa515d9fd59b",
+      "wall_seconds": 1.3984870420536026,
+      "spoken": {
+        "words": 9,
+        "errors": 2,
+        "substitutions": 1,
+        "deletions": 1,
+        "insertions": 0
+      },
+      "written": {
+        "words": 9,
+        "errors": 2,
+        "substitutions": 1,
+        "deletions": 1,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "86d1ce6e396d12933892",
+      "condition": "general_quietly",
+      "seconds": 12.54,
+      "audio_sha256": "d50db00f8ffc298540b4fa6bf282c45913f27b8f661395533f09d599a38bd53d",
+      "pcm_sha256": "c918469b0016003e7e356d4bacaa02c31a11ebcb90b9b3fc15672835e0472290",
+      "wall_seconds": 1.4142315830104053,
+      "spoken": {
+        "words": 10,
+        "errors": 2,
+        "substitutions": 2,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 10,
+        "errors": 2,
+        "substitutions": 2,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "b951ee7697b3412c207b",
+      "condition": "general_quietly",
+      "seconds": 9.09,
+      "audio_sha256": "1f02acab115e480a664250f030d8c7b1eaa3e5bd44602a75e20984b1fa2b9665",
+      "pcm_sha256": "9f056330debc19d652977ebf12ec18e60d3583c26d67341c85ef300027c8d99d",
+      "wall_seconds": 1.3827551670838147,
+      "spoken": {
+        "words": 9,
+        "errors": 1,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 9,
+        "errors": 1,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "399a412d56b804b92f1c",
+      "condition": "general_quietly",
+      "seconds": 10.663,
+      "audio_sha256": "fcc96f63416b6c3b6d9205e8fac1a737f75ac07ebced1a02d68111b616323e0f",
+      "pcm_sha256": "358e84eab41b7c88022a7b304f708ed9d888ff33841462937a390c0c09eb2d8a",
+      "wall_seconds": 1.3793595840688795,
+      "spoken": {
+        "words": 10,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 10,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "ae53f674b6c220c42250",
+      "condition": "general_quietly",
+      "seconds": 9.21,
+      "audio_sha256": "3242516ece0287a675fd00da36d8a221f30d8e2b480661fd6ba2df14b9ca93c1",
+      "pcm_sha256": "424d95d2e1c7c0cbf1bbfd183826c6cf6aaff6931f235eb7fc03e83f287c66ac",
+      "wall_seconds": 1.4157532079843804,
+      "spoken": {
+        "words": 6,
+        "errors": 1,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 6,
+        "errors": 2,
+        "substitutions": 2,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "4c4a422f52ca0440c158",
+      "condition": "general_quietly",
+      "seconds": 13.64825,
+      "audio_sha256": "413582f22d522826e86e45640baf3a713f41995c6c1bc0e2684b053fd25c52f4",
+      "pcm_sha256": "eda908c61805aa0deb4d8a013db533b007e1379a2d8a246b2431b2200fd28853",
+      "wall_seconds": 1.548946834052913,
+      "spoken": {
+        "words": 13,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 13,
+        "errors": 1,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "226363058d75a3b69f88",
+      "condition": "general_quietly",
+      "seconds": 8.88,
+      "audio_sha256": "625dcd0f0cb93eeeedd6f1191425d145a87b68e407b2e50a98fa4da56e3265f1",
+      "pcm_sha256": "e3ec494dc43a6744f09252d6d782328daf3b7e7b49929df286c1fe03c5a686d7",
+      "wall_seconds": 1.4031599590089172,
+      "spoken": {
+        "words": 9,
+        "errors": 1,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 9,
+        "errors": 1,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "03917e3a39f27aaed0db",
+      "condition": "general_quietly",
+      "seconds": 10.23,
+      "audio_sha256": "38046b11844fd3fc4a7334fa396e5e6ef3e053824c233e644f138d685e427e75",
+      "pcm_sha256": "516ec803015a4d20a13041dfb745ef55776f5cbdd314cdf27f054b3cfe02af6c",
+      "wall_seconds": 1.413313833065331,
+      "spoken": {
+        "words": 7,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 7,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "ee47a9bdbcd044ffae2c",
+      "condition": "general_noisily",
+      "seconds": 7.86,
+      "audio_sha256": "3ad6e03787468995fb31718b471c4d172e24577e83029220e3e8a45708fd2af8",
+      "pcm_sha256": "7d73fe41450dcd6b7982917dc71514ba79a2a82c5925a64f613316a2e1704865",
+      "wall_seconds": 1.3116801249561831,
+      "spoken": {
+        "words": 8,
+        "errors": 8,
+        "substitutions": 1,
+        "deletions": 7,
+        "insertions": 0
+      },
+      "written": {
+        "words": 8,
+        "errors": 8,
+        "substitutions": 1,
+        "deletions": 7,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "4ef3d966d25bd7658fe2",
+      "condition": "general_noisily",
+      "seconds": 8.97,
+      "audio_sha256": "ab78905d996da61e1346cd8dd9021e167d017b91a534b1ba217e6e72417f792e",
+      "pcm_sha256": "50c0100e23f2c643382fe8039558e3a6b16a2a6cc58a50550c5ba5387ead3de3",
+      "wall_seconds": 1.377482375013642,
+      "spoken": {
+        "words": 8,
+        "errors": 4,
+        "substitutions": 3,
+        "deletions": 0,
+        "insertions": 1
+      },
+      "written": {
+        "words": 8,
+        "errors": 4,
+        "substitutions": 3,
+        "deletions": 0,
+        "insertions": 1
+      }
+    },
+    {
+      "key": "ccffd2223211e31a6f54",
+      "condition": "general_noisily",
+      "seconds": 10.08,
+      "audio_sha256": "3646d4fcf0078d5caf30f8f5f4946f872fce02038f10bb8d3218b508816da87b",
+      "pcm_sha256": "aca650642c0046b9f357072df3ef21561e5535cf2cc27e51cbc63ac98fbe3791",
+      "wall_seconds": 1.3895477500045672,
+      "spoken": {
+        "words": 8,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 8,
+        "errors": 1,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "7a826b531f045a952fe6",
+      "condition": "general_noisily",
+      "seconds": 22.83,
+      "audio_sha256": "8259229b797fa3767926630884ccbef904b4b6d51472c6a00f3899227ab9a000",
+      "pcm_sha256": "68b850c055501a1709c159cecb5db1cde19592217f8894e6a0c704d781399865",
+      "wall_seconds": 1.6408489999594167,
+      "spoken": {
+        "words": 25,
+        "errors": 4,
+        "substitutions": 3,
+        "deletions": 0,
+        "insertions": 1
+      },
+      "written": {
+        "words": 25,
+        "errors": 5,
+        "substitutions": 4,
+        "deletions": 0,
+        "insertions": 1
+      }
+    },
+    {
+      "key": "32c61b15d19b75bfb8df",
+      "condition": "general_noisily",
+      "seconds": 8.61,
+      "audio_sha256": "ecaed6caa070f7090d3152d9b9ea3088bb81128e501ea632db792f2f2bd789e6",
+      "pcm_sha256": "d075c44579995f91157e96d459a18e82d76abd1a19b5ce8812cc8047ed21faa9",
+      "wall_seconds": 1.3360124160535634,
+      "spoken": {
+        "words": 7,
+        "errors": 3,
+        "substitutions": 2,
+        "deletions": 1,
+        "insertions": 0
+      },
+      "written": {
+        "words": 6,
+        "errors": 1,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "4960ef4641002ac187e1",
+      "condition": "general_noisily",
+      "seconds": 10.29,
+      "audio_sha256": "69004a33e09aa04099f3bd8fe098714da67f3ca4984c33635cdcd1f6f484a766",
+      "pcm_sha256": "673a69322f9785c922698995cb3d5c4cbfc009fd9544b9f952f954f45ad4985f",
+      "wall_seconds": 1.4291292079724371,
+      "spoken": {
+        "words": 8,
+        "errors": 5,
+        "substitutions": 2,
+        "deletions": 1,
+        "insertions": 2
+      },
+      "written": {
+        "words": 7,
+        "errors": 4,
+        "substitutions": 2,
+        "deletions": 0,
+        "insertions": 2
+      }
+    },
+    {
+      "key": "23dcb0a369d04c117b41",
+      "condition": "general_noisily",
+      "seconds": 10.53,
+      "audio_sha256": "5a2d70eec6b76943fada044e3a60aa4509130578afe29c9b15e4a2a4b7153d8f",
+      "pcm_sha256": "9ca324d13c70e188f338f034d3b61214c28998f2e2332049e2db765426833ff5",
+      "wall_seconds": 1.624661291949451,
+      "spoken": {
+        "words": 12,
+        "errors": 10,
+        "substitutions": 4,
+        "deletions": 0,
+        "insertions": 6
+      },
+      "written": {
+        "words": 12,
+        "errors": 10,
+        "substitutions": 4,
+        "deletions": 0,
+        "insertions": 6
+      }
+    },
+    {
+      "key": "02a1f3d63427f3ce506b",
+      "condition": "general_noisily",
+      "seconds": 13.83,
+      "audio_sha256": "7f01a200226dbd0918d746b7e4abb489d4b3649d22d5906691f06061d0d941b7",
+      "pcm_sha256": "9e231a7c1c4293ff94394e05abdf9745e22c8f9d033bf747d69e39781ab960f0",
+      "wall_seconds": 1.5484062499599531,
+      "spoken": {
+        "words": 13,
+        "errors": 8,
+        "substitutions": 6,
+        "deletions": 0,
+        "insertions": 2
+      },
+      "written": {
+        "words": 13,
+        "errors": 8,
+        "substitutions": 6,
+        "deletions": 0,
+        "insertions": 2
+      }
+    },
+    {
+      "key": "0e2b1fd9357d555c4d84",
+      "condition": "general_noisily",
+      "seconds": 7.89,
+      "audio_sha256": "c3f4937d67640dec43def4874b4e37463ff60fdebc706feef608e28c26385128",
+      "pcm_sha256": "256d0c2eb344081cb11d99253569c7e0bc1062783c3002ab5ef6c99dfed92e36",
+      "wall_seconds": 1.4294531249906868,
+      "spoken": {
+        "words": 7,
+        "errors": 5,
+        "substitutions": 3,
+        "deletions": 0,
+        "insertions": 2
+      },
+      "written": {
+        "words": 7,
+        "errors": 5,
+        "substitutions": 3,
+        "deletions": 0,
+        "insertions": 2
+      }
+    },
+    {
+      "key": "f0057b59c3d7d25b5b18",
+      "condition": "general_noisily",
+      "seconds": 8.37,
+      "audio_sha256": "632cf7595534bbb6331f3d67455e8d69aec53109cec09b80c5f358cdfb3a52a9",
+      "pcm_sha256": "fa9b8eca199358b6d578cf023280b980930e9f35c5d4c4dcfa37f1cc43396a40",
+      "wall_seconds": 1.3905352089786902,
+      "spoken": {
+        "words": 7,
+        "errors": 1,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 7,
+        "errors": 1,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "281d2a199180f103dfb9",
+      "condition": "general_noisily",
+      "seconds": 12.183375,
+      "audio_sha256": "c2aefe8495559bc74892c2f2f59b8d98d0c2034f4e022d53fc5db9ccfbae6d63",
+      "pcm_sha256": "33190fb8f7f3e6608067fab987564c813784d41cf152ee250653525b83a634d6",
+      "wall_seconds": 1.434535957989283,
+      "spoken": {
+        "words": 12,
+        "errors": 3,
+        "substitutions": 2,
+        "deletions": 1,
+        "insertions": 0
+      },
+      "written": {
+        "words": 11,
+        "errors": 2,
+        "substitutions": 2,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "98454b3e8c1757b6a2de",
+      "condition": "general_noisily",
+      "seconds": 9.99,
+      "audio_sha256": "5a2e4b44f35a4f9b53e1e1ff3945be804cd70df11fee300862767aab06529bbf",
+      "pcm_sha256": "8ddd63b06e22447b762907deb3a78df65b3c815022625ff0d41728d2a41df12f",
+      "wall_seconds": 1.4246821659617126,
+      "spoken": {
+        "words": 10,
+        "errors": 2,
+        "substitutions": 2,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 10,
+        "errors": 2,
+        "substitutions": 2,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "225c7cd73dd2b49c3470",
+      "condition": "general_noisily",
+      "seconds": 9.66,
+      "audio_sha256": "cba64170ccb4d4a4d7c6300cc54d30dfcd75d981d36f4014af0752917cdfd990",
+      "pcm_sha256": "685498d6700108d8306fd9ca022ce3ada43ef84a00101cb87192d371751d78eb",
+      "wall_seconds": 1.4811406249646097,
+      "spoken": {
+        "words": 9,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 9,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "d14429031a9633d8ac4e",
+      "condition": "general_noisily",
+      "seconds": 8.73,
+      "audio_sha256": "f0fe67cbc0465d4418c801a20ad62515f38ef6d7b787e0ac61202e4cd161d54f",
+      "pcm_sha256": "a8b0c28a2a105bcdac20508aa44a158144840f6dd73a0f253a16d11dd2161f51",
+      "wall_seconds": 1.3864519590279087,
+      "spoken": {
+        "words": 8,
+        "errors": 1,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 8,
+        "errors": 2,
+        "substitutions": 2,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "237b3f935764b4d7f2cd",
+      "condition": "general_noisily",
+      "seconds": 9.87,
+      "audio_sha256": "8296be9579fcdff820ee98c06842fb363ef642ac7b85efe707fc2bcb04e6dadd",
+      "pcm_sha256": "319593d1d2e9853c2dd6fb49ab39c33efc97b797d6fcd3c680eb92adf4fa1fd1",
+      "wall_seconds": 2.5176710420055315,
+      "spoken": {
+        "words": 11,
+        "errors": 17,
+        "substitutions": 9,
+        "deletions": 0,
+        "insertions": 8
+      },
+      "written": {
+        "words": 11,
+        "errors": 17,
+        "substitutions": 9,
+        "deletions": 0,
+        "insertions": 8
+      }
+    },
+    {
+      "key": "ac66abe2c3e59978518c",
+      "condition": "general_noisily",
+      "seconds": 11.43,
+      "audio_sha256": "cc007925666d6b3ea44efa3996ffa1d2cca26ea9dbbe117c68d4caa707782fa3",
+      "pcm_sha256": "032d0a5485e0c66fc7a715399513dc17b70e6b12b8b4733bca5e231f1bfa896b",
+      "wall_seconds": 1.472778958035633,
+      "spoken": {
+        "words": 16,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 16,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "244e1cf7ffccba13d40f",
+      "condition": "general_noisily",
+      "seconds": 9.39,
+      "audio_sha256": "abd1439eccae763ea7ef59d83b2c770dc330c3c28927e865e81842c3aab84eed",
+      "pcm_sha256": "e489a6c0fdc1f91c00b2178b016582c3366d3234bf2510e5b229ac2380086b4a",
+      "wall_seconds": 1.3800639170221984,
+      "spoken": {
+        "words": 6,
+        "errors": 1,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 1
+      },
+      "written": {
+        "words": 6,
+        "errors": 1,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 1
+      }
+    },
+    {
+      "key": "aa8520dfe005c149eedd",
+      "condition": "general_noisily",
+      "seconds": 13.8,
+      "audio_sha256": "957f3cf00c38c55c64a9f6b1f65ca5aa268869674ea8f34e4cb74915b5502d53",
+      "pcm_sha256": "018a00e909525614b9e39b81a3bcaed1e475078d71216c1d474d43a44d2b67d5",
+      "wall_seconds": 1.5907591660507023,
+      "spoken": {
+        "words": 17,
+        "errors": 2,
+        "substitutions": 1,
+        "deletions": 1,
+        "insertions": 0
+      },
+      "written": {
+        "words": 17,
+        "errors": 3,
+        "substitutions": 2,
+        "deletions": 1,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "e7655e3c2987a1c1b3f3",
+      "condition": "general_noisily",
+      "seconds": 9.72,
+      "audio_sha256": "aa584c1bd02b43c2aaa2e2e97ebec872c05d6da95105adf85862361206900f7d",
+      "pcm_sha256": "dc3a02074979de3d50f2ee0d9e924f05db5c4b8e7122c7fbc0f8ca42761e412e",
+      "wall_seconds": 1.4740659999661148,
+      "spoken": {
+        "words": 10,
+        "errors": 1,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 1
+      },
+      "written": {
+        "words": 10,
+        "errors": 1,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 1
+      }
+    },
+    {
+      "key": "d9f0d86b04ec5158d59c",
+      "condition": "general_noisily",
+      "seconds": 8.19,
+      "audio_sha256": "35c5ad5055ecf6fba2b07ae62b4e1ae6f292ef89f886a861c6a7fa69462465db",
+      "pcm_sha256": "f2c0fa286288af45ffd1d05036cc88d4b7a26eaa2e25a77f9f36444fc93f01fe",
+      "wall_seconds": 2.4051376659190282,
+      "spoken": {
+        "words": 6,
+        "errors": 20,
+        "substitutions": 5,
+        "deletions": 0,
+        "insertions": 15
+      },
+      "written": {
+        "words": 6,
+        "errors": 20,
+        "substitutions": 5,
+        "deletions": 0,
+        "insertions": 15
+      }
+    },
+    {
+      "key": "68aa2c7b89b890627d68",
+      "condition": "general_noisily",
+      "seconds": 14.76,
+      "audio_sha256": "beb36ee7b6ff8227788b9c7e386deb3d463ae7b0e5967f0564f313e1f2fe0146",
+      "pcm_sha256": "43186dfa657d0c914f84a24faadd5390da203eb559026b56f5b91dd719cdd1b3",
+      "wall_seconds": 1.5295860830228776,
+      "spoken": {
+        "words": 15,
+        "errors": 8,
+        "substitutions": 7,
+        "deletions": 0,
+        "insertions": 1
+      },
+      "written": {
+        "words": 15,
+        "errors": 8,
+        "substitutions": 7,
+        "deletions": 0,
+        "insertions": 1
+      }
+    },
+    {
+      "key": "80f8b673ed60b75ef54f",
+      "condition": "general_noisily",
+      "seconds": 16.5,
+      "audio_sha256": "4b541947de42dbe7f708f851b52c65568c82cf44082aaa01f9ec5b47d91c4ec0",
+      "pcm_sha256": "bf0ec8ab4c71a13ae56df5db9b93b7306c7cb7a5c91035a3563bcae3a8417878",
+      "wall_seconds": 1.5986920829163864,
+      "spoken": {
+        "words": 21,
+        "errors": 1,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 1
+      },
+      "written": {
+        "words": 21,
+        "errors": 1,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 1
+      }
+    },
+    {
+      "key": "70d60ae338d947b87d9a",
+      "condition": "general_noisily",
+      "seconds": 11.85,
+      "audio_sha256": "5a1ea358b124cab0a2df2cf4872ac30e27411c21da1170d07129118c21ad8c58",
+      "pcm_sha256": "c8320ae38dcba886f9e68111354655553ebc3a4552e247794f8d3e3791b520fc",
+      "wall_seconds": 1.4550028330413625,
+      "spoken": {
+        "words": 14,
+        "errors": 4,
+        "substitutions": 3,
+        "deletions": 1,
+        "insertions": 0
+      },
+      "written": {
+        "words": 13,
+        "errors": 3,
+        "substitutions": 3,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "7043216867735bb3dfd2",
+      "condition": "general_noisily",
+      "seconds": 9.54875,
+      "audio_sha256": "c649dc21ba55d6177cf75b9009b8d6b3f4878e5cf11748b22d7a334774e8abd9",
+      "pcm_sha256": "07684a9666447a3dc1fcc35605828e995e5b1a30947a125ee9cf313532beae4e",
+      "wall_seconds": 1.3563822909491137,
+      "spoken": {
+        "words": 7,
+        "errors": 1,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 7,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "66a74e0e537d8a817dee",
+      "condition": "general_noisily",
+      "seconds": 10.82175,
+      "audio_sha256": "10534e73586e78167d6d5c51157531de7d3e44bfa0b14ba0f1300a6b1814c179",
+      "pcm_sha256": "32d41e2fb67f85773ee0463949d2fe4641152eae5554ac6eebc993ee0e669f57",
+      "wall_seconds": 1.3962090000277385,
+      "spoken": {
+        "words": 9,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 9,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "69205bc4570c08e48cd8",
+      "condition": "general_noisily",
+      "seconds": 8.79,
+      "audio_sha256": "01992d862a026c6467832b148c562b090f0b7375614a9148cf3a027ebe0e23e7",
+      "pcm_sha256": "da88afce05ec23dd2c36f40bdbb6512c22ca8f54ce5e6d4a5d1c7d96670fe798",
+      "wall_seconds": 1.3742192089557648,
+      "spoken": {
+        "words": 9,
+        "errors": 1,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 9,
+        "errors": 1,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "bb37de9f495ad28ea6ac",
+      "condition": "general_noisily",
+      "seconds": 13.65,
+      "audio_sha256": "04d1de2457237ce7be27bd962df859e8ff4085e0b15ef5bc7786a7d38feefb40",
+      "pcm_sha256": "86ef10e653cd06b7dc2be7d0fff4f501bf17f99dfdb41a005926f32d853dc386",
+      "wall_seconds": 1.4678782919654623,
+      "spoken": {
+        "words": 12,
+        "errors": 9,
+        "substitutions": 4,
+        "deletions": 1,
+        "insertions": 4
+      },
+      "written": {
+        "words": 12,
+        "errors": 9,
+        "substitutions": 4,
+        "deletions": 1,
+        "insertions": 4
+      }
+    },
+    {
+      "key": "9be2b4356209120bf014",
+      "condition": "general_noisily",
+      "seconds": 8.55,
+      "audio_sha256": "caceff9605ce437d28d58abe5190a5e1fe30e46c4efcb4b5b84c3130bc39dc08",
+      "pcm_sha256": "7534b244968b4e6d264f7dfd455ebeb16b3e40c6c03c59c9b480a4e40bcca0ce",
+      "wall_seconds": 1.4822692909510806,
+      "spoken": {
+        "words": 8,
+        "errors": 3,
+        "substitutions": 3,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 8,
+        "errors": 3,
+        "substitutions": 3,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "e823d362b8f7943aaf03",
+      "condition": "general_noisily",
+      "seconds": 8.43,
+      "audio_sha256": "cd06b2c8a34dcd888960d76ea2514e4e53ccc7df906a827097d59bea0e5e4678",
+      "pcm_sha256": "c54c6d0b7fef82eb00a2e5b87bdfb13906bc6e47a76a5ab4904774e0a2491624",
+      "wall_seconds": 1.3724345410009846,
+      "spoken": {
+        "words": 10,
+        "errors": 2,
+        "substitutions": 1,
+        "deletions": 1,
+        "insertions": 0
+      },
+      "written": {
+        "words": 10,
+        "errors": 2,
+        "substitutions": 1,
+        "deletions": 1,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "653e72ebbe2e670804b6",
+      "condition": "general_noisily",
+      "seconds": 10.5,
+      "audio_sha256": "148cb49ab6069e8d96859a3907aad87cbdd22b5c9f7c5902f2e665d127a94082",
+      "pcm_sha256": "24d8bb0e1884caec8d6d3b164faa0eb8b0cbd2535cec25856eda5101e4728df6",
+      "wall_seconds": 1.4321387499803677,
+      "spoken": {
+        "words": 11,
+        "errors": 5,
+        "substitutions": 4,
+        "deletions": 1,
+        "insertions": 0
+      },
+      "written": {
+        "words": 11,
+        "errors": 6,
+        "substitutions": 5,
+        "deletions": 1,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "7c8967b32521177946d2",
+      "condition": "general_noisily",
+      "seconds": 8.85,
+      "audio_sha256": "f742323c9fc689588fe5af8630544cb347354cc9288f1f3f41dd22628f051a18",
+      "pcm_sha256": "b8af9f4f49b6fe31e2c8ecb069999fdfa61198d2804f977015a31034f5e1f02e",
+      "wall_seconds": 1.3943862080341205,
+      "spoken": {
+        "words": 8,
+        "errors": 2,
+        "substitutions": 2,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 8,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "42ef4a66e4aa2fc3c4dd",
+      "condition": "general_noisily",
+      "seconds": 11.61,
+      "audio_sha256": "aa0c982df53248945599d6e13090f570e91600c88bc2e84cbfc85a5a2515ca94",
+      "pcm_sha256": "69a9b03f1f804309732bcc13998772c1d8e3e311f7c0c5919ee9e7da948c1b6f",
+      "wall_seconds": 1.4581560420338064,
+      "spoken": {
+        "words": 17,
+        "errors": 1,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 17,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "47725502849792f8609b",
+      "condition": "general_noisily",
+      "seconds": 8.34,
+      "audio_sha256": "8f27b3e5655f21ef6db1835804b9b9cfef3aea221dad9881c77d3c460c50f594",
+      "pcm_sha256": "53fd43111a5267f905bb467713e3259e71f5e290e858a3574b62817ec23e4cbf",
+      "wall_seconds": 1.3864737501135096,
+      "spoken": {
+        "words": 9,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 9,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "71e252586c81ed43ad19",
+      "condition": "general_noisily",
+      "seconds": 12.15,
+      "audio_sha256": "47eafbe4c643eae255f713237c8e82abd22d5004535eaf27236d5415a3549e18",
+      "pcm_sha256": "4bb6c0d2b023dd0729b46685991f3ed134120a3b2823df8f7fb0588d76815d86",
+      "wall_seconds": 1.6775487499544397,
+      "spoken": {
+        "words": 10,
+        "errors": 25,
+        "substitutions": 8,
+        "deletions": 0,
+        "insertions": 17
+      },
+      "written": {
+        "words": 10,
+        "errors": 25,
+        "substitutions": 8,
+        "deletions": 0,
+        "insertions": 17
+      }
+    },
+    {
+      "key": "2236ced09808b3998e92",
+      "condition": "general_noisily",
+      "seconds": 12.18,
+      "audio_sha256": "7e66b87f080b0303a207b5d6338aee4e01496d6d3277d4da9e4e1c0041a3b68d",
+      "pcm_sha256": "da87f027a81a65d03274705c7291af1338b75cb3d7200a1bf170f7e6f7096723",
+      "wall_seconds": 1.3974431669339538,
+      "spoken": {
+        "words": 10,
+        "errors": 4,
+        "substitutions": 3,
+        "deletions": 0,
+        "insertions": 1
+      },
+      "written": {
+        "words": 10,
+        "errors": 4,
+        "substitutions": 3,
+        "deletions": 0,
+        "insertions": 1
+      }
+    },
+    {
+      "key": "0c7b42f75c2f5897e9be",
+      "condition": "general_noisily",
+      "seconds": 8.7,
+      "audio_sha256": "5db63a14d325c7911098a2f5b04f7b3314045b0caab6b6a32f8771febb9fc520",
+      "pcm_sha256": "70dea7bdbc8639229310557eab41c24ee6723abd11526948c4ee9ef85b618f2d",
+      "wall_seconds": 1.3616653749486431,
+      "spoken": {
+        "words": 7,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 7,
+        "errors": 1,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "6f0f7bfe14df91370799",
+      "condition": "general_noisily",
+      "seconds": 13.38,
+      "audio_sha256": "3c65dfd4fbd09122f84fc9a649995dd15bb4347c24a8be7df9ec89bf0b791d67",
+      "pcm_sha256": "03c18d91eee9faedf4915494248db5023722712a49f627b2ef9722a3d7758f7f",
+      "wall_seconds": 1.5495068749878556,
+      "spoken": {
+        "words": 17,
+        "errors": 2,
+        "substitutions": 2,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 17,
+        "errors": 2,
+        "substitutions": 2,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "0ece53b93e3c135861cb",
+      "condition": "general_noisily",
+      "seconds": 8.46,
+      "audio_sha256": "d318551910e5d54cd34ea927006296e306e0b6e219773694cf87465efc3a8fea",
+      "pcm_sha256": "10d23126c5f70579a614e7339f7d5fcb264feecab91e40a10ba54149ba6af124",
+      "wall_seconds": 1.396168915904127,
+      "spoken": {
+        "words": 8,
+        "errors": 6,
+        "substitutions": 2,
+        "deletions": 4,
+        "insertions": 0
+      },
+      "written": {
+        "words": 8,
+        "errors": 6,
+        "substitutions": 2,
+        "deletions": 4,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "46d96e42420cc2ea0a98",
+      "condition": "general_noisily",
+      "seconds": 10.95,
+      "audio_sha256": "e7c64f44105659b507b53d6f9625d8db832a2fcf9939ac9cbefc1a08806b88ea",
+      "pcm_sha256": "9a7be222d35582aef1dd1cb8684ac628bc094243c68794c1aa1e0b20a344a329",
+      "wall_seconds": 1.3910354160470888,
+      "spoken": {
+        "words": 10,
+        "errors": 1,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 10,
+        "errors": 2,
+        "substitutions": 2,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "2c20bde5d74372026eae",
+      "condition": "general_noisily",
+      "seconds": 12.15,
+      "audio_sha256": "b9b8de69b2450efbd272f9f78102eaf8d2410d713598581c649aadf0d0fffb04",
+      "pcm_sha256": "92886d51bd9e2e3f43afec92979a1a9ded6c3c430455971231ca73d72658fa99",
+      "wall_seconds": 1.431353957974352,
+      "spoken": {
+        "words": 14,
+        "errors": 3,
+        "substitutions": 2,
+        "deletions": 1,
+        "insertions": 0
+      },
+      "written": {
+        "words": 14,
+        "errors": 4,
+        "substitutions": 3,
+        "deletions": 1,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "76528e60ea228d62d335",
+      "condition": "general_noisily",
+      "seconds": 12.0795,
+      "audio_sha256": "c4c1cc7d79a184b34b8669e6ed1ef97398ce241ddbf23d17d7c676cf4c456154",
+      "pcm_sha256": "75ca726e17155f161f2d9f907c4662bb78b8f0d62c7751472732f32dba9b661e",
+      "wall_seconds": 1.6469881249358878,
+      "spoken": {
+        "words": 14,
+        "errors": 23,
+        "substitutions": 7,
+        "deletions": 2,
+        "insertions": 14
+      },
+      "written": {
+        "words": 14,
+        "errors": 23,
+        "substitutions": 7,
+        "deletions": 2,
+        "insertions": 14
+      }
+    },
+    {
+      "key": "492ea6757c8841809ce4",
+      "condition": "general_noisily",
+      "seconds": 9.3,
+      "audio_sha256": "d5463f7785465e8ea28d26e867dda8a9704413be165c5e495d10e7e52fafff2b",
+      "pcm_sha256": "920d027a568933c6cd6470ed8e438392dde09612a0d84fbefc8144efbd4c79af",
+      "wall_seconds": 1.3806059169583023,
+      "spoken": {
+        "words": 7,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 7,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "93d7abeaddac85156e74",
+      "condition": "general_noisily",
+      "seconds": 10.05,
+      "audio_sha256": "54bffe6b81f1b5b4fa73e7b9e5ea33aa829363243bbf3cda465d68fe9487f375",
+      "pcm_sha256": "78dbe695775731e4ee2a2de1fdb29ee1ac57e35d17c878e08338b714f4b6636c",
+      "wall_seconds": 1.4064693748950958,
+      "spoken": {
+        "words": 9,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 9,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "1ed4fcba915709441c71",
+      "condition": "general_noisily",
+      "seconds": 7.23,
+      "audio_sha256": "d9a9e6f61f8cf116cc207b41b8adec4010343aa545d3d559d562408b57cfaefb",
+      "pcm_sha256": "d396df96565bea64ee4458d3a92ee42bb9a2330e99d677796278896c2f3066cf",
+      "wall_seconds": 1.3368201249977574,
+      "spoken": {
+        "words": 5,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 5,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "ef42512b0b3c2fcb26b1",
+      "condition": "general_noisily",
+      "seconds": 9.15,
+      "audio_sha256": "679d8f5dc2ebc4398d4bcb98fe84c0159103e4b9abadebb4dd5045a6f2631fb8",
+      "pcm_sha256": "24f95421ef3f4b7ee3c0829f57c75c7cc2fbb96a43735c535e1501b2f3b604ba",
+      "wall_seconds": 1.390971208922565,
+      "spoken": {
+        "words": 8,
+        "errors": 2,
+        "substitutions": 2,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 8,
+        "errors": 2,
+        "substitutions": 2,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "e3340ecf7c3564c32724",
+      "condition": "general_noisily",
+      "seconds": 9.39,
+      "audio_sha256": "f6d49e9ef341e882376526e926d131b498c838c6f973ae6bf267e862db6b01a1",
+      "pcm_sha256": "78d958d207da84c7aae355cfe380c91c23143375516026a18edf9ddba52c0ba8",
+      "wall_seconds": 1.4267814999911934,
+      "spoken": {
+        "words": 11,
+        "errors": 5,
+        "substitutions": 3,
+        "deletions": 2,
+        "insertions": 0
+      },
+      "written": {
+        "words": 11,
+        "errors": 5,
+        "substitutions": 3,
+        "deletions": 2,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "e5fdf5de4938be6c6229",
+      "condition": "general_noisily",
+      "seconds": 8.22,
+      "audio_sha256": "9acd97e48996545da073b00a547dffa4ea069a8acddecbd0f528d270ee1ab034",
+      "pcm_sha256": "028de246a69ec4ca9560c2f99a92628a04c8900f25d6dcee25bfbc8930d6dab0",
+      "wall_seconds": 1.3476898750523105,
+      "spoken": {
+        "words": 6,
+        "errors": 6,
+        "substitutions": 6,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 6,
+        "errors": 6,
+        "substitutions": 6,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "b5a41607df3714c1d064",
+      "condition": "general_noisily",
+      "seconds": 10.96525,
+      "audio_sha256": "50fbd942f7764671bbdd926112431fbbea096f4ed0e30b17704540b41ec5df79",
+      "pcm_sha256": "f8a65bdea6ef50d841775955146a8d2525b1d66c3ad74f1e8a2990a7a43768eb",
+      "wall_seconds": 1.429530750028789,
+      "spoken": {
+        "words": 9,
+        "errors": 1,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 9,
+        "errors": 1,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "4c255fa9b3afc54f3022",
+      "condition": "general_noisily",
+      "seconds": 22.571375,
+      "audio_sha256": "a0e0e61b6649f324a78b40df0a1f4afc4e9a95f8b6791fb9a899b61c89cb48f7",
+      "pcm_sha256": "98ef2c3b6f514305d8c033987792cd0a93de8c63687f0ff1c84a6c9260c9caf2",
+      "wall_seconds": 1.5680492500541732,
+      "spoken": {
+        "words": 25,
+        "errors": 10,
+        "substitutions": 7,
+        "deletions": 3,
+        "insertions": 0
+      },
+      "written": {
+        "words": 22,
+        "errors": 1,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "427077b69bef3ff72edf",
+      "condition": "general_noisily",
+      "seconds": 9.33,
+      "audio_sha256": "64a4082cc0f677755f88c2650cdb1c05f13166996ae3f966ccddb8102818717d",
+      "pcm_sha256": "3938d150744dc577149fd9869195dd80e632aad38c9deb506bdfecf19013ed56",
+      "wall_seconds": 1.3924803339177743,
+      "spoken": {
+        "words": 8,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 8,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "56e815e310165831aec3",
+      "condition": "general_noisily",
+      "seconds": 12.23225,
+      "audio_sha256": "5493c1daf19137c1e9476fc15465ad197ba77fa8ad6d05eedd7d6721739727de",
+      "pcm_sha256": "4afe451e5e27b319fb73254684517a189986b936cb72ea833d1feb1d34983757",
+      "wall_seconds": 1.4295488329371437,
+      "spoken": {
+        "words": 13,
+        "errors": 1,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 13,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "59eb215f8900672536ee",
+      "condition": "general_noisily",
+      "seconds": 8.91,
+      "audio_sha256": "b60a8354d9da36a2b1926f9d6de8488d27eb8af044dec65648a4e1a9f22213db",
+      "pcm_sha256": "22711103f479373f4f5fa3b61b26f0f4bd7805334ce888195449038509c6ec29",
+      "wall_seconds": 1.3593644590582699,
+      "spoken": {
+        "words": 8,
+        "errors": 1,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 8,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "0cb38da61d4d288bd286",
+      "condition": "general_noisily",
+      "seconds": 16.92,
+      "audio_sha256": "41488bf3c61f067ed794d5fb8c16fd45fae1ce59879ab972eda3feb2c51cc49c",
+      "pcm_sha256": "93d78404000de2a0280ad0b1f7bbb41efe1328a8fb95718221f33d4e977a6066",
+      "wall_seconds": 1.6068390420405194,
+      "spoken": {
+        "words": 21,
+        "errors": 6,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 5
+      },
+      "written": {
+        "words": 21,
+        "errors": 6,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 5
+      }
+    },
+    {
+      "key": "e32174240b8814145789",
+      "condition": "general_noisily",
+      "seconds": 11.469875,
+      "audio_sha256": "e6d7db20ef962d334dc2f217515ba73ce0ac6bcc20beaa6e7a0ba6b752d83695",
+      "pcm_sha256": "e0cebab39388f75b2321153a1d9ff6938dceb7eb07bb4ec9806e6815324f16a0",
+      "wall_seconds": 1.4977837080368772,
+      "spoken": {
+        "words": 11,
+        "errors": 1,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 1
+      },
+      "written": {
+        "words": 11,
+        "errors": 1,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 1
+      }
+    },
+    {
+      "key": "ae9fe7282af8eed0f9ee",
+      "condition": "general_noisily",
+      "seconds": 8.58,
+      "audio_sha256": "11b22bf8a364ca478a81d50167f7371b8085123b557b6fcd9c9e74bc956d773c",
+      "pcm_sha256": "1d72ce855866144c528ca2a071fbdc68f0c65f57495d51f79e4bcff8101e54ce",
+      "wall_seconds": 1.3957123750587925,
+      "spoken": {
+        "words": 9,
+        "errors": 1,
+        "substitutions": 0,
+        "deletions": 1,
+        "insertions": 0
+      },
+      "written": {
+        "words": 9,
+        "errors": 1,
+        "substitutions": 0,
+        "deletions": 1,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "9ec18d66dd2ef494b52d",
+      "condition": "general_noisily",
+      "seconds": 9.09,
+      "audio_sha256": "1018cee4ff94efca5d2d0bfcb58dcc2f2d92b32981ceaa913fd5e589b3593429",
+      "pcm_sha256": "71ef51437a313e6c3dce29dfb4d4a41511241a7c6511ce7ed01d4d24f523fedd",
+      "wall_seconds": 1.4008565420517698,
+      "spoken": {
+        "words": 13,
+        "errors": 4,
+        "substitutions": 2,
+        "deletions": 1,
+        "insertions": 1
+      },
+      "written": {
+        "words": 13,
+        "errors": 4,
+        "substitutions": 2,
+        "deletions": 1,
+        "insertions": 1
+      }
+    },
+    {
+      "key": "c72063fd77595d384fc7",
+      "condition": "general_noisily",
+      "seconds": 8.64,
+      "audio_sha256": "c15d8b4610ffd3d0e48a744328825582ba8186e5fa845f88cae9a8e56d6466c1",
+      "pcm_sha256": "4d594a4395ab037f347620324c6f150cd4eec1f86ea238168c6d9d92bd9ff7f0",
+      "wall_seconds": 1.3568802089430392,
+      "spoken": {
+        "words": 8,
+        "errors": 2,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 1
+      },
+      "written": {
+        "words": 8,
+        "errors": 2,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 1
+      }
+    },
+    {
+      "key": "fdd59a14f775dcbc08ad",
+      "condition": "general_noisily",
+      "seconds": 10.92,
+      "audio_sha256": "292a3ddd76e7a64f48ef9aa96042b6cec206531f4dd1dfd732d19641afb82a2b",
+      "pcm_sha256": "20b421c3b12de07fe3c00356b63c0b13eba3edbb61d5f64c4d3d8e6cba03d5e6",
+      "wall_seconds": 1.3813865419942886,
+      "spoken": {
+        "words": 8,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 8,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "3827bf6be44d927db801",
+      "condition": "general_noisily",
+      "seconds": 10.56,
+      "audio_sha256": "6b54ace0009308341114a44e78a55ee1ab4a58aa7393b8e798eb405c86e645f0",
+      "pcm_sha256": "dc67316447bb471559a74314ae7240ac6884016eb896ea4a7471cea18bcd5718",
+      "wall_seconds": 1.4212112920358777,
+      "spoken": {
+        "words": 11,
+        "errors": 2,
+        "substitutions": 2,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 11,
+        "errors": 2,
+        "substitutions": 2,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "4db79b698bb6bfb8d457",
+      "condition": "general_noisily",
+      "seconds": 11.4,
+      "audio_sha256": "6fad84945335447650188245b12de0f544bd365100403b8121e67c5a1fba6953",
+      "pcm_sha256": "a6c31422188d1ffc44f235c2d22b021084e23fd92964f46c4842637d9904f197",
+      "wall_seconds": 1.515983916935511,
+      "spoken": {
+        "words": 13,
+        "errors": 1,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 13,
+        "errors": 1,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "b353165a270b207ac824",
+      "condition": "general_noisily",
+      "seconds": 9.96,
+      "audio_sha256": "72fe55b4e7dbf8a8cec87d8d5101849a56bcc40859c64487be1002c3c1534afd",
+      "pcm_sha256": "2f75e476f51604490d2b1991cf845e8d54a413765ff7aaa51c80ea6735dd7722",
+      "wall_seconds": 1.587813416030258,
+      "spoken": {
+        "words": 13,
+        "errors": 8,
+        "substitutions": 3,
+        "deletions": 0,
+        "insertions": 5
+      },
+      "written": {
+        "words": 13,
+        "errors": 8,
+        "substitutions": 3,
+        "deletions": 0,
+        "insertions": 5
+      }
+    },
+    {
+      "key": "2cd0e0bcbd0805660b82",
+      "condition": "general_noisily",
+      "seconds": 8.76,
+      "audio_sha256": "d12b1074d6f73a765a76f909a473ad94a8e9d4cdd99ff14df398f1559da546d4",
+      "pcm_sha256": "ebec5322304c017f0ce5d25c7a9c9a4c7ab4d8e72ae34e2a769b6f3a26f37158",
+      "wall_seconds": 1.4587765419855714,
+      "spoken": {
+        "words": 10,
+        "errors": 9,
+        "substitutions": 8,
+        "deletions": 0,
+        "insertions": 1
+      },
+      "written": {
+        "words": 10,
+        "errors": 9,
+        "substitutions": 8,
+        "deletions": 0,
+        "insertions": 1
+      }
+    },
+    {
+      "key": "ed816c82b128e9cf60d0",
+      "condition": "general_noisily",
+      "seconds": 14.22,
+      "audio_sha256": "7ec9cf147a9083305519d4b5b78fe368bc010fba3ce41d410bca5e4351f2484a",
+      "pcm_sha256": "8b520e285c4e6cd68d6f7f04686c3523d2eda47b56fe2781a0216b0ae15ba90b",
+      "wall_seconds": 1.5586506670806557,
+      "spoken": {
+        "words": 23,
+        "errors": 11,
+        "substitutions": 9,
+        "deletions": 0,
+        "insertions": 2
+      },
+      "written": {
+        "words": 23,
+        "errors": 11,
+        "substitutions": 9,
+        "deletions": 0,
+        "insertions": 2
+      }
+    },
+    {
+      "key": "7e172cffa99db8d9a823",
+      "condition": "general_noisily",
+      "seconds": 10.2,
+      "audio_sha256": "4e5846909b5d5deada0378576026c51ab646a3a20eb5aee088d33a5791d5d957",
+      "pcm_sha256": "617cced429b46589f886be677040519f92066e65b3ca698c9d881293e902203b",
+      "wall_seconds": 1.4137435409938917,
+      "spoken": {
+        "words": 10,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 10,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "3425a255e28fb195503d",
+      "condition": "general_noisily",
+      "seconds": 10.38,
+      "audio_sha256": "d8d6858ea67f76262fcba6e92b6f9a86624200cdcd32a4d52aadd330e99315f9",
+      "pcm_sha256": "edf08f425068a4dbcb424ab2bc5fad258f4dc0b48b79bc8ce08bc728c12566b3",
+      "wall_seconds": 1.4546242919750512,
+      "spoken": {
+        "words": 11,
+        "errors": 3,
+        "substitutions": 2,
+        "deletions": 0,
+        "insertions": 1
+      },
+      "written": {
+        "words": 11,
+        "errors": 3,
+        "substitutions": 2,
+        "deletions": 0,
+        "insertions": 1
+      }
+    },
+    {
+      "key": "52fcee32fd23dc992a11",
+      "condition": "general_noisily",
+      "seconds": 10.26,
+      "audio_sha256": "444e59bdfd912be7e8ca2a76db95bed9e77b0d35611f4de310cdb34b12f59c51",
+      "pcm_sha256": "6965af9080c993e63059711ffa0e7b4fc702ad80bd0eec5e9bd6641cc57be5cd",
+      "wall_seconds": 1.4145165409427136,
+      "spoken": {
+        "words": 10,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 10,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "3eb8c66ceb00c096fb32",
+      "condition": "general_noisily",
+      "seconds": 9.96,
+      "audio_sha256": "97248309ea1aa933b3cd7f5cc9bd8e0f56678ee16a03f28c5083dd6e07ccd87f",
+      "pcm_sha256": "c9e5c4384670a550fea82b049ba977aec9734313ec12acc37af0e98594f7d479",
+      "wall_seconds": 1.4416877499315888,
+      "spoken": {
+        "words": 13,
+        "errors": 5,
+        "substitutions": 4,
+        "deletions": 0,
+        "insertions": 1
+      },
+      "written": {
+        "words": 13,
+        "errors": 4,
+        "substitutions": 3,
+        "deletions": 0,
+        "insertions": 1
+      }
+    },
+    {
+      "key": "c2e21f1fbc9f44a5af34",
+      "condition": "general_noisily",
+      "seconds": 9.667125,
+      "audio_sha256": "c3deb53da360a762e2387f2843eaae6b09cc1286de2b2ec8b37a3fa7c64bc346",
+      "pcm_sha256": "a5a3df3ce0bcd34a4670494c31bf333c4e1e9423a46645997f44f195bb4c2a1c",
+      "wall_seconds": 1.3808092090766877,
+      "spoken": {
+        "words": 4,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 4,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "fb88f5927d4cfbe14696",
+      "condition": "general_noisily",
+      "seconds": 16.828,
+      "audio_sha256": "646244697a0b71b872815c77bf374e25e7019b0a0ab73eb9531a62198287792c",
+      "pcm_sha256": "476ebcdfca2b155762db1a93d55af54494da3ce5fd353ec5e5331fc2c068a0e3",
+      "wall_seconds": 1.5169447499793023,
+      "spoken": {
+        "words": 23,
+        "errors": 13,
+        "substitutions": 11,
+        "deletions": 1,
+        "insertions": 1
+      },
+      "written": {
+        "words": 22,
+        "errors": 11,
+        "substitutions": 10,
+        "deletions": 0,
+        "insertions": 1
+      }
+    },
+    {
+      "key": "313949425a3a54f48ba1",
+      "condition": "general_noisily",
+      "seconds": 8.49,
+      "audio_sha256": "b9cdc9bf814e69f5bbfd8493ab7ed9c5f4ce52060998c336120288220452f1c4",
+      "pcm_sha256": "aa3e18d4d6a14bb22d8ad387a5c3ae139de4472c7ef259866aad69fb936a63f1",
+      "wall_seconds": 1.4215560830198228,
+      "spoken": {
+        "words": 7,
+        "errors": 3,
+        "substitutions": 2,
+        "deletions": 0,
+        "insertions": 1
+      },
+      "written": {
+        "words": 7,
+        "errors": 3,
+        "substitutions": 2,
+        "deletions": 0,
+        "insertions": 1
+      }
+    },
+    {
+      "key": "edc67afd3aebb49a19ed",
+      "condition": "general_noisily",
+      "seconds": 10.23,
+      "audio_sha256": "7c8d94194931add77cc8a4c81b7deae7cba26ad6e97e25b324f734bcbb358978",
+      "pcm_sha256": "6708498120f64037ec2fea7db8ee12c376eb02adb48b701dfd4bb0df9613d66f",
+      "wall_seconds": 2.4734595000045374,
+      "spoken": {
+        "words": 11,
+        "errors": 12,
+        "substitutions": 5,
+        "deletions": 1,
+        "insertions": 6
+      },
+      "written": {
+        "words": 11,
+        "errors": 12,
+        "substitutions": 5,
+        "deletions": 1,
+        "insertions": 6
+      }
+    },
+    {
+      "key": "c26daeca1057414d3dea",
+      "condition": "general_noisily",
+      "seconds": 9.69,
+      "audio_sha256": "963e37daa7160e03b5f6c838a2237424c94afe5364ff72a755d0b8aef69a6501",
+      "pcm_sha256": "b2a5a77135ad3baaf79488ed3c8f4b48321914840ce57ed6456673a8fd7e855e",
+      "wall_seconds": 1.3968358339043334,
+      "spoken": {
+        "words": 8,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 8,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "99de2591356e6b8406e2",
+      "condition": "general_noisily",
+      "seconds": 10.83,
+      "audio_sha256": "405cfa857afdd83cb8bdec92e903f9fba6577450a5c871dd7ddf9a86d28f3514",
+      "pcm_sha256": "99b2a8d05a3edd0eb703b682eb44a9d6c6b0ad84817fd1ec35dfec884cc2ad99",
+      "wall_seconds": 1.4703531669219956,
+      "spoken": {
+        "words": 12,
+        "errors": 2,
+        "substitutions": 2,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 12,
+        "errors": 2,
+        "substitutions": 2,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "7b56075b81b2ae7302dc",
+      "condition": "general_noisily",
+      "seconds": 10.92,
+      "audio_sha256": "3c7a584cb9729a275056d23c7a0e32c4e786b5caae9762419f8c5610d4f1a502",
+      "pcm_sha256": "c12235bb32ad11165be1724ff4f678aa8d62e8f23ca138ea80864c61b67149f6",
+      "wall_seconds": 1.4623140840558335,
+      "spoken": {
+        "words": 15,
+        "errors": 2,
+        "substitutions": 2,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 14,
+        "errors": 2,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 1
+      }
+    },
+    {
+      "key": "a1c15603c6dbf3300a85",
+      "condition": "general_noisily",
+      "seconds": 9.21,
+      "audio_sha256": "aadc5f2165416f851aa818254cdb72f3ac23912c839e2401953b9e33d8739d4d",
+      "pcm_sha256": "52b5aca039e859995052ac60b3bd804d730b4896da6ceeb07718b1d44fa8df9b",
+      "wall_seconds": 1.3891972500132397,
+      "spoken": {
+        "words": 8,
+        "errors": 1,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 1
+      },
+      "written": {
+        "words": 8,
+        "errors": 1,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 1
+      }
+    },
+    {
+      "key": "ca995d86b15261de1e67",
+      "condition": "general_noisily",
+      "seconds": 8.43,
+      "audio_sha256": "1b12d8ae35ef4476758a670dcef69478a0036eaa3981a5ecdd4a4bce19f33a20",
+      "pcm_sha256": "a919dc85ab34b4e83f9104cd6ee634986ec9cbbbd573e3dfb1e9ea9d014b7659",
+      "wall_seconds": 1.3759292080067098,
+      "spoken": {
+        "words": 9,
+        "errors": 5,
+        "substitutions": 4,
+        "deletions": 1,
+        "insertions": 0
+      },
+      "written": {
+        "words": 8,
+        "errors": 3,
+        "substitutions": 3,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "3414405f2c041898a698",
+      "condition": "general_noisily",
+      "seconds": 9.0,
+      "audio_sha256": "54da526d1c10487a15dbfbbb2a6f8aeb69b0cf8d6d548a145832c5e710528b6e",
+      "pcm_sha256": "4c9deb52bb7fe138102be176d07daabfb845f8cccc2f0e5059e81e72ee30d3ba",
+      "wall_seconds": 1.4120949161006138,
+      "spoken": {
+        "words": 8,
+        "errors": 7,
+        "substitutions": 6,
+        "deletions": 1,
+        "insertions": 0
+      },
+      "written": {
+        "words": 8,
+        "errors": 7,
+        "substitutions": 6,
+        "deletions": 1,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "4c1d575068196508ba80",
+      "condition": "general_noisily",
+      "seconds": 9.96,
+      "audio_sha256": "3aa449e98d085305df6603e08acde7d7256e72654b4d0eb9bbe44654405f94b1",
+      "pcm_sha256": "a0e08d00e5f3ccefa0abc8e03a0e746a12d064172db4da9d271430a7fc665ead",
+      "wall_seconds": 1.3826722089434043,
+      "spoken": {
+        "words": 8,
+        "errors": 1,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 8,
+        "errors": 1,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "7f6bebe653c8d740051c",
+      "condition": "general_noisily",
+      "seconds": 12.33,
+      "audio_sha256": "4baf4f04f26b7d55b3579670ebcd04381782604182c5de0290ac0129524d4af3",
+      "pcm_sha256": "94d04a6cb613c0f5674bc9ab5a48d10763db178a3bb4176f163cf38286aeb22c",
+      "wall_seconds": 1.4935081669827923,
+      "spoken": {
+        "words": 8,
+        "errors": 5,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 5
+      },
+      "written": {
+        "words": 9,
+        "errors": 7,
+        "substitutions": 1,
+        "deletions": 1,
+        "insertions": 5
+      }
+    },
+    {
+      "key": "fc2914051c833c8782dd",
+      "condition": "general_noisily",
+      "seconds": 9.72,
+      "audio_sha256": "63c7599b4eca76dc7c003f94b34bc23ed39188980c79dbe7516ad32761963bf8",
+      "pcm_sha256": "f12033672f19941ca81185c35721ad3cfad5a7f20d7b78333a9f57fbdef36d0f",
+      "wall_seconds": 1.354912166018039,
+      "spoken": {
+        "words": 9,
+        "errors": 2,
+        "substitutions": 2,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 10,
+        "errors": 4,
+        "substitutions": 3,
+        "deletions": 1,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "dd64cec647a19b05152f",
+      "condition": "general_noisily",
+      "seconds": 9.81,
+      "audio_sha256": "2a307ca89706656ed1fed222e5692a22506aabb7062546820b945b2793f27e89",
+      "pcm_sha256": "d8af51278d6d7323057133d0a13e5782355c43fea4300cb4ee0e1132fed2f4d6",
+      "wall_seconds": 1.7371746249264106,
+      "spoken": {
+        "words": 10,
+        "errors": 26,
+        "substitutions": 9,
+        "deletions": 0,
+        "insertions": 17
+      },
+      "written": {
+        "words": 10,
+        "errors": 26,
+        "substitutions": 9,
+        "deletions": 0,
+        "insertions": 17
+      }
+    },
+    {
+      "key": "e4ca3bd732770b684f78",
+      "condition": "general_noisily",
+      "seconds": 9.3,
+      "audio_sha256": "5d928a7c6ac28a6ce55d59a13568e4f1dddc5992bb56dd3923a94c836006a0e6",
+      "pcm_sha256": "f52123a0b2dc4169779da3d351556c9e4b51771ff72f843177e8ebdfd9201362",
+      "wall_seconds": 1.394515166990459,
+      "spoken": {
+        "words": 9,
+        "errors": 1,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 9,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "26ba4b6521a921b362fb",
+      "condition": "general_noisily",
+      "seconds": 11.13,
+      "audio_sha256": "962ab512c8227b6bba1dcddf68ee5639873512e7393aa7278c3a2d92f8995b69",
+      "pcm_sha256": "530be8314112c0b4ee3091a8f6bbe3f2cdc14c7920896202c16833c7cd1129a5",
+      "wall_seconds": 1.4310524159809574,
+      "spoken": {
+        "words": 12,
+        "errors": 1,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 12,
+        "errors": 1,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "a20ac46433fc9494a89c",
+      "condition": "general_noisily",
+      "seconds": 9.63,
+      "audio_sha256": "f945795ea40797cb12d600795be8dd1a1b3e0a0d41638ab218e2b69132add81c",
+      "pcm_sha256": "d1991939a3253981165c1e2f55831900559b2aa42b98957ca0ad1a4f040fc5e3",
+      "wall_seconds": 2.2823830830166116,
+      "spoken": {
+        "words": 9,
+        "errors": 6,
+        "substitutions": 0,
+        "deletions": 6,
+        "insertions": 0
+      },
+      "written": {
+        "words": 8,
+        "errors": 5,
+        "substitutions": 0,
+        "deletions": 5,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "34fed1b8dbf88736be41",
+      "condition": "general_noisily",
+      "seconds": 10.83,
+      "audio_sha256": "9299e305a01783e0772e70af1113f5ff759f402854ae6a7e72c01b7eb5dd1797",
+      "pcm_sha256": "4c283578a8c20fca2aa507a9427d9b0e56ef1b05552c6444a8d7fcd033a5e4ce",
+      "wall_seconds": 1.4031617090804502,
+      "spoken": {
+        "words": 13,
+        "errors": 4,
+        "substitutions": 2,
+        "deletions": 2,
+        "insertions": 0
+      },
+      "written": {
+        "words": 11,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "79a150b6570c92eeb0bc",
+      "condition": "general_noisily",
+      "seconds": 10.98,
+      "audio_sha256": "a04d8089396ef61380fb08d8abfca8678912058e836bc101d45a39f042227828",
+      "pcm_sha256": "97af9e54eb5a4a3916fe870114461bbff513fac8b4ac5ca68d50f71a5f1eca74",
+      "wall_seconds": 2.1425699590472504,
+      "spoken": {
+        "words": 13,
+        "errors": 13,
+        "substitutions": 8,
+        "deletions": 5,
+        "insertions": 0
+      },
+      "written": {
+        "words": 13,
+        "errors": 13,
+        "substitutions": 8,
+        "deletions": 5,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "82b8bcedabd504966dce",
+      "condition": "general_noisily",
+      "seconds": 17.82,
+      "audio_sha256": "748826c5771a971b03067235f518f1d028a01e52992c29311e6d5f3ad1509f32",
+      "pcm_sha256": "3f4d6c983d37ba673a68a9728b0faf9b76d48ac4f56cb2fc6a33de1ab7113810",
+      "wall_seconds": 1.5888980829622597,
+      "spoken": {
+        "words": 23,
+        "errors": 4,
+        "substitutions": 4,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 23,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "87ec6cb1c7d4d4d3aa31",
+      "condition": "general_noisily",
+      "seconds": 10.56,
+      "audio_sha256": "9bec80c40290c1f8facd21a022c6d19d509d83bf92a2fc38314d11db34aea9b5",
+      "pcm_sha256": "99c26602e3b0a9ea9a69f118165b00ecbb64b12bc720876c90700f5750ea564a",
+      "wall_seconds": 1.4142451669322327,
+      "spoken": {
+        "words": 12,
+        "errors": 2,
+        "substitutions": 1,
+        "deletions": 1,
+        "insertions": 0
+      },
+      "written": {
+        "words": 12,
+        "errors": 2,
+        "substitutions": 1,
+        "deletions": 1,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "6063981cd84df72812e2",
+      "condition": "general_noisily",
+      "seconds": 14.58,
+      "audio_sha256": "bbb776bb617391828cbd1a7d057e116dd0e612f74787594eb1194fd24eff35ff",
+      "pcm_sha256": "a8c3b5faa1e8546ca793a71ffe087750639316f327f5b9e8c4197c1186e84915",
+      "wall_seconds": 1.6100142080103979,
+      "spoken": {
+        "words": 27,
+        "errors": 27,
+        "substitutions": 3,
+        "deletions": 24,
+        "insertions": 0
+      },
+      "written": {
+        "words": 27,
+        "errors": 27,
+        "substitutions": 3,
+        "deletions": 24,
+        "insertions": 0
+      }
+    },
+    {
+      "key": "035e003144dad3bbdb46",
+      "condition": "general_noisily",
+      "seconds": 13.98,
+      "audio_sha256": "f70c64f33ff7e50f19f8ce162a0c563bff508a1fda2bf2ab3f18c3eaeb0e648f",
+      "pcm_sha256": "a6aba9e3ed4794250163b05da3c980d419c18f8620e813167bebea45e1a20cdd",
+      "wall_seconds": 1.4363620419753715,
+      "spoken": {
+        "words": 15,
+        "errors": 3,
+        "substitutions": 3,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "written": {
+        "words": 15,
+        "errors": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      }
+    }
+  ],
+  "models": [
+    {
+      "file": "ggml-large-v3-turbo-q5_0.bin",
+      "bytes": 574041195,
+      "sha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2"
+    }
+  ],
+  "summary": {
+    "general_quietly": {
+      "clips": 90,
+      "seconds": 971.17625,
+      "elapsed": 129.00163024594076,
+      "rtf": 0.13283029753450082,
+      "spoken": {
+        "words": 918,
+        "errors": 128,
+        "substitutions": 90,
+        "deletions": 15,
+        "insertions": 23,
+        "wer": 0.1394335511982571,
+        "deletion_rate": 0.016339869281045753,
+        "deletion_share": 0.1171875
+      },
+      "written": {
+        "words": 917,
+        "errors": 127,
+        "substitutions": 88,
+        "deletions": 15,
+        "insertions": 24,
+        "wer": 0.13849509269356597,
+        "deletion_rate": 0.016357688113413305,
+        "deletion_share": 0.11811023622047244
+      }
+    },
+    "general_noisily": {
+      "clips": 90,
+      "seconds": 977.0672500000001,
+      "elapsed": 134.94632416625973,
+      "rtf": 0.13811364997267048,
+      "spoken": {
+        "words": 1014,
+        "errors": 415,
+        "substitutions": 218,
+        "deletions": 71,
+        "insertions": 126,
+        "wer": 0.40927021696252464,
+        "deletion_rate": 0.07001972386587771,
+        "deletion_share": 0.1710843373493976
+      },
+      "written": {
+        "words": 1003,
+        "errors": 389,
+        "substitutions": 201,
+        "deletions": 61,
+        "insertions": 127,
+        "wer": 0.38783649052841473,
+        "deletion_rate": 0.06081754735792622,
+        "deletion_share": 0.15681233933161953
+      }
+    },
+    "all": {
+      "clips": 180,
+      "seconds": 1948.2435,
+      "elapsed": 263.9479544122005,
+      "rtf": 0.1354799615203133,
+      "spoken": {
+        "words": 1932,
+        "errors": 543,
+        "substitutions": 308,
+        "deletions": 86,
+        "insertions": 149,
+        "wer": 0.281055900621118,
+        "deletion_rate": 0.044513457556935816,
+        "deletion_share": 0.15837937384898712
+      },
+      "written": {
+        "words": 1920,
+        "errors": 516,
+        "substitutions": 289,
+        "deletions": 76,
+        "insertions": 151,
+        "wer": 0.26875,
+        "deletion_rate": 0.03958333333333333,
+        "deletion_share": 0.14728682170542637
+      }
+    }
+  }
+}
