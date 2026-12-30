@@ -16,6 +16,140 @@ final class TinyASRTests: XCTestCase {
         XCTAssertEqual(Word.render(try JSONDecoder().decode([Word].self, from: data)), "Hello, world!")
     }
 
+    func testRecognitionContextValuesAndValidation() throws {
+        let context = RecognitionContext(title: "SwiftUI", description: "Проект", caption: "Fókus", score: 2)
+        XCTAssertEqual(context.title, "SwiftUI")
+        XCTAssertEqual(context.description, "Проект")
+        XCTAssertEqual(context.caption, "Fókus")
+        XCTAssertEqual(context.score, 2)
+        try context.validate()
+        let hotwords = RecognitionContext(hotwords: ["GitHub Actions", "Gradle", "Android SDK"])
+        XCTAssertEqual(hotwords.title, "GitHub Actions | Gradle | Android SDK")
+        XCTAssertNil(hotwords.score)
+        try hotwords.validate()
+        try RecognitionContext().validate()
+        try RecognitionContext(hotwords: []).validate()
+        for score: Float in [0, -1, .nan, .infinity, -.infinity] {
+            XCTAssertThrowsError(try RecognitionContext(score: score).validate()) {
+                XCTAssertEqual($0 as? RecognitionContextError, .invalidScore)
+            }
+        }
+        for invalid in [
+            RecognitionContext(title: "a\0b"),
+            RecognitionContext(description: "a\0b"),
+            RecognitionContext(caption: "a\0b"),
+            RecognitionContext(hotwords: ["a\0b"])
+        ] {
+            XCTAssertThrowsError(try invalid.validate()) {
+                XCTAssertEqual($0 as? RecognitionContextError, .invalidText)
+            }
+        }
+    }
+
+    func testContextLifecycleWithModel() throws {
+        let model = try model()
+        let context = RecognitionContext(title: "Фёдор Достоевский", description: "Android SDK", caption: "GitHub Actions")
+        let invalid = RecognitionContext(score: .infinity)
+        XCTAssertThrowsError(try model.makeStreamingRecognizer(language: "ru", context: invalid))
+        XCTAssertThrowsError(try model.makeFileRecognizer(language: "ru", context: invalid))
+        let stream = try model.makeStreamingRecognizer(language: "ru", context: context)
+        try stream.setContext(context)
+        XCTAssertThrowsError(try stream.setContext(invalid))
+        try stream.setContext(nil)
+        _ = try stream.push([0])
+        try stream.setContext(RecognitionContext(hotwords: ["Ковалёв", "SwiftUI"]))
+        _ = try stream.finish()
+        XCTAssertThrowsError(try stream.setContext(nil)) {
+            XCTAssertEqual($0 as? TinyASRError, .finished)
+        }
+
+        let file = try model.makeFileRecognizer(language: "ru", context: context)
+        try file.setContext(context)
+        XCTAssertThrowsError(try file.setContext(invalid))
+        try file.setContext(nil)
+        _ = try file.push([0])
+        try file.setContext(RecognitionContext())
+        _ = try file.finish()
+        XCTAssertThrowsError(try file.setContext(nil)) {
+            XCTAssertEqual($0 as? TinyASRError, .finished)
+        }
+    }
+
+    private func contextFixture() throws -> URL {
+        guard let audio = ProcessInfo.processInfo.environment["TINYASR_TEST_CONTEXT_AUDIO"] else {
+            throw XCTSkip("Set TINYASR_TEST_CONTEXT_AUDIO to the documented 16 kHz mixed Russian/English fixture")
+        }
+        return URL(fileURLWithPath: audio)
+    }
+
+    private func contextFixturePCM(_ url: URL) throws -> [[Float]] {
+        let input = try AVAudioFile(forReading: url)
+        XCTAssertEqual(input.processingFormat.sampleRate, 16_000)
+        XCTAssertEqual(input.processingFormat.channelCount, 1)
+        let buffer = try XCTUnwrap(AVAudioPCMBuffer(pcmFormat: input.processingFormat, frameCapacity: 3200))
+        var chunks: [[Float]] = []
+        while input.framePosition < input.length {
+            try input.read(into: buffer)
+            let channel = try XCTUnwrap(buffer.floatChannelData?[0])
+            chunks.append(Array(UnsafeBufferPointer(start: channel, count: Int(buffer.frameLength))))
+        }
+        return chunks
+    }
+
+    func testFileContextSpeechAndClear() throws {
+        let url = try contextFixture()
+        let model = try model()
+        let context = RecognitionContext(hotwords: ["GitHub Actions", "Gradle", "Android SDK"])
+        let baseline = Word.render(try model.transcribe(fileURL: url, language: "ru"))
+        let biased = Word.render(try model.transcribe(fileURL: url, language: "ru", context: context))
+        XCTAssertTrue(biased.lowercased().contains("github actions"), biased)
+        XCTAssertTrue(biased.lowercased().contains("gradle"), biased)
+        XCTAssertTrue(biased.lowercased().contains("android sdk"), biased)
+        let chunks = try contextFixturePCM(url)
+        func decode(_ recognizer: FileRecognizer) throws -> String {
+            var words: [Word] = []
+            for chunk in chunks { words += try recognizer.push(chunk) }
+            words += try recognizer.finish()
+            return Word.render(words)
+        }
+        let clear = try model.makeFileRecognizer(language: "ru", context: context)
+        try clear.setContext(nil)
+        XCTAssertEqual(try decode(clear), try decode(model.makeFileRecognizer(language: "ru")))
+        let update = try model.makeFileRecognizer(language: "ru")
+        try update.setContext(context)
+        XCTAssertTrue(try decode(update).lowercased().contains("gradle"))
+        XCTAssertFalse(baseline.isEmpty)
+    }
+
+    func testStreamingContextSpeechAndClear() throws {
+        let chunks = try contextFixturePCM(contextFixture())
+        let model = try model()
+        let context = RecognitionContext(hotwords: ["GitHub Actions", "Gradle", "Android SDK"])
+        func decode(_ recognizer: StreamingRecognizer) throws -> String {
+            var committed: [Word] = []
+            func consume(_ events: [RecognitionEvent]) {
+                for event in events {
+                    switch event.type {
+                    case "commit": committed += event.words ?? []
+                    case "replace": committed = event.words ?? []
+                    default: break
+                    }
+                }
+            }
+            for chunk in chunks { consume(try recognizer.push(chunk)) }
+            consume(try recognizer.finish())
+            return Word.render(committed)
+        }
+        let baseline = try decode(model.makeStreamingRecognizer(language: "ru"))
+        let biased = try decode(model.makeStreamingRecognizer(language: "ru", context: context))
+        let clear = try model.makeStreamingRecognizer(language: "ru", context: context)
+        try clear.setContext(nil)
+        XCTAssertEqual(try decode(clear), baseline)
+        XCTAssertFalse(biased.isEmpty)
+        XCTAssertTrue(biased.lowercased().contains("github actions"), biased)
+        XCTAssertTrue(biased.lowercased().contains("gradle"), biased)
+    }
+
     private func model() throws -> Model {
         guard let path = ProcessInfo.processInfo.environment["TINYASR_TEST_MODELS"] else {
             throw XCTSkip("Set TINYASR_TEST_MODELS to an unpacked models directory")

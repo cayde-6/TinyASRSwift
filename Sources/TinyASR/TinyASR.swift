@@ -43,6 +43,75 @@ public struct RecognitionEvent: Decodable, Sendable {
     public let p: Double?
 }
 
+public enum RecognitionContextError: Error, LocalizedError, Equatable {
+    case invalidText
+    case invalidScore
+
+    public var errorDescription: String? {
+        switch self {
+        case .invalidText: return "Context text cannot contain NUL characters."
+        case .invalidScore: return "An explicit context score must be finite and positive."
+        }
+    }
+}
+
+/// Local decoder biasing from prioritized text. The native engine extracts a limited
+/// set of rare words and adjacent title phrases from these sources for the selected language.
+/// This is a hint to recognition, not a guaranteed vocabulary or exact replacement rule.
+public struct RecognitionContext: Equatable, Sendable {
+    /// Highest-priority text, such as a person/project name or short list of expected terms.
+    public let title: String?
+    /// Lower-priority descriptive text.
+    public let description: String?
+    /// Intermediate-priority media caption or other contextual text.
+    public let caption: String?
+    /// Optional per-token bias bonus. Nil uses the native engine's default.
+    /// Explicit values must be finite and positive. Larger values can introduce false matches.
+    public let score: Float?
+
+    public init(title: String? = nil, description: String? = nil, caption: String? = nil, score: Float? = nil) {
+        self.title = title
+        self.description = description
+        self.caption = caption
+        self.score = score
+    }
+
+    /// Presents phrases as highest-priority raw text. Separators break adjacency
+    /// between phrases; the engine still performs its native candidate extraction.
+    public init(hotwords: [String], score: Float? = nil) {
+        self.init(title: hotwords.joined(separator: " | "), score: score)
+    }
+
+    func validate() throws {
+        if let score, !score.isFinite || score <= 0 {
+            throw RecognitionContextError.invalidScore
+        }
+        guard [title, description, caption].compactMap({ $0 }).allSatisfy({
+            !$0.utf8.contains(0)
+        }) else {
+            throw RecognitionContextError.invalidText
+        }
+    }
+}
+
+private func withOptionalCString<T>(_ value: String?, _ body: (UnsafePointer<CChar>?) -> T) -> T {
+    if let value { return value.withCString { body($0) } }
+    return body(nil)
+}
+
+// The native functions build and own their context graph synchronously; these pointers
+// are valid only for the duration of the call. Nil context clears the previous graph.
+private func withNativeContext(_ context: RecognitionContext?, _ body: (UnsafePointer<CChar>?, UnsafePointer<CChar>?, UnsafePointer<CChar>?, Float) -> Void) throws {
+    try context?.validate()
+    withOptionalCString(context?.title) { title in
+        withOptionalCString(context?.description) { description in
+            withOptionalCString(context?.caption) { caption in
+                body(title, description, caption, context?.score ?? 0)
+            }
+        }
+    }
+}
+
 /// Owns a native model and keeps it alive for its recognizers.
 /// The native model permits concurrent sessions; setup is immutable after initialization.
 public final class Model: @unchecked Sendable {
@@ -75,11 +144,25 @@ public final class Model: @unchecked Sendable {
     }
 
     public func makeStreamingRecognizer(language: String, beamWidth: UInt32 = 4, lowCPU: Bool = false) throws -> StreamingRecognizer {
-        try StreamingRecognizer(model: self, language: language, beamWidth: beamWidth, lowCPU: lowCPU)
+        try makeStreamingRecognizer(language: language, beamWidth: beamWidth, lowCPU: lowCPU, context: nil)
+    }
+
+    /// Creates a streaming recognizer and installs the context before any audio is pushed.
+    public func makeStreamingRecognizer(language: String, beamWidth: UInt32 = 4, lowCPU: Bool = false, context: RecognitionContext?) throws -> StreamingRecognizer {
+        let recognizer = try StreamingRecognizer(model: self, language: language, beamWidth: beamWidth, lowCPU: lowCPU)
+        try recognizer.setContext(context)
+        return recognizer
     }
 
     public func makeFileRecognizer(language: String, beamWidth: UInt32 = 4) throws -> FileRecognizer {
-        try FileRecognizer(model: self, language: language, beamWidth: beamWidth)
+        try makeFileRecognizer(language: language, beamWidth: beamWidth, context: nil)
+    }
+
+    /// Creates a file recognizer and installs the context before any audio is pushed.
+    public func makeFileRecognizer(language: String, beamWidth: UInt32 = 4, context: RecognitionContext?) throws -> FileRecognizer {
+        let recognizer = try FileRecognizer(model: self, language: language, beamWidth: beamWidth)
+        try recognizer.setContext(context)
+        return recognizer
     }
 }
 
@@ -112,6 +195,18 @@ public final class StreamingRecognizer: @unchecked Sendable {
     }
 
     deinit { tinyasr_session_free(handle) }
+
+    /// Replace the current recognition hint, or pass nil to clear it. Prefer setting
+    /// the context before the first push. Changes affect subsequent decoder work,
+    /// including later full-context re-decodes, not an automatic replay of prior audio.
+    /// The selected language is unchanged.
+    public func setContext(_ context: RecognitionContext?) throws {
+        lock.lock(); defer { lock.unlock() }
+        guard !finished else { throw TinyASRError.finished }
+        try withNativeContext(context) {
+            tinyasr_session_set_context(handle, $0, $1, $2, $3)
+        }
+    }
 
     public func push(_ pcm: [Float]) throws -> [RecognitionEvent] {
         lock.lock(); defer { lock.unlock() }
@@ -148,6 +243,17 @@ public final class FileRecognizer: @unchecked Sendable {
     }
 
     deinit { tinyasr_file_free(handle) }
+
+    /// Replace the current recognition hint, or pass nil to clear it. Prefer setting
+    /// the context before the first push. Changes affect subsequent decoder work;
+    /// words already returned are not re-transcribed. The selected language is unchanged.
+    public func setContext(_ context: RecognitionContext?) throws {
+        lock.lock(); defer { lock.unlock() }
+        guard !finished else { throw TinyASRError.finished }
+        try withNativeContext(context) {
+            tinyasr_file_set_context(handle, $0, $1, $2, $3)
+        }
+    }
 
     public func push(_ pcm: [Float]) throws -> [Word] {
         lock.lock(); defer { lock.unlock() }

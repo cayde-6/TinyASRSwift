@@ -155,10 +155,50 @@ let finalEvents = try session.finish()
 
 The caller owns microphone permissions and audio capture; the library is UI-independent. Models hold their native allocation while any associated recognizer exists, and recognizers serialize their native calls. Each recognizer accepts exactly one language per recognition. Do not reuse one recognizer after `finish()`.
 
+## Context biasing (hotwords)
+
+Available on the current `main` branch. Supply a concise local glossary of
+expected terms (product names, contact names, technical vocabulary):
+
+```swift
+let context = RecognitionContext(hotwords: [
+    "GitHub Actions", "Gradle", "Android SDK", "SwiftUI"
+])
+let words = try model.transcribe(fileURL: audioURL, language: "ru", context: context)
+
+let session = try model.makeStreamingRecognizer(language: "ru", context: context)
+// Or replace the hint before feeding the next audio:
+try session.setContext(RecognitionContext(title: "TinyASRSwift", description: "Swift package", caption: "Whisper"))
+// Pass nil to clear the hint:
+try session.setContext(nil)
+```
+
+The PCM file API also accepts `makeFileRecognizer(language:context:)` and
+`setContext(_:)`. The native engine copies contextual candidates during the call;
+the Swift wrapper serializes context updates with recognition and rejects updates
+after finishing. Set hints before the first audio push for predictable behavior.
+Calls without context still work exactly as before.
+
+A list of hotwords is presented as highest-priority raw title text, with separators
+between phrases; it is **not** an exact phrase dictionary. The pinned TinyASR
+decoder extracts and ranks up to 32 candidates based on vocabulary rarity, with
+title > caption > description. Common/short/unencodable words can be filtered,
+and only candidates encodable in the selected language's vocabulary can be
+used. Streaming bias applies to full-context re-decodes rather than every
+provisional partial. Context does not switch languages or guarantee correct
+recognition. The decoder remains completely local.
+
+Use the native default bias score (`nil`) first. An explicit score must be
+finite and positive (e.g. `RecognitionContext(hotwords: terms, score: 3)`).
+Stronger bias may introduce wrong terms, and should be validated on negative
+examples. The wrapper rejects embedded NUL characters in source text.
+See the [paired synthetic glossary diagnostic](Benchmarks/Comparison/CONTEXT_BIAS.md)
+for measured before/after examples and limitations.
+
 ## Validation
 
 - Native API version 10; macOS arm64, iOS arm64 and iOS simulator builds are supported by the prebuilt slices.
-- Nine tests passed on Apple Silicon macOS and an iOS simulator, including actual file transcription (English, Russian) and English streaming. A shared South Slavic phrase generated with a Croatian TTS voice was recognized in Serbian Latin and Cyrillic. Both generic iOS device and simulator builds passed; no physical iPhone inference or Intel execution has been tested. These are functional smoke tests, not independent accuracy benchmarks.
+- Thirteen tests passed locally on Apple Silicon macOS and an iOS simulator, with all fixture environment variables set. They cover file/streaming inference, both Serbian scripts, context validation, actual mixed-speech biasing and clearing context. No physical iPhone inference or Intel execution has been tested. These are functional smoke tests, not independent accuracy benchmarks.
 - A separate SwiftPM consumer resolved the published 0.1.0 release and ran the Quick Start function with actual macOS app-bundle resources, transcribing English and Russian.
 - The Rust library and headers are pinned to [upstream c2e03f2](https://github.com/dkaraush/tinyasr/commit/c2e03f26442ab2e4b9e14c3919a85eede2f86d84).
 
@@ -245,6 +285,8 @@ The XCFramework contains the pinned upstream runtime (no additional Rust depende
 ./Scripts/build-xcframework.sh
 swift test
 ```
+
+The optional context speech tests use `TINYASR_TEST_CONTEXT_AUDIO` with the mixed Russian/English fixture documented in the [context diagnostic](Benchmarks/Comparison/CONTEXT_BIAS.md).
 
 Enable model-backed tests by setting `TINYASR_TEST_MODELS` to the absolute path of your unpacked models directory and optionally `TINYASR_TEST_AUDIO` to an English recording beginning with "Hello", and `TINYASR_TEST_PCM` to a 16 kHz mono WAV with that same opening. See [upstream model card](https://huggingface.co/TelegramMessenger/TinyASR) for the full accuracy benchmark.
 
