@@ -21,7 +21,7 @@ timestamps. Android developers can use the companion
 ### 1. Add TinyASR to your app
 
 In Xcode, choose **File → Add Package Dependencies…**, enter
-`https://github.com/cayde-6/TinyASRSwift.git`, select version **0.1.0**
+`https://github.com/cayde-6/TinyASRSwift.git`, select version **0.2.0**
 (or a compatible version), and add the **TinyASR** library product to your
 app target.
 
@@ -30,7 +30,7 @@ your existing `Package.swift`:
 
 ```swift
 // Inside Package(...), in dependencies:
-.package(url: "https://github.com/cayde-6/TinyASRSwift.git", from: "0.1.0")
+.package(url: "https://github.com/cayde-6/TinyASRSwift.git", from: "0.2.0")
 
 // Inside your application/executable target's dependencies:
 .product(name: "TinyASR", package: "TinyASRSwift")
@@ -157,7 +157,7 @@ The caller owns microphone permissions and audio capture; the library is UI-inde
 
 ## Context biasing (hotwords)
 
-Available on the current `main` branch. Supply a concise local glossary of
+Requires TinyASRSwift 0.2.0 or newer (the 0.1.0 API did not expose decoder context). Supply a concise local glossary of
 expected terms (product names, contact names, technical vocabulary):
 
 ```swift
@@ -214,7 +214,7 @@ Open Terminal on your Mac. Make a separate checkout of the published release
 outside your app's repository so you can use its exact download helper:
 
 ```sh
-git clone --branch v0.1.0 --depth 1 https://github.com/cayde-6/TinyASRSwift.git TinyASRSwift-quickstart
+git clone --branch v0.2.0 --depth 1 https://github.com/cayde-6/TinyASRSwift.git TinyASRSwift-quickstart
 cd TinyASRSwift-quickstart
 git rev-parse HEAD
 # Expected: f85bf5ba860e70cf0ba51b54688661e005a03873
@@ -223,7 +223,7 @@ git rev-parse HEAD
 ls -lh Models/en-ru-uk.tzf Models/silero_vad.onnx
 ```
 
-The [tagged helper](https://github.com/cayde-6/TinyASRSwift/blob/v0.1.0/Scripts/download-models.sh)
+The [tagged helper](https://github.com/cayde-6/TinyASRSwift/blob/v0.2.0/Scripts/download-models.sh)
 downloads and decompresses the two pinned files into `Models/`. Verify
 the **decompressed** files against the SHA-256 values for this model revision:
 
@@ -263,7 +263,7 @@ swift run -c release tinyasr-transcribe Models/en-ru-uk.tzf Models/silero_vad.on
 
 ### Performance benchmark
 
-The benchmark executable and fixture generator are on the current `main` branch (not in the `v0.1.0` release tag). From a checkout of `main`, measure the Swift wrapper and bundled native TinyASR runtime in a Release build on macOS:
+The benchmark executable and fixture generator are included in v0.2.0. From a checkout of v0.2.0 or later, measure the Swift wrapper and bundled native TinyASR runtime in a Release build on macOS:
 
 ```sh
 ./Scripts/download-models.sh en-ru-uk
