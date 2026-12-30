@@ -21,7 +21,7 @@ timestamps. Android developers can use the companion
 ### 1. Add TinyASR to your app
 
 In Xcode, choose **File → Add Package Dependencies…**, enter
-`https://github.com/cayde-6/TinyASRSwift.git`, select version **0.2.0**
+`https://github.com/cayde-6/TinyASRSwift.git`, select version **0.3.0**
 (or a compatible version), and add the **TinyASR** library product to your
 app target.
 
@@ -30,7 +30,7 @@ your existing `Package.swift`:
 
 ```swift
 // Inside Package(...), in dependencies:
-.package(url: "https://github.com/cayde-6/TinyASRSwift.git", from: "0.2.0")
+.package(url: "https://github.com/cayde-6/TinyASRSwift.git", from: "0.3.0")
 
 // Inside your application/executable target's dependencies:
 .product(name: "TinyASR", package: "TinyASRSwift")
@@ -195,11 +195,47 @@ examples. The wrapper rejects embedded NUL characters in source text.
 See the [paired synthetic glossary diagnostic](Benchmarks/Comparison/CONTEXT_BIAS.md)
 for measured before/after examples and limitations.
 
+### Explicit phrases (0.3.0+)
+
+Version 0.3.0 exposes the native Rust decoder's explicit phrase API through
+a small additive C ABI bridge. Use this instead of raw-text extraction when
+you already know the intended glossary:
+
+```swift
+let context = RecognitionContext(phrases: [
+    "GitHub Actions", "Gradle", "Android SDK"
+])
+let words = try model.transcribe(fileURL: audioURL, language: "ru", context: context)
+let session = try model.makeStreamingRecognizer(language: "ru", context: context)
+try session.setContextPhrases(["GitHub Actions", "SwiftUI"], score: 3)
+// Both an empty explicit list and nil context clear the hint.
+try session.setContextPhrases([])
+try session.setContext(nil)
+```
+
+`RecognitionContext(hotwords:)` remains the 0.2.0 raw-text extraction path.
+The two paths are alternatives, not combined glossaries. Explicit lists accept
+at most **64 input phrases**; the pinned native engine trims empties, attempts
+case variants, deduplicates token sequences and accepts only encodable
+sequences of 2–12 pieces in the selected language. The limit is on supplied
+inputs, not guaranteed active phrases. Default score is **1.3**, and larger
+scores may introduce false matches. This is still decoder biasing, not a hard
+vocabulary or language switch. File recognizers support the same setter.
+
+The C functions `tinyasr_session_set_context_phrases` and
+`tinyasr_file_set_context_phrases` accept a UTF-8 C string pointer array, count,
+and score; status 1 indicates structurally valid input, not that every phrase
+was usable. Status 0 leaves the previous graph unchanged. The pointers are
+only borrowed for the call. A valid count of zero clears the graph. Native
+model-format API version remains 10; the added symbols are provided by this
+wrapper's patched XCFramework, not by unmodified upstream v10 binaries.
+See [the pinned source patch](ThirdParty/TinyASR/explicit-context-phrases.patch) and [paired explicit phrase diagnostic](Benchmarks/Comparison/CONTEXT_BIAS.md#explicit-phrase-follow-up-tinyasrswift-030).
+
 ## Validation
 
 - Native API version 10; macOS arm64, iOS arm64 and iOS simulator builds are supported by the prebuilt slices.
-- Thirteen tests passed locally on Apple Silicon macOS and an iOS simulator, with all fixture environment variables set. They cover file/streaming inference, both Serbian scripts, context validation, actual mixed-speech biasing and clearing context. No physical iPhone inference or Intel execution has been tested. These are functional smoke tests, not independent accuracy benchmarks.
-- A separate SwiftPM consumer resolved the published 0.1.0 release and ran the Quick Start function with actual macOS app-bundle resources, transcribing English and Russian.
+- Sixteen tests passed locally on Apple Silicon macOS and an iOS simulator, with all fixture environment variables set. They cover file/streaming inference, both Serbian scripts, context validation, actual mixed-speech biasing and clearing context, and direct C phrase ABI validation. No physical iPhone inference or Intel execution has been tested. These are functional smoke tests, not independent accuracy benchmarks.
+- Separate SwiftPM consumers have tested the 0.1.0 quick start and 0.2.0 raw-context biasing. For 0.3.0, a Swift 6 consumer ran actual explicit phrase inference with local model files.
 - The Rust library and headers are pinned to [upstream c2e03f2](https://github.com/dkaraush/tinyasr/commit/c2e03f26442ab2e4b9e14c3919a85eede2f86d84).
 
 ## Developer tools (optional)
@@ -214,7 +250,7 @@ Open Terminal on your Mac. Make a separate checkout of the published release
 outside your app's repository so you can use its exact download helper:
 
 ```sh
-git clone --branch v0.2.0 --depth 1 https://github.com/cayde-6/TinyASRSwift.git TinyASRSwift-quickstart
+git clone --branch v0.3.0 --depth 1 https://github.com/cayde-6/TinyASRSwift.git TinyASRSwift-quickstart
 cd TinyASRSwift-quickstart
 git rev-parse HEAD
 # Expected: f85bf5ba860e70cf0ba51b54688661e005a03873
@@ -223,7 +259,7 @@ git rev-parse HEAD
 ls -lh Models/en-ru-uk.tzf Models/silero_vad.onnx
 ```
 
-The [tagged helper](https://github.com/cayde-6/TinyASRSwift/blob/v0.2.0/Scripts/download-models.sh)
+The [tagged helper](https://github.com/cayde-6/TinyASRSwift/blob/v0.3.0/Scripts/download-models.sh)
 downloads and decompresses the two pinned files into `Models/`. Verify
 the **decompressed** files against the SHA-256 values for this model revision:
 

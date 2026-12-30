@@ -147,9 +147,17 @@ const char *tinyasr_session_finish(tinyasr_session *s);
 const char *tinyasr_session_lang(const tinyasr_session *s); /* the model's code for the session's language (valid while the models are loaded) */
 /* Context biasing from raw text (any may be NULL/empty): chat/contact title (highest priority), chat description/bio,
  * media caption. Common 1-piece words are filtered out automatically using the model's BPE vocabulary.
- * score <= 0 uses the default (1.5). Passing all NULL/empty clears biasing. */
+ * score <= 0 uses the default (1.3). Passing all NULL/empty clears biasing. */
 void tinyasr_session_set_context(tinyasr_session *s, const char *title, const char *description,
                                  const char *caption, float score);
+/* Explicit phrase list, bypassing raw-text candidate extraction. At most 64 input UTF-8
+ * NUL-terminated strings. This is not a guarantee that all are usable by the selected language/model.
+ * Returns 1 for valid input, 0 for NULL object, >64 entries, NULL array/entry (when count > 0),
+ * malformed UTF-8 or non-finite score; on failure context is unchanged. count=0 clears; finite
+ * score <= 0 uses default 1.3. Input pointers and strings need only live through the call.
+ * Like other recognizer methods, do not call concurrently on the same object. */
+int tinyasr_session_set_context_phrases(tinyasr_session *s, const char *const *phrases,
+                                        size_t count, float score);
 void tinyasr_session_free(tinyasr_session *s);
 
 /* A recorded file, fed in chunks (16 kHz mono float; lang (exactly one), beam and err as for sessions): only the full-context pass,
@@ -160,6 +168,9 @@ void tinyasr_session_free(tinyasr_session *s);
 tinyasr_file *tinyasr_file_new(const tinyasr_models *m, const char *lang, uint32_t beam, char *err, size_t err_len);
 void tinyasr_file_set_context(tinyasr_file *f, const char *title, const char *description,
                               const char *caption, float score);
+/* Same explicit phrase contract as tinyasr_session_set_context_phrases. */
+int tinyasr_file_set_context_phrases(tinyasr_file *f, const char *const *phrases,
+                                     size_t count, float score);
 void tinyasr_file_push(tinyasr_file *f, const float *pcm, size_t n);
 void tinyasr_file_finish(tinyasr_file *f);
 const char *tinyasr_file_lang(const tinyasr_file *f);

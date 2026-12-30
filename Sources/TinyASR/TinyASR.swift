@@ -46,11 +46,15 @@ public struct RecognitionEvent: Decodable, Sendable {
 public enum RecognitionContextError: Error, LocalizedError, Equatable {
     case invalidText
     case invalidScore
+    case tooManyPhrases
+    case nativeRejectedPhrases
 
     public var errorDescription: String? {
         switch self {
         case .invalidText: return "Context text cannot contain NUL characters."
         case .invalidScore: return "An explicit context score must be finite and positive."
+        case .tooManyPhrases: return "At most 64 explicit phrases are accepted."
+        case .nativeRejectedPhrases: return "The native engine rejected the explicit phrase list."
         }
     }
 }
@@ -68,12 +72,15 @@ public struct RecognitionContext: Equatable, Sendable {
     /// Optional per-token bias bonus. Nil uses the native engine's default.
     /// Explicit values must be finite and positive. Larger values can introduce false matches.
     public let score: Float?
+    /// If non-nil, use the native explicit phrase list rather than extracting candidates from raw text.
+    public let phrases: [String]?
 
     public init(title: String? = nil, description: String? = nil, caption: String? = nil, score: Float? = nil) {
         self.title = title
         self.description = description
         self.caption = caption
         self.score = score
+        self.phrases = nil
     }
 
     /// Presents phrases as highest-priority raw text. Separators break adjacency
@@ -82,11 +89,23 @@ public struct RecognitionContext: Equatable, Sendable {
         self.init(title: hotwords.joined(separator: " | "), score: score)
     }
 
+    /// Bias the decoder toward up to 64 explicitly supplied phrases. An empty list clears
+    /// the hint. The model may ignore empty, unencodable or otherwise unusable phrases;
+    /// this is not a guarantee of recognition or exact replacement. Nil score uses 1.3.
+    public init(phrases: [String], score: Float? = nil) {
+        self.title = nil
+        self.description = nil
+        self.caption = nil
+        self.score = score
+        self.phrases = phrases
+    }
+
     func validate() throws {
         if let score, !score.isFinite || score <= 0 {
             throw RecognitionContextError.invalidScore
         }
-        guard [title, description, caption].compactMap({ $0 }).allSatisfy({
+        if let phrases, phrases.count > 64 { throw RecognitionContextError.tooManyPhrases }
+        guard (phrases ?? [title, description, caption].compactMap({ $0 })).allSatisfy({
             !$0.utf8.contains(0)
         }) else {
             throw RecognitionContextError.invalidText
@@ -109,6 +128,22 @@ private func withNativeContext(_ context: RecognitionContext?, _ body: (UnsafePo
                 body(title, description, caption, context?.score ?? 0)
             }
         }
+    }
+}
+
+// Each nested withCString keeps the preceding strings alive through the final native call.
+private func withPhrasePointers<T>(_ phrases: ArraySlice<String>, _ pointers: [UnsafePointer<CChar>?], _ body: ([UnsafePointer<CChar>?]) throws -> T) rethrows -> T {
+    guard let phrase = phrases.first else { return try body(pointers) }
+    return try phrase.withCString { pointer in
+        try withPhrasePointers(phrases.dropFirst(), pointers + [pointer], body)
+    }
+}
+
+private func withNativePhrases(_ phrases: [String], context: RecognitionContext, _ body: (UnsafePointer<UnsafePointer<CChar>?>?, Int, Float) -> Int32) throws {
+    try context.validate()
+    try withPhrasePointers(phrases[...], []) { pointers in
+        let accepted = pointers.withUnsafeBufferPointer { body($0.baseAddress, $0.count, context.score ?? 0) }
+        guard accepted == 1 else { throw RecognitionContextError.nativeRejectedPhrases }
     }
 }
 
@@ -203,9 +238,20 @@ public final class StreamingRecognizer: @unchecked Sendable {
     public func setContext(_ context: RecognitionContext?) throws {
         lock.lock(); defer { lock.unlock() }
         guard !finished else { throw TinyASRError.finished }
-        try withNativeContext(context) {
-            tinyasr_session_set_context(handle, $0, $1, $2, $3)
+        if let context, let phrases = context.phrases {
+            try withNativePhrases(phrases, context: context) {
+                tinyasr_session_set_context_phrases(handle, $0, $1, $2)
+            }
+        } else {
+            try withNativeContext(context) {
+                tinyasr_session_set_context(handle, $0, $1, $2, $3)
+            }
         }
+    }
+
+    /// Replace the hint with an explicit phrase list; an empty array clears it.
+    public func setContextPhrases(_ phrases: [String], score: Float? = nil) throws {
+        try setContext(RecognitionContext(phrases: phrases, score: score))
     }
 
     public func push(_ pcm: [Float]) throws -> [RecognitionEvent] {
@@ -250,9 +296,20 @@ public final class FileRecognizer: @unchecked Sendable {
     public func setContext(_ context: RecognitionContext?) throws {
         lock.lock(); defer { lock.unlock() }
         guard !finished else { throw TinyASRError.finished }
-        try withNativeContext(context) {
-            tinyasr_file_set_context(handle, $0, $1, $2, $3)
+        if let context, let phrases = context.phrases {
+            try withNativePhrases(phrases, context: context) {
+                tinyasr_file_set_context_phrases(handle, $0, $1, $2)
+            }
+        } else {
+            try withNativeContext(context) {
+                tinyasr_file_set_context(handle, $0, $1, $2, $3)
+            }
         }
+    }
+
+    /// Replace the hint with an explicit phrase list; an empty array clears it.
+    public func setContextPhrases(_ phrases: [String], score: Float? = nil) throws {
+        try setContext(RecognitionContext(phrases: phrases, score: score))
     }
 
     public func push(_ pcm: [Float]) throws -> [Word] {

@@ -1,0 +1,1309 @@
+{
+  "configuration": {
+    "synthetic_voice": "macOS Milena, 155 words/minute",
+    "host": "macOS-27.3.1-arm64-arm-64bit-Mach-O",
+    "processor": "Apple M1 Pro",
+    "model": {
+      "file": "en-ru-uk.tzf",
+      "bytes": 38257705,
+      "sha256": "78ab8bfdf294829dcc804ec9403283bb9ce4e69483ea59812c49ea5934b7ee69"
+    },
+    "vad": {
+      "file": "silero_vad.onnx",
+      "bytes": 2204103,
+      "sha256": "f6f4407b41e05e277e7f5cfd9b9ae957b1dfe763c6076a934734c0b448e09b31"
+    },
+    "language": "ru",
+    "threads": 4,
+    "beam_width": 4,
+    "same_wavs_in_all_configurations": true,
+    "matches_original_comparison_audio": true,
+    "known_glossary": [
+      "SwiftUI",
+      "Task",
+      "async await",
+      "GitHub Actions",
+      "Gradle",
+      "Android SDK",
+      "TinyASR",
+      "Whisper",
+      "timestamps",
+      "pull request",
+      "memory leak",
+      "race condition",
+      "timeout",
+      "Apple Metal",
+      "Kotlin",
+      "Jetpack Compose",
+      "Python",
+      "unit tests",
+      "Xcode",
+      "benchmark",
+      "build",
+      "TestFlight"
+    ],
+    "unrelated_glossary": [
+      "Swift Package Manager",
+      "Ktor",
+      "CocoaPods",
+      "Dart",
+      "Flutter",
+      "React Native",
+      "Firebase",
+      "Fastlane",
+      "Jenkins",
+      "Docker",
+      "Kubernetes",
+      "GraphQL",
+      "Redis",
+      "PostgreSQL",
+      "OAuth",
+      "WebSocket",
+      "Figma",
+      "Vapor",
+      "Realm",
+      "CoreData",
+      "Sentry",
+      "RxJava"
+    ],
+    "note": "Known glossary contains the intended target terms; all clips receive the same glossary, not one personalized to each clip. Diagnostic, not blinded evaluation. Score 3 is exploratory, not a recommended universal score."
+  },
+  "runs": {
+    "no_context": {
+      "explicit_score": null,
+      "summary": {
+        "clips": 6,
+        "target_hits": 6,
+        "target_total": 22,
+        "unrelated_glossary_hits": 0,
+        "word_errors": 26,
+        "reference_words": 74,
+        "wer": 0.35135135135135137,
+        "char_errors": 76,
+        "reference_chars": 400,
+        "cer": 0.19
+      },
+      "records": [
+        {
+          "id": "mix01",
+          "category": "code_switch",
+          "reference": "В SwiftUI я использую Task и async await, чтобы не блокировать главный поток.",
+          "targets": [
+            "SwiftUI",
+            "Task",
+            "async await"
+          ],
+          "sha256": "0df25508789db977baae2881cf09eebe2f5f774c31ae647fb372d6d22dad7f2a",
+          "duration": 5.1635625,
+          "hypothesis": "В ZiftUI я использую Teska Sync evade, чтобы не блокировать главный поток.",
+          "target_hits": [],
+          "unrelated_glossary_hits": [],
+          "wall_seconds": 0.8743590830126777,
+          "ref_words": 13,
+          "word_errors": 5,
+          "substitutions": 4,
+          "deletions": 1,
+          "insertions": 0,
+          "ref_chars": 63,
+          "char_errors": 8
+        },
+        {
+          "id": "mix02",
+          "category": "code_switch",
+          "reference": "В GitHub Actions сборка упала, потому что Gradle не нашёл Android SDK.",
+          "targets": [
+            "GitHub Actions",
+            "Gradle",
+            "Android SDK"
+          ],
+          "sha256": "ceda06ca13dca4d02ae5147093f8535bf76ae93e4ac7176bb36bb8e5fc7848c4",
+          "duration": 5.08225,
+          "hypothesis": "В GitHub Action сборка упала, потому что Грэдл не нашёл Android SDK.",
+          "target_hits": [
+            "Android SDK"
+          ],
+          "unrelated_glossary_hits": [],
+          "wall_seconds": 0.6224810000276193,
+          "ref_words": 12,
+          "word_errors": 2,
+          "substitutions": 2,
+          "deletions": 0,
+          "insertions": 0,
+          "ref_chars": 57,
+          "char_errors": 7
+        },
+        {
+          "id": "mix03",
+          "category": "code_switch",
+          "reference": "Для распознавания речи сравним TinyASR и Whisper, сохраним timestamps для каждого слова.",
+          "targets": [
+            "TinyASR",
+            "Whisper",
+            "timestamps"
+          ],
+          "sha256": "7ec4134c1ad6fc44e84af4896654b71492658efcb1e01b228c45d816286a6096",
+          "duration": 5.998375,
+          "hypothesis": "Для распознавания речи сравним тайное ESR и Wispр, сохраним тайм-stemк для каждого слова.",
+          "target_hits": [],
+          "unrelated_glossary_hits": [],
+          "wall_seconds": 0.5793341659009457,
+          "ref_words": 12,
+          "word_errors": 5,
+          "substitutions": 3,
+          "deletions": 0,
+          "insertions": 2,
+          "ref_chars": 75,
+          "char_errors": 17
+        },
+        {
+          "id": "mix04",
+          "category": "code_switch",
+          "reference": "В новом pull request проверь memory leak, race condition и обработку timeout.",
+          "targets": [
+            "pull request",
+            "memory leak",
+            "race condition",
+            "timeout"
+          ],
+          "sha256": "717aba0ee5e71f08570f17061111a8e2e510749d4f902758fb6b3d24b29dd039",
+          "duration": 4.745625,
+          "hypothesis": "В новом пул реквест проверь моему релик, raise condition и обработку timeout.",
+          "target_hits": [
+            "timeout"
+          ],
+          "unrelated_glossary_hits": [],
+          "wall_seconds": 0.31854608294088393,
+          "ref_words": 12,
+          "word_errors": 5,
+          "substitutions": 5,
+          "deletions": 0,
+          "insertions": 0,
+          "ref_chars": 64,
+          "char_errors": 23
+        },
+        {
+          "id": "mix05",
+          "category": "code_switch",
+          "reference": "Я использую Apple Metal, Kotlin, Jetpack Compose и Python в разных проектах.",
+          "targets": [
+            "Apple Metal",
+            "Kotlin",
+            "Jetpack Compose",
+            "Python"
+          ],
+          "sha256": "3c5cbeaa137d497bbd2dd55626d8e03c9ca0b75c0c3647fbf6248e4e69dc197f",
+          "duration": 5.2679375,
+          "hypothesis": "Я использую Apple Metal, Kotlin, Jetpic Tempose Epison в разных проектах.",
+          "target_hits": [
+            "Apple Metal",
+            "Kotlin"
+          ],
+          "unrelated_glossary_hits": [],
+          "wall_seconds": 0.37483787501696497,
+          "ref_words": 12,
+          "word_errors": 4,
+          "substitutions": 3,
+          "deletions": 1,
+          "insertions": 0,
+          "ref_chars": 62,
+          "char_errors": 8
+        },
+        {
+          "id": "mix06",
+          "category": "code_switch",
+          "reference": "Разработчик запустил unit tests через Xcode, записал benchmark и отправил build в TestFlight.",
+          "targets": [
+            "unit tests",
+            "Xcode",
+            "benchmark",
+            "build",
+            "TestFlight"
+          ],
+          "sha256": "0afc78cee1d9b682ee2fc62fa37da73764d7df3b12239e22a17a9ea8badb42ba",
+          "duration": 6.3945625,
+          "hypothesis": "Разработчик запустил Unit Tests через X-код, записал бенчморк и отправил build в Test Flight.",
+          "target_hits": [
+            "unit tests",
+            "build"
+          ],
+          "unrelated_glossary_hits": [],
+          "wall_seconds": 0.5534786659991369,
+          "ref_words": 13,
+          "word_errors": 5,
+          "substitutions": 3,
+          "deletions": 0,
+          "insertions": 2,
+          "ref_chars": 79,
+          "char_errors": 13
+        }
+      ]
+    },
+    "known_default": {
+      "explicit_score": null,
+      "summary": {
+        "clips": 6,
+        "target_hits": 16,
+        "target_total": 22,
+        "unrelated_glossary_hits": 0,
+        "word_errors": 10,
+        "reference_words": 74,
+        "wer": 0.13513513513513514,
+        "char_errors": 34,
+        "reference_chars": 400,
+        "cer": 0.085
+      },
+      "records": [
+        {
+          "id": "mix01",
+          "category": "code_switch",
+          "reference": "В SwiftUI я использую Task и async await, чтобы не блокировать главный поток.",
+          "targets": [
+            "SwiftUI",
+            "Task",
+            "async await"
+          ],
+          "sha256": "0df25508789db977baae2881cf09eebe2f5f774c31ae647fb372d6d22dad7f2a",
+          "duration": 5.1635625,
+          "hypothesis": "В ZiftUI я использую Task async evade, чтобы не блокировать главный поток.",
+          "target_hits": [
+            "Task"
+          ],
+          "unrelated_glossary_hits": [],
+          "wall_seconds": 0.43819074996281415,
+          "ref_words": 13,
+          "word_errors": 3,
+          "substitutions": 2,
+          "deletions": 1,
+          "insertions": 0,
+          "ref_chars": 63,
+          "char_errors": 7
+        },
+        {
+          "id": "mix02",
+          "category": "code_switch",
+          "reference": "В GitHub Actions сборка упала, потому что Gradle не нашёл Android SDK.",
+          "targets": [
+            "GitHub Actions",
+            "Gradle",
+            "Android SDK"
+          ],
+          "sha256": "ceda06ca13dca4d02ae5147093f8535bf76ae93e4ac7176bb36bb8e5fc7848c4",
+          "duration": 5.08225,
+          "hypothesis": "В GitHub Actions сборка упала, потому что Gradle не нашёл Android SDK.",
+          "target_hits": [
+            "GitHub Actions",
+            "Gradle",
+            "Android SDK"
+          ],
+          "unrelated_glossary_hits": [],
+          "wall_seconds": 0.2956442090217024,
+          "ref_words": 12,
+          "word_errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "ref_chars": 57,
+          "char_errors": 0
+        },
+        {
+          "id": "mix03",
+          "category": "code_switch",
+          "reference": "Для распознавания речи сравним TinyASR и Whisper, сохраним timestamps для каждого слова.",
+          "targets": [
+            "TinyASR",
+            "Whisper",
+            "timestamps"
+          ],
+          "sha256": "7ec4134c1ad6fc44e84af4896654b71492658efcb1e01b228c45d816286a6096",
+          "duration": 5.998375,
+          "hypothesis": "Для распознавания речи сравним тайное ESR Whisper, сохраним тайм-stemк для каждого слова.",
+          "target_hits": [
+            "Whisper"
+          ],
+          "unrelated_glossary_hits": [],
+          "wall_seconds": 0.32405170903075486,
+          "ref_words": 12,
+          "word_errors": 4,
+          "substitutions": 3,
+          "deletions": 0,
+          "insertions": 1,
+          "ref_chars": 75,
+          "char_errors": 15
+        },
+        {
+          "id": "mix04",
+          "category": "code_switch",
+          "reference": "В новом pull request проверь memory leak, race condition и обработку timeout.",
+          "targets": [
+            "pull request",
+            "memory leak",
+            "race condition",
+            "timeout"
+          ],
+          "sha256": "717aba0ee5e71f08570f17061111a8e2e510749d4f902758fb6b3d24b29dd039",
+          "duration": 4.745625,
+          "hypothesis": "В новом pull request проверь моему релик Race Condition и обработку timeout.",
+          "target_hits": [
+            "pull request",
+            "race condition",
+            "timeout"
+          ],
+          "unrelated_glossary_hits": [],
+          "wall_seconds": 0.34004287503194064,
+          "ref_words": 12,
+          "word_errors": 2,
+          "substitutions": 2,
+          "deletions": 0,
+          "insertions": 0,
+          "ref_chars": 64,
+          "char_errors": 10
+        },
+        {
+          "id": "mix05",
+          "category": "code_switch",
+          "reference": "Я использую Apple Metal, Kotlin, Jetpack Compose и Python в разных проектах.",
+          "targets": [
+            "Apple Metal",
+            "Kotlin",
+            "Jetpack Compose",
+            "Python"
+          ],
+          "sha256": "3c5cbeaa137d497bbd2dd55626d8e03c9ca0b75c0c3647fbf6248e4e69dc197f",
+          "duration": 5.2679375,
+          "hypothesis": "Я использую Apple Metal, Kotlin, Jetpacked Compose и Python в разных проектах.",
+          "target_hits": [
+            "Apple Metal",
+            "Kotlin",
+            "Python"
+          ],
+          "unrelated_glossary_hits": [],
+          "wall_seconds": 0.2938548749079928,
+          "ref_words": 12,
+          "word_errors": 1,
+          "substitutions": 1,
+          "deletions": 0,
+          "insertions": 0,
+          "ref_chars": 62,
+          "char_errors": 2
+        },
+        {
+          "id": "mix06",
+          "category": "code_switch",
+          "reference": "Разработчик запустил unit tests через Xcode, записал benchmark и отправил build в TestFlight.",
+          "targets": [
+            "unit tests",
+            "Xcode",
+            "benchmark",
+            "build",
+            "TestFlight"
+          ],
+          "sha256": "0afc78cee1d9b682ee2fc62fa37da73764d7df3b12239e22a17a9ea8badb42ba",
+          "duration": 6.3945625,
+          "hypothesis": "Разработчик запустил Unit Tests через Xcode, записал Benchmark и отправил build в TestFlight.",
+          "target_hits": [
+            "unit tests",
+            "Xcode",
+            "benchmark",
+            "build",
+            "TestFlight"
+          ],
+          "unrelated_glossary_hits": [],
+          "wall_seconds": 0.2651963750831783,
+          "ref_words": 13,
+          "word_errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "ref_chars": 79,
+          "char_errors": 0
+        }
+      ]
+    },
+    "known_score3": {
+      "explicit_score": 3,
+      "summary": {
+        "clips": 6,
+        "target_hits": 18,
+        "target_total": 22,
+        "unrelated_glossary_hits": 0,
+        "word_errors": 7,
+        "reference_words": 74,
+        "wer": 0.0945945945945946,
+        "char_errors": 17,
+        "reference_chars": 400,
+        "cer": 0.0425
+      },
+      "records": [
+        {
+          "id": "mix01",
+          "category": "code_switch",
+          "reference": "В SwiftUI я использую Task и async await, чтобы не блокировать главный поток.",
+          "targets": [
+            "SwiftUI",
+            "Task",
+            "async await"
+          ],
+          "sha256": "0df25508789db977baae2881cf09eebe2f5f774c31ae647fb372d6d22dad7f2a",
+          "duration": 5.1635625,
+          "hypothesis": "В ZiftUI я использую Task async evade, чтобы не блокировать главный поток.",
+          "target_hits": [
+            "Task"
+          ],
+          "unrelated_glossary_hits": [],
+          "wall_seconds": 0.334737625089474,
+          "ref_words": 13,
+          "word_errors": 3,
+          "substitutions": 2,
+          "deletions": 1,
+          "insertions": 0,
+          "ref_chars": 63,
+          "char_errors": 7
+        },
+        {
+          "id": "mix02",
+          "category": "code_switch",
+          "reference": "В GitHub Actions сборка упала, потому что Gradle не нашёл Android SDK.",
+          "targets": [
+            "GitHub Actions",
+            "Gradle",
+            "Android SDK"
+          ],
+          "sha256": "ceda06ca13dca4d02ae5147093f8535bf76ae93e4ac7176bb36bb8e5fc7848c4",
+          "duration": 5.08225,
+          "hypothesis": "В GitHub Actions сборка упала, потому что Gradle не нашёл Android SDK.",
+          "target_hits": [
+            "GitHub Actions",
+            "Gradle",
+            "Android SDK"
+          ],
+          "unrelated_glossary_hits": [],
+          "wall_seconds": 0.42155091697350144,
+          "ref_words": 12,
+          "word_errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "ref_chars": 57,
+          "char_errors": 0
+        },
+        {
+          "id": "mix03",
+          "category": "code_switch",
+          "reference": "Для распознавания речи сравним TinyASR и Whisper, сохраним timestamps для каждого слова.",
+          "targets": [
+            "TinyASR",
+            "Whisper",
+            "timestamps"
+          ],
+          "sha256": "7ec4134c1ad6fc44e84af4896654b71492658efcb1e01b228c45d816286a6096",
+          "duration": 5.998375,
+          "hypothesis": "Для распознавания речи сравним тайное ESR и Whisper, сохраним Timestamps для каждого слова.",
+          "target_hits": [
+            "Whisper",
+            "timestamps"
+          ],
+          "unrelated_glossary_hits": [],
+          "wall_seconds": 0.35562533303163946,
+          "ref_words": 12,
+          "word_errors": 2,
+          "substitutions": 1,
+          "deletions": 0,
+          "insertions": 1,
+          "ref_chars": 75,
+          "char_errors": 7
+        },
+        {
+          "id": "mix04",
+          "category": "code_switch",
+          "reference": "В новом pull request проверь memory leak, race condition и обработку timeout.",
+          "targets": [
+            "pull request",
+            "memory leak",
+            "race condition",
+            "timeout"
+          ],
+          "sha256": "717aba0ee5e71f08570f17061111a8e2e510749d4f902758fb6b3d24b29dd039",
+          "duration": 4.745625,
+          "hypothesis": "В новом pull request проверь в Memory Leak Race Condition и обработку timeout.",
+          "target_hits": [
+            "pull request",
+            "memory leak",
+            "race condition",
+            "timeout"
+          ],
+          "unrelated_glossary_hits": [],
+          "wall_seconds": 0.25303400005213916,
+          "ref_words": 12,
+          "word_errors": 1,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 1,
+          "ref_chars": 64,
+          "char_errors": 1
+        },
+        {
+          "id": "mix05",
+          "category": "code_switch",
+          "reference": "Я использую Apple Metal, Kotlin, Jetpack Compose и Python в разных проектах.",
+          "targets": [
+            "Apple Metal",
+            "Kotlin",
+            "Jetpack Compose",
+            "Python"
+          ],
+          "sha256": "3c5cbeaa137d497bbd2dd55626d8e03c9ca0b75c0c3647fbf6248e4e69dc197f",
+          "duration": 5.2679375,
+          "hypothesis": "Я использую Apple Metal, Kotlin, Jetpacked Compose и Python в разных проектах.",
+          "target_hits": [
+            "Apple Metal",
+            "Kotlin",
+            "Python"
+          ],
+          "unrelated_glossary_hits": [],
+          "wall_seconds": 0.25236083404161036,
+          "ref_words": 12,
+          "word_errors": 1,
+          "substitutions": 1,
+          "deletions": 0,
+          "insertions": 0,
+          "ref_chars": 62,
+          "char_errors": 2
+        },
+        {
+          "id": "mix06",
+          "category": "code_switch",
+          "reference": "Разработчик запустил unit tests через Xcode, записал benchmark и отправил build в TestFlight.",
+          "targets": [
+            "unit tests",
+            "Xcode",
+            "benchmark",
+            "build",
+            "TestFlight"
+          ],
+          "sha256": "0afc78cee1d9b682ee2fc62fa37da73764d7df3b12239e22a17a9ea8badb42ba",
+          "duration": 6.3945625,
+          "hypothesis": "Разработчик запустил Unit Tests через Xcode, записал Benchmark и отправил build в TestFlight.",
+          "target_hits": [
+            "unit tests",
+            "Xcode",
+            "benchmark",
+            "build",
+            "TestFlight"
+          ],
+          "unrelated_glossary_hits": [],
+          "wall_seconds": 0.2528126660035923,
+          "ref_words": 13,
+          "word_errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "ref_chars": 79,
+          "char_errors": 0
+        }
+      ]
+    },
+    "unrelated_score3": {
+      "explicit_score": 3,
+      "summary": {
+        "clips": 6,
+        "target_hits": 6,
+        "target_total": 22,
+        "unrelated_glossary_hits": 0,
+        "word_errors": 26,
+        "reference_words": 74,
+        "wer": 0.35135135135135137,
+        "char_errors": 76,
+        "reference_chars": 400,
+        "cer": 0.19
+      },
+      "records": [
+        {
+          "id": "mix01",
+          "category": "code_switch",
+          "reference": "В SwiftUI я использую Task и async await, чтобы не блокировать главный поток.",
+          "targets": [
+            "SwiftUI",
+            "Task",
+            "async await"
+          ],
+          "sha256": "0df25508789db977baae2881cf09eebe2f5f774c31ae647fb372d6d22dad7f2a",
+          "duration": 5.1635625,
+          "hypothesis": "В ZiftUI я использую Teska Sync evate, чтобы не блокировать главный поток.",
+          "target_hits": [],
+          "unrelated_glossary_hits": [],
+          "wall_seconds": 0.25752266705967486,
+          "ref_words": 13,
+          "word_errors": 5,
+          "substitutions": 4,
+          "deletions": 1,
+          "insertions": 0,
+          "ref_chars": 63,
+          "char_errors": 8
+        },
+        {
+          "id": "mix02",
+          "category": "code_switch",
+          "reference": "В GitHub Actions сборка упала, потому что Gradle не нашёл Android SDK.",
+          "targets": [
+            "GitHub Actions",
+            "Gradle",
+            "Android SDK"
+          ],
+          "sha256": "ceda06ca13dca4d02ae5147093f8535bf76ae93e4ac7176bb36bb8e5fc7848c4",
+          "duration": 5.08225,
+          "hypothesis": "В GitHub Action сборка упала, потому что Грэдл не нашёл Android SDK.",
+          "target_hits": [
+            "Android SDK"
+          ],
+          "unrelated_glossary_hits": [],
+          "wall_seconds": 0.22385175002273172,
+          "ref_words": 12,
+          "word_errors": 2,
+          "substitutions": 2,
+          "deletions": 0,
+          "insertions": 0,
+          "ref_chars": 57,
+          "char_errors": 7
+        },
+        {
+          "id": "mix03",
+          "category": "code_switch",
+          "reference": "Для распознавания речи сравним TinyASR и Whisper, сохраним timestamps для каждого слова.",
+          "targets": [
+            "TinyASR",
+            "Whisper",
+            "timestamps"
+          ],
+          "sha256": "7ec4134c1ad6fc44e84af4896654b71492658efcb1e01b228c45d816286a6096",
+          "duration": 5.998375,
+          "hypothesis": "Для распознавания речи сравним тайное ESR и Wispр, сохраним тайм-stemк для каждого слова.",
+          "target_hits": [],
+          "unrelated_glossary_hits": [],
+          "wall_seconds": 0.24515595904085785,
+          "ref_words": 12,
+          "word_errors": 5,
+          "substitutions": 3,
+          "deletions": 0,
+          "insertions": 2,
+          "ref_chars": 75,
+          "char_errors": 17
+        },
+        {
+          "id": "mix04",
+          "category": "code_switch",
+          "reference": "В новом pull request проверь memory leak, race condition и обработку timeout.",
+          "targets": [
+            "pull request",
+            "memory leak",
+            "race condition",
+            "timeout"
+          ],
+          "sha256": "717aba0ee5e71f08570f17061111a8e2e510749d4f902758fb6b3d24b29dd039",
+          "duration": 4.745625,
+          "hypothesis": "В новом пул реквест проверь моему релик, raise condition и обработку timeout.",
+          "target_hits": [
+            "timeout"
+          ],
+          "unrelated_glossary_hits": [],
+          "wall_seconds": 0.21688204200472683,
+          "ref_words": 12,
+          "word_errors": 5,
+          "substitutions": 5,
+          "deletions": 0,
+          "insertions": 0,
+          "ref_chars": 64,
+          "char_errors": 23
+        },
+        {
+          "id": "mix05",
+          "category": "code_switch",
+          "reference": "Я использую Apple Metal, Kotlin, Jetpack Compose и Python в разных проектах.",
+          "targets": [
+            "Apple Metal",
+            "Kotlin",
+            "Jetpack Compose",
+            "Python"
+          ],
+          "sha256": "3c5cbeaa137d497bbd2dd55626d8e03c9ca0b75c0c3647fbf6248e4e69dc197f",
+          "duration": 5.2679375,
+          "hypothesis": "Я использую Apple Metal, Kotlin, Jet Pictim Post в разных проектах.",
+          "target_hits": [
+            "Apple Metal",
+            "Kotlin"
+          ],
+          "unrelated_glossary_hits": [],
+          "wall_seconds": 0.2509376669768244,
+          "ref_words": 12,
+          "word_errors": 4,
+          "substitutions": 3,
+          "deletions": 1,
+          "insertions": 0,
+          "ref_chars": 62,
+          "char_errors": 11
+        },
+        {
+          "id": "mix06",
+          "category": "code_switch",
+          "reference": "Разработчик запустил unit tests через Xcode, записал benchmark и отправил build в TestFlight.",
+          "targets": [
+            "unit tests",
+            "Xcode",
+            "benchmark",
+            "build",
+            "TestFlight"
+          ],
+          "sha256": "0afc78cee1d9b682ee2fc62fa37da73764d7df3b12239e22a17a9ea8badb42ba",
+          "duration": 6.3945625,
+          "hypothesis": "Разработчик запустил Unit Tests через AX Code, записал бенчморк и отправил build в Test Flight.",
+          "target_hits": [
+            "unit tests",
+            "build"
+          ],
+          "unrelated_glossary_hits": [],
+          "wall_seconds": 0.257266458007507,
+          "ref_words": 13,
+          "word_errors": 5,
+          "substitutions": 3,
+          "deletions": 0,
+          "insertions": 2,
+          "ref_chars": 79,
+          "char_errors": 10
+        }
+      ]
+    },
+    "explicit_default": {
+      "explicit_score": null,
+      "summary": {
+        "clips": 6,
+        "target_hits": 16,
+        "target_total": 22,
+        "unrelated_glossary_hits": 0,
+        "word_errors": 11,
+        "reference_words": 74,
+        "wer": 0.14864864864864866,
+        "char_errors": 33,
+        "reference_chars": 400,
+        "cer": 0.0825
+      },
+      "records": [
+        {
+          "id": "mix01",
+          "category": "code_switch",
+          "reference": "В SwiftUI я использую Task и async await, чтобы не блокировать главный поток.",
+          "targets": [
+            "SwiftUI",
+            "Task",
+            "async await"
+          ],
+          "sha256": "0df25508789db977baae2881cf09eebe2f5f774c31ae647fb372d6d22dad7f2a",
+          "duration": 5.1635625,
+          "hypothesis": "В ZiftUI я использую Task async weight, чтобы не блокировать главный поток.",
+          "target_hits": [
+            "Task"
+          ],
+          "unrelated_glossary_hits": [],
+          "wall_seconds": 0.22964724991470575,
+          "ref_words": 13,
+          "word_errors": 3,
+          "substitutions": 2,
+          "deletions": 1,
+          "insertions": 0,
+          "ref_chars": 63,
+          "char_errors": 7
+        },
+        {
+          "id": "mix02",
+          "category": "code_switch",
+          "reference": "В GitHub Actions сборка упала, потому что Gradle не нашёл Android SDK.",
+          "targets": [
+            "GitHub Actions",
+            "Gradle",
+            "Android SDK"
+          ],
+          "sha256": "ceda06ca13dca4d02ae5147093f8535bf76ae93e4ac7176bb36bb8e5fc7848c4",
+          "duration": 5.08225,
+          "hypothesis": "В GitHub Actions сборка упала, потому что Gradle не нашёл Android SDK.",
+          "target_hits": [
+            "GitHub Actions",
+            "Gradle",
+            "Android SDK"
+          ],
+          "unrelated_glossary_hits": [],
+          "wall_seconds": 0.22543925000354648,
+          "ref_words": 12,
+          "word_errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "ref_chars": 57,
+          "char_errors": 0
+        },
+        {
+          "id": "mix03",
+          "category": "code_switch",
+          "reference": "Для распознавания речи сравним TinyASR и Whisper, сохраним timestamps для каждого слова.",
+          "targets": [
+            "TinyASR",
+            "Whisper",
+            "timestamps"
+          ],
+          "sha256": "7ec4134c1ad6fc44e84af4896654b71492658efcb1e01b228c45d816286a6096",
+          "duration": 5.998375,
+          "hypothesis": "Для распознавания речи сравним тайное ESR Whisper, сохраним тайм-stemк для каждого слова.",
+          "target_hits": [
+            "Whisper"
+          ],
+          "unrelated_glossary_hits": [],
+          "wall_seconds": 0.24490541603881866,
+          "ref_words": 12,
+          "word_errors": 4,
+          "substitutions": 3,
+          "deletions": 0,
+          "insertions": 1,
+          "ref_chars": 75,
+          "char_errors": 15
+        },
+        {
+          "id": "mix04",
+          "category": "code_switch",
+          "reference": "В новом pull request проверь memory leak, race condition и обработку timeout.",
+          "targets": [
+            "pull request",
+            "memory leak",
+            "race condition",
+            "timeout"
+          ],
+          "sha256": "717aba0ee5e71f08570f17061111a8e2e510749d4f902758fb6b3d24b29dd039",
+          "duration": 4.745625,
+          "hypothesis": "В новом pull request проверь моему релик Race Condition и обработку Timeout.",
+          "target_hits": [
+            "pull request",
+            "race condition",
+            "timeout"
+          ],
+          "unrelated_glossary_hits": [],
+          "wall_seconds": 0.22012654191348702,
+          "ref_words": 12,
+          "word_errors": 2,
+          "substitutions": 2,
+          "deletions": 0,
+          "insertions": 0,
+          "ref_chars": 64,
+          "char_errors": 10
+        },
+        {
+          "id": "mix05",
+          "category": "code_switch",
+          "reference": "Я использую Apple Metal, Kotlin, Jetpack Compose и Python в разных проектах.",
+          "targets": [
+            "Apple Metal",
+            "Kotlin",
+            "Jetpack Compose",
+            "Python"
+          ],
+          "sha256": "3c5cbeaa137d497bbd2dd55626d8e03c9ca0b75c0c3647fbf6248e4e69dc197f",
+          "duration": 5.2679375,
+          "hypothesis": "Я использую Apple Metal, Kotlin, Jetpack Compose и Python в разных проектах.",
+          "target_hits": [
+            "Apple Metal",
+            "Kotlin",
+            "Jetpack Compose",
+            "Python"
+          ],
+          "unrelated_glossary_hits": [],
+          "wall_seconds": 0.2263473750790581,
+          "ref_words": 12,
+          "word_errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "ref_chars": 62,
+          "char_errors": 0
+        },
+        {
+          "id": "mix06",
+          "category": "code_switch",
+          "reference": "Разработчик запустил unit tests через Xcode, записал benchmark и отправил build в TestFlight.",
+          "targets": [
+            "unit tests",
+            "Xcode",
+            "benchmark",
+            "build",
+            "TestFlight"
+          ],
+          "sha256": "0afc78cee1d9b682ee2fc62fa37da73764d7df3b12239e22a17a9ea8badb42ba",
+          "duration": 6.3945625,
+          "hypothesis": "Разработчик запустил Unit Tests через Xcode, записал Benchmark и отправил BuildF TestFlight.",
+          "target_hits": [
+            "unit tests",
+            "Xcode",
+            "benchmark",
+            "TestFlight"
+          ],
+          "unrelated_glossary_hits": [],
+          "wall_seconds": 0.23560033307876438,
+          "ref_words": 13,
+          "word_errors": 2,
+          "substitutions": 1,
+          "deletions": 1,
+          "insertions": 0,
+          "ref_chars": 79,
+          "char_errors": 1
+        }
+      ]
+    },
+    "explicit_score3": {
+      "explicit_score": 3,
+      "summary": {
+        "clips": 6,
+        "target_hits": 19,
+        "target_total": 22,
+        "unrelated_glossary_hits": 0,
+        "word_errors": 7,
+        "reference_words": 74,
+        "wer": 0.0945945945945946,
+        "char_errors": 12,
+        "reference_chars": 400,
+        "cer": 0.03
+      },
+      "records": [
+        {
+          "id": "mix01",
+          "category": "code_switch",
+          "reference": "В SwiftUI я использую Task и async await, чтобы не блокировать главный поток.",
+          "targets": [
+            "SwiftUI",
+            "Task",
+            "async await"
+          ],
+          "sha256": "0df25508789db977baae2881cf09eebe2f5f774c31ae647fb372d6d22dad7f2a",
+          "duration": 5.1635625,
+          "hypothesis": "В ZiftUI я использую Task Async Await, чтобы не блокировать главный поток.",
+          "target_hits": [
+            "Task",
+            "async await"
+          ],
+          "unrelated_glossary_hits": [],
+          "wall_seconds": 0.2285855000372976,
+          "ref_words": 13,
+          "word_errors": 2,
+          "substitutions": 1,
+          "deletions": 1,
+          "insertions": 0,
+          "ref_chars": 63,
+          "char_errors": 3
+        },
+        {
+          "id": "mix02",
+          "category": "code_switch",
+          "reference": "В GitHub Actions сборка упала, потому что Gradle не нашёл Android SDK.",
+          "targets": [
+            "GitHub Actions",
+            "Gradle",
+            "Android SDK"
+          ],
+          "sha256": "ceda06ca13dca4d02ae5147093f8535bf76ae93e4ac7176bb36bb8e5fc7848c4",
+          "duration": 5.08225,
+          "hypothesis": "В GitHub Actions сборка упала, потому что Gradle не нашёл Android SDK.",
+          "target_hits": [
+            "GitHub Actions",
+            "Gradle",
+            "Android SDK"
+          ],
+          "unrelated_glossary_hits": [],
+          "wall_seconds": 0.2244295000564307,
+          "ref_words": 12,
+          "word_errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "ref_chars": 57,
+          "char_errors": 0
+        },
+        {
+          "id": "mix03",
+          "category": "code_switch",
+          "reference": "Для распознавания речи сравним TinyASR и Whisper, сохраним timestamps для каждого слова.",
+          "targets": [
+            "TinyASR",
+            "Whisper",
+            "timestamps"
+          ],
+          "sha256": "7ec4134c1ad6fc44e84af4896654b71492658efcb1e01b228c45d816286a6096",
+          "duration": 5.998375,
+          "hypothesis": "Для распознавания речи сравним тайное ESR и Whisper, сохраним Timestamps для каждого слова.",
+          "target_hits": [
+            "Whisper",
+            "timestamps"
+          ],
+          "unrelated_glossary_hits": [],
+          "wall_seconds": 0.23984395805746317,
+          "ref_words": 12,
+          "word_errors": 2,
+          "substitutions": 1,
+          "deletions": 0,
+          "insertions": 1,
+          "ref_chars": 75,
+          "char_errors": 7
+        },
+        {
+          "id": "mix04",
+          "category": "code_switch",
+          "reference": "В новом pull request проверь memory leak, race condition и обработку timeout.",
+          "targets": [
+            "pull request",
+            "memory leak",
+            "race condition",
+            "timeout"
+          ],
+          "sha256": "717aba0ee5e71f08570f17061111a8e2e510749d4f902758fb6b3d24b29dd039",
+          "duration": 4.745625,
+          "hypothesis": "В новом pull request проверь в Memory Leak Race Condition и обработку Timeout.",
+          "target_hits": [
+            "pull request",
+            "memory leak",
+            "race condition",
+            "timeout"
+          ],
+          "unrelated_glossary_hits": [],
+          "wall_seconds": 0.21760229102801532,
+          "ref_words": 12,
+          "word_errors": 1,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 1,
+          "ref_chars": 64,
+          "char_errors": 1
+        },
+        {
+          "id": "mix05",
+          "category": "code_switch",
+          "reference": "Я использую Apple Metal, Kotlin, Jetpack Compose и Python в разных проектах.",
+          "targets": [
+            "Apple Metal",
+            "Kotlin",
+            "Jetpack Compose",
+            "Python"
+          ],
+          "sha256": "3c5cbeaa137d497bbd2dd55626d8e03c9ca0b75c0c3647fbf6248e4e69dc197f",
+          "duration": 5.2679375,
+          "hypothesis": "Я использую Apple Metal, Kotlin, Jetpack Compose и Python в разных проектах.",
+          "target_hits": [
+            "Apple Metal",
+            "Kotlin",
+            "Jetpack Compose",
+            "Python"
+          ],
+          "unrelated_glossary_hits": [],
+          "wall_seconds": 0.22616995905991644,
+          "ref_words": 12,
+          "word_errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "ref_chars": 62,
+          "char_errors": 0
+        },
+        {
+          "id": "mix06",
+          "category": "code_switch",
+          "reference": "Разработчик запустил unit tests через Xcode, записал benchmark и отправил build в TestFlight.",
+          "targets": [
+            "unit tests",
+            "Xcode",
+            "benchmark",
+            "build",
+            "TestFlight"
+          ],
+          "sha256": "0afc78cee1d9b682ee2fc62fa37da73764d7df3b12239e22a17a9ea8badb42ba",
+          "duration": 6.3945625,
+          "hypothesis": "Разработчик запустил Unit Tests через Xcode, записал Benchmark и отправил BuildF TestFlight.",
+          "target_hits": [
+            "unit tests",
+            "Xcode",
+            "benchmark",
+            "TestFlight"
+          ],
+          "unrelated_glossary_hits": [],
+          "wall_seconds": 0.2417004999006167,
+          "ref_words": 13,
+          "word_errors": 2,
+          "substitutions": 1,
+          "deletions": 1,
+          "insertions": 0,
+          "ref_chars": 79,
+          "char_errors": 1
+        }
+      ]
+    },
+    "explicit_unrelated_score3": {
+      "explicit_score": 3,
+      "summary": {
+        "clips": 6,
+        "target_hits": 6,
+        "target_total": 22,
+        "unrelated_glossary_hits": 0,
+        "word_errors": 26,
+        "reference_words": 74,
+        "wer": 0.35135135135135137,
+        "char_errors": 76,
+        "reference_chars": 400,
+        "cer": 0.19
+      },
+      "records": [
+        {
+          "id": "mix01",
+          "category": "code_switch",
+          "reference": "В SwiftUI я использую Task и async await, чтобы не блокировать главный поток.",
+          "targets": [
+            "SwiftUI",
+            "Task",
+            "async await"
+          ],
+          "sha256": "0df25508789db977baae2881cf09eebe2f5f774c31ae647fb372d6d22dad7f2a",
+          "duration": 5.1635625,
+          "hypothesis": "В ZiftUI я использую Teska Sync evate, чтобы не блокировать главный поток.",
+          "target_hits": [],
+          "unrelated_glossary_hits": [],
+          "wall_seconds": 0.2173355829436332,
+          "ref_words": 13,
+          "word_errors": 5,
+          "substitutions": 4,
+          "deletions": 1,
+          "insertions": 0,
+          "ref_chars": 63,
+          "char_errors": 8
+        },
+        {
+          "id": "mix02",
+          "category": "code_switch",
+          "reference": "В GitHub Actions сборка упала, потому что Gradle не нашёл Android SDK.",
+          "targets": [
+            "GitHub Actions",
+            "Gradle",
+            "Android SDK"
+          ],
+          "sha256": "ceda06ca13dca4d02ae5147093f8535bf76ae93e4ac7176bb36bb8e5fc7848c4",
+          "duration": 5.08225,
+          "hypothesis": "В GitHub Action сборка упала, потому что Грэдл не нашёл Android SDK.",
+          "target_hits": [
+            "Android SDK"
+          ],
+          "unrelated_glossary_hits": [],
+          "wall_seconds": 0.21924575010780245,
+          "ref_words": 12,
+          "word_errors": 2,
+          "substitutions": 2,
+          "deletions": 0,
+          "insertions": 0,
+          "ref_chars": 57,
+          "char_errors": 7
+        },
+        {
+          "id": "mix03",
+          "category": "code_switch",
+          "reference": "Для распознавания речи сравним TinyASR и Whisper, сохраним timestamps для каждого слова.",
+          "targets": [
+            "TinyASR",
+            "Whisper",
+            "timestamps"
+          ],
+          "sha256": "7ec4134c1ad6fc44e84af4896654b71492658efcb1e01b228c45d816286a6096",
+          "duration": 5.998375,
+          "hypothesis": "Для распознавания речи сравним тайное ESR и Wispр, сохраним тайм-stemк для каждого слова.",
+          "target_hits": [],
+          "unrelated_glossary_hits": [],
+          "wall_seconds": 0.23273095802869648,
+          "ref_words": 12,
+          "word_errors": 5,
+          "substitutions": 3,
+          "deletions": 0,
+          "insertions": 2,
+          "ref_chars": 75,
+          "char_errors": 17
+        },
+        {
+          "id": "mix04",
+          "category": "code_switch",
+          "reference": "В новом pull request проверь memory leak, race condition и обработку timeout.",
+          "targets": [
+            "pull request",
+            "memory leak",
+            "race condition",
+            "timeout"
+          ],
+          "sha256": "717aba0ee5e71f08570f17061111a8e2e510749d4f902758fb6b3d24b29dd039",
+          "duration": 4.745625,
+          "hypothesis": "В новом пул реквест проверь моему релик, raise condition и обработку timeout.",
+          "target_hits": [
+            "timeout"
+          ],
+          "unrelated_glossary_hits": [],
+          "wall_seconds": 0.21577708306722343,
+          "ref_words": 12,
+          "word_errors": 5,
+          "substitutions": 5,
+          "deletions": 0,
+          "insertions": 0,
+          "ref_chars": 64,
+          "char_errors": 23
+        },
+        {
+          "id": "mix05",
+          "category": "code_switch",
+          "reference": "Я использую Apple Metal, Kotlin, Jetpack Compose и Python в разных проектах.",
+          "targets": [
+            "Apple Metal",
+            "Kotlin",
+            "Jetpack Compose",
+            "Python"
+          ],
+          "sha256": "3c5cbeaa137d497bbd2dd55626d8e03c9ca0b75c0c3647fbf6248e4e69dc197f",
+          "duration": 5.2679375,
+          "hypothesis": "Я использую Apple Metal, Kotlin, Jet Pictim Post в разных проектах.",
+          "target_hits": [
+            "Apple Metal",
+            "Kotlin"
+          ],
+          "unrelated_glossary_hits": [],
+          "wall_seconds": 0.22598295810166746,
+          "ref_words": 12,
+          "word_errors": 4,
+          "substitutions": 3,
+          "deletions": 1,
+          "insertions": 0,
+          "ref_chars": 62,
+          "char_errors": 11
+        },
+        {
+          "id": "mix06",
+          "category": "code_switch",
+          "reference": "Разработчик запустил unit tests через Xcode, записал benchmark и отправил build в TestFlight.",
+          "targets": [
+            "unit tests",
+            "Xcode",
+            "benchmark",
+            "build",
+            "TestFlight"
+          ],
+          "sha256": "0afc78cee1d9b682ee2fc62fa37da73764d7df3b12239e22a17a9ea8badb42ba",
+          "duration": 6.3945625,
+          "hypothesis": "Разработчик запустил Unit Tests через AX Code, записал бенчморк и отправил build в Test Flight.",
+          "target_hits": [
+            "unit tests",
+            "build"
+          ],
+          "unrelated_glossary_hits": [],
+          "wall_seconds": 0.2442077910527587,
+          "ref_words": 13,
+          "word_errors": 5,
+          "substitutions": 3,
+          "deletions": 0,
+          "insertions": 2,
+          "ref_chars": 79,
+          "char_errors": 10
+        }
+      ]
+    }
+  }
+}

@@ -1,4 +1,5 @@
 import AVFoundation
+import CTinyASR
 import XCTest
 @testable import TinyASR
 
@@ -44,6 +45,111 @@ final class TinyASRTests: XCTestCase {
                 XCTAssertEqual($0 as? RecognitionContextError, .invalidText)
             }
         }
+    }
+
+    func testExplicitPhraseValidation() throws {
+        let context = RecognitionContext(phrases: ["GitHub Actions", "Gradle", "Ковалёв"])
+        XCTAssertEqual(context.phrases, ["GitHub Actions", "Gradle", "Ковалёв"])
+        XCTAssertNil(context.title)
+        try context.validate()
+        try RecognitionContext(phrases: []).validate()
+        try RecognitionContext(phrases: Array(repeating: "Gradle", count: 64)).validate()
+        XCTAssertThrowsError(try RecognitionContext(phrases: Array(repeating: "Gradle", count: 65)).validate()) {
+            XCTAssertEqual($0 as? RecognitionContextError, .tooManyPhrases)
+        }
+        XCTAssertThrowsError(try RecognitionContext(phrases: ["a\0b"]).validate()) {
+            XCTAssertEqual($0 as? RecognitionContextError, .invalidText)
+        }
+        XCTAssertThrowsError(try RecognitionContext(phrases: ["Gradle"], score: .nan).validate()) {
+            XCTAssertEqual($0 as? RecognitionContextError, .invalidScore)
+        }
+    }
+
+    func testNativeExplicitPhraseABIValidation() throws {
+        guard let path = ProcessInfo.processInfo.environment["TINYASR_TEST_MODELS"] else {
+            throw XCTSkip("Set TINYASR_TEST_MODELS")
+        }
+        let directory = URL(fileURLWithPath: path)
+        var error = [CChar](repeating: 0, count: 1024)
+        let m = try XCTUnwrap(tinyasr_load_file(directory.appendingPathComponent("en-ru-uk.tzf").path,
+                                                directory.appendingPathComponent("silero_vad.onnx").path, &error, error.count))
+        defer { tinyasr_free(m) }
+        let f = try XCTUnwrap(tinyasr_file_new(m, "ru", 4, &error, error.count))
+        defer { tinyasr_file_free(f) }
+        let session = try XCTUnwrap(tinyasr_session_new(m, "ru", nil, 4, 0, &error, error.count))
+        defer { tinyasr_session_free(session) }
+        func check(_ pointer: UnsafePointer<UnsafePointer<CChar>?>?, _ count: Int, _ score: Float, _ status: Int32) {
+            XCTAssertEqual(tinyasr_file_set_context_phrases(f, pointer, count, score), status)
+            XCTAssertEqual(tinyasr_session_set_context_phrases(session, pointer, count, score), status)
+        }
+        XCTAssertEqual(tinyasr_file_set_context_phrases(nil, nil, 0, 0), 0)
+        XCTAssertEqual(tinyasr_session_set_context_phrases(nil, nil, 0, 0), 0)
+        check(nil, 0, 0, 1)
+        check(nil, 1, 0, 0)
+        check(nil, 65, 0, 0)
+        check(nil, 0, .nan, 0)
+        let missing: [UnsafePointer<CChar>?] = [nil]
+        missing.withUnsafeBufferPointer { check($0.baseAddress, $0.count, 0, 0) }
+        let malformed: [CChar] = [-1, 0]
+        malformed.withUnsafeBufferPointer { bytes in
+            let pointers = [bytes.baseAddress]
+            pointers.withUnsafeBufferPointer { check($0.baseAddress, $0.count, 0, 0) }
+        }
+        "Gradle".withCString { phrase in
+            let pointers = Array<UnsafePointer<CChar>?>(repeating: phrase, count: 64)
+            pointers.withUnsafeBufferPointer { check($0.baseAddress, 64, 0, 1) }
+            // The length check must precede reading the array.
+            pointers.withUnsafeBufferPointer { check($0.baseAddress, 65, 0, 0) }
+        }
+        check(nil, 0, -1, 1)
+    }
+
+    func testExplicitPhraseFileAndStreaming() throws {
+        let url = try contextFixture()
+        let chunks = try contextFixturePCM(url)
+        let model = try model()
+        let phrases = ["GitHub Actions", "Gradle", "Android SDK"]
+        let context = RecognitionContext(phrases: phrases)
+        func file(_ recognizer: FileRecognizer) throws -> String {
+            var words: [Word] = []
+            for chunk in chunks { words += try recognizer.push(chunk) }
+            words += try recognizer.finish()
+            return Word.render(words)
+        }
+        func stream(_ recognizer: StreamingRecognizer) throws -> String {
+            var committed: [Word] = []
+            func consume(_ events: [RecognitionEvent]) {
+                for event in events {
+                    switch event.type {
+                    case "commit": committed += event.words ?? []
+                    case "replace": committed = event.words ?? []
+                    default: break
+                    }
+                }
+            }
+            for chunk in chunks { consume(try recognizer.push(chunk)) }
+            consume(try recognizer.finish())
+            return Word.render(committed)
+        }
+        let baseline = try file(model.makeFileRecognizer(language: "ru"))
+        let biased = try model.makeFileRecognizer(language: "ru", context: context)
+        XCTAssertThrowsError(try biased.setContextPhrases(Array(repeating: "Gradle", count: 65)))
+        let result = try file(biased)
+        XCTAssertTrue(result.lowercased().contains("github actions"), result)
+        XCTAssertTrue(result.lowercased().contains("gradle"), result)
+        XCTAssertThrowsError(try biased.setContextPhrases([]))
+        let clear = try model.makeFileRecognizer(language: "ru", context: context)
+        try clear.setContextPhrases([])
+        XCTAssertEqual(try file(clear), baseline)
+        let streamBaseline = try stream(model.makeStreamingRecognizer(language: "ru"))
+        let streamBiased = try model.makeStreamingRecognizer(language: "ru")
+        try streamBiased.setContextPhrases(phrases)
+        let streamResult = try stream(streamBiased)
+        XCTAssertTrue(streamResult.lowercased().contains("github actions"), streamResult)
+        XCTAssertTrue(streamResult.lowercased().contains("gradle"), streamResult)
+        let streamClear = try model.makeStreamingRecognizer(language: "ru", context: context)
+        try streamClear.setContext(nil)
+        XCTAssertEqual(try stream(streamClear), streamBaseline)
     }
 
     func testContextLifecycleWithModel() throws {

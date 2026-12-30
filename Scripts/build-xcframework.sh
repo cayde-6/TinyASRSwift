@@ -20,6 +20,13 @@ if ! git -C "$UP" cat-file -e "$UPSTREAM_REV^{commit}" 2>/dev/null; then
   git -C "$UP" fetch --depth 1 origin "$UPSTREAM_REV"
 fi
 git -C "$UP" checkout --detach "$UPSTREAM_REV"
+PATCH="$ROOT/ThirdParty/TinyASR/explicit-context-phrases.patch"
+if git -C "$UP" apply --check "$PATCH"; then
+  git -C "$UP" apply "$PATCH"
+elif ! git -C "$UP" apply --reverse --check "$PATCH"; then
+  echo "Native source does not match pinned patch" >&2
+  exit 1
+fi
 for target in aarch64-apple-ios aarch64-apple-ios-sim x86_64-apple-ios aarch64-apple-darwin x86_64-apple-darwin; do
   rustup target add "$target"
   CARGO_TARGET_DIR="$OUT/target" cargo build --manifest-path "$UP/Cargo.toml" --release --features c-api --target "$target"

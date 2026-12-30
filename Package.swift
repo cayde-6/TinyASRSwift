@@ -16,6 +16,6 @@ let package = Package(
         ]),
         .executableTarget(name: "TinyASRCLI", dependencies: ["TinyASR"]),
         .executableTarget(name: "TinyASRBenchmark", dependencies: ["TinyASR"]),
-        .testTarget(name: "TinyASRTests", dependencies: ["TinyASR"]),
+        .testTarget(name: "TinyASRTests", dependencies: ["TinyASR", "CTinyASR"]),
     ]
 )

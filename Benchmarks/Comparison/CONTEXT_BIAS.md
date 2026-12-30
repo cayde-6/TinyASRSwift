@@ -80,3 +80,38 @@ printf 'GitHub Actions\nGradle\nAndroid SDK\n' > "$WORK/hotwords.txt"
 "$BIN" Models/en-ru-uk.tzf Models/silero_vad.onnx ru "$WORK/fixtures/mix02.wav" \
   --hotwords "$WORK/hotwords.txt"
 ```
+
+## Explicit phrase follow-up (TinyASRSwift 0.3.0)
+
+The new explicit C ABI bridge calls the existing Rust `set_context_phrases`
+implementation directly instead of extracting candidates from title/caption/
+description. The old `hotwords:` Swift initializer and CLI `--hotwords` retain
+their existing raw-text extraction behavior. The new `phrases:` initializer
+and CLI `--phrases` use an explicit list (maximum 64 inputs), subject to native
+encoding, sequence-length and duplicate filtering. The language is unchanged.
+
+We reran all six identical synthetic Milena clips with the same global known
+22-term glossary, the same unrelated control glossary, and the same model
+weights. All original four recognition configurations reproduced their
+previous hypotheses exactly. This was not a new independent accuracy corpus.
+
+| Decoder context | Canonical term hits | WER | CER |
+|---|---:|---:|---:|
+| None | 6/22 | 35.14% | 19.00% |
+| Raw extraction, default 1.3 | 16/22 | 13.51% | 8.50% |
+| Raw extraction, score 3 | 18/22 | 9.46% | 4.25% |
+| Explicit phrases, default 1.3 | 16/22 | 14.86% | 8.25% |
+| Explicit phrases, score 3 | 19/22 | 9.46% | 3.00% |
+| Explicit unrelated glossary, score 3 | 6/22 | 35.14% | 19.00% |
+
+Explicit phrases at score 3 matched one additional canonical technical term
+compared with extraction at that score, without improving word error rate.
+At default score they had equal canonical term hits but slightly higher WER.
+The unrelated glossary control exactly reproduced the unhinted output on
+these six clips, not proof of universal resistance to false positives. This
+is a targeted synthetic, known-glossary diagnostic, not real code-switching
+accuracy, nor a basis to recommend score 3 for all speech.
+
+To reproduce using the same six fixture files and v0.3.0 Release CLI, run the
+same command above with `--explicit-comparison` and write a distinct output
+file. Full [raw numerical results and synthetic transcriptions](results/context-phrases.json).

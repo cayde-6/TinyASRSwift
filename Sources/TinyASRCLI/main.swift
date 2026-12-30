@@ -3,7 +3,7 @@ import TinyASR
 
 let args = Array(CommandLine.arguments.dropFirst())
 let usage = """
-Usage: tinyasr-transcribe <model.tzf> <vad.onnx> <language> <audio-file> [--hotwords <UTF-8 text file, one phrase per line>] [--context-score <positive float>]
+Usage: tinyasr-transcribe <model.tzf> <vad.onnx> <language> <audio-file> [--hotwords <UTF-8 file (raw-text extraction)> | --phrases <UTF-8 file (explicit phrases)>] [--context-score <positive float>]
 
 """
 func failUsage() -> Never {
@@ -14,12 +14,14 @@ guard args.count >= 4, (args.count - 4).isMultiple(of: 2) else { failUsage() }
 
 do {
     var hotwords: [String]?
+    var explicit = false
     var score: Float?
     var index = 4
     while index < args.count {
         switch args[index] {
-        case "--hotwords":
+        case "--hotwords", "--phrases":
             guard hotwords == nil else { failUsage() }
+            explicit = args[index] == "--phrases"
             hotwords = try String(contentsOfFile: args[index + 1], encoding: .utf8)
                 .components(separatedBy: .newlines)
                 .map { $0.trimmingCharacters(in: .whitespacesAndNewlines) }
@@ -33,7 +35,7 @@ do {
         index += 2
     }
     guard score == nil || hotwords != nil else { failUsage() }
-    let context = hotwords.map { RecognitionContext(hotwords: $0, score: score) }
+    let context = hotwords.map { explicit ? RecognitionContext(phrases: $0, score: score) : RecognitionContext(hotwords: $0, score: score) }
     let model = try Model(asrURL: URL(fileURLWithPath: args[0]), vadURL: URL(fileURLWithPath: args[1]), threads: 4)
     let words = try model.transcribe(fileURL: URL(fileURLWithPath: args[3]), language: args[2], context: context)
     print(Word.render(words))

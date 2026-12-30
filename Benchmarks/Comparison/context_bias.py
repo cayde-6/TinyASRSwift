@@ -47,6 +47,7 @@ def main():
     parser.add_argument("--model", type=P, required=True)
     parser.add_argument("--vad", type=P, required=True)
     parser.add_argument("--generate", action="store_true", help="Create six local Milena TTS WAVs in a fresh directory")
+    parser.add_argument("--explicit-comparison", action="store_true", help="Include v0.3.0 explicit phrase API configurations")
     args = parser.parse_args()
     here = P(__file__).parent
     records = [r for r in json.loads((here / "stress.json").read_text()) if r["category"] == "code_switch"]
@@ -85,6 +86,12 @@ def main():
             ("known_score3", ["--hotwords", str(known_file), "--context-score", "3"], 3),
             ("unrelated_score3", ["--hotwords", str(other_file), "--context-score", "3"], 3),
         ]
+        if args.explicit_comparison:
+            runs.extend([
+                ("explicit_default", ["--phrases", str(known_file)], None),
+                ("explicit_score3", ["--phrases", str(known_file), "--context-score", "3"], 3),
+                ("explicit_unrelated_score3", ["--phrases", str(other_file), "--context-score", "3"], 3),
+            ])
         for name, extra, score in runs:
             rows = []
             for record in records:
