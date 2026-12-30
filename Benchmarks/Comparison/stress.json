@@ -1,0 +1,115 @@
+[
+  {
+    "id": "name01",
+    "category": "names",
+    "reference": "Александр Сергеевич Пушкин встретил Анну Андреевну Ахматову у здания библиотеки.",
+    "targets": [
+      "Александр Сергеевич Пушкин",
+      "Анну Андреевну Ахматову"
+    ]
+  },
+  {
+    "id": "name02",
+    "category": "names",
+    "reference": "Вчера Илья Варламов созвонился с Екатериной Романовой и Михаилом Кузнецовым.",
+    "targets": [
+      "Илья Варламов",
+      "Екатериной Романовой",
+      "Михаилом Кузнецовым"
+    ]
+  },
+  {
+    "id": "name03",
+    "category": "names",
+    "reference": "На встрече выступали Сергей Брин, Николай Свиридов и Мария Захарова.",
+    "targets": [
+      "Сергей Брин",
+      "Николай Свиридов",
+      "Мария Захарова"
+    ]
+  },
+  {
+    "id": "name04",
+    "category": "names",
+    "reference": "Мы обсуждали проект с Артёмом Ковалёвым, Юлией Соловьёвой и Фёдором Достоевским.",
+    "targets": [
+      "Артёмом Ковалёвым",
+      "Юлией Соловьёвой",
+      "Фёдором Достоевским"
+    ]
+  },
+  {
+    "id": "name05",
+    "category": "names",
+    "reference": "Сначала поедем в Нижний Новгород, затем посетим Йошкар-Олу и Петропавловск-Камчатский.",
+    "targets": [
+      "Нижний Новгород",
+      "Йошкар-Олу",
+      "Петропавловск-Камчатский"
+    ]
+  },
+  {
+    "id": "mix01",
+    "category": "code_switch",
+    "reference": "В SwiftUI я использую Task и async await, чтобы не блокировать главный поток.",
+    "targets": [
+      "SwiftUI",
+      "Task",
+      "async await"
+    ]
+  },
+  {
+    "id": "mix02",
+    "category": "code_switch",
+    "reference": "В GitHub Actions сборка упала, потому что Gradle не нашёл Android SDK.",
+    "targets": [
+      "GitHub Actions",
+      "Gradle",
+      "Android SDK"
+    ]
+  },
+  {
+    "id": "mix03",
+    "category": "code_switch",
+    "reference": "Для распознавания речи сравним TinyASR и Whisper, сохраним timestamps для каждого слова.",
+    "targets": [
+      "TinyASR",
+      "Whisper",
+      "timestamps"
+    ]
+  },
+  {
+    "id": "mix04",
+    "category": "code_switch",
+    "reference": "В новом pull request проверь memory leak, race condition и обработку timeout.",
+    "targets": [
+      "pull request",
+      "memory leak",
+      "race condition",
+      "timeout"
+    ]
+  },
+  {
+    "id": "mix05",
+    "category": "code_switch",
+    "reference": "Я использую Apple Metal, Kotlin, Jetpack Compose и Python в разных проектах.",
+    "targets": [
+      "Apple Metal",
+      "Kotlin",
+      "Jetpack Compose",
+      "Python"
+    ]
+  },
+  {
+    "id": "mix06",
+    "category": "code_switch",
+    "reference": "Разработчик запустил unit tests через Xcode, записал benchmark и отправил build в TestFlight.",
+    "targets": [
+      "unit tests",
+      "Xcode",
+      "benchmark",
+      "build",
+      "TestFlight"
+    ]
+  }
+]

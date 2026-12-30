@@ -235,6 +235,8 @@ A local Apple M1 Pro run (35.1 s of synthetic English speech, four threads, five
 
 The benchmark reports initialization, file and streaming recognition latency, real-time factors, streaming chunk latency, and peak process resident memory as JSON. See [methodology, measurements and limitations](Benchmarks/README.md).
 
+See also the [Russian accuracy comparison with Whisper tiny and small Q5_1](Benchmarks/Comparison/README.md), including selected human-read FLEURS audio, a five-minute composite, and separate synthetic proper-name and code-switch diagnostics.
+
 ### Rebuild the native library from source
 
 The XCFramework contains the pinned upstream runtime (no additional Rust dependencies). To rebuild on macOS, install Xcode and Rust via [rustup](https://rustup.rs), then:

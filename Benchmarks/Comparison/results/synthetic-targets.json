@@ -1,0 +1,668 @@
+{
+  "matched-beam4.json": {
+    "tinyasr": {
+      "names": {
+        "matched": 12,
+        "total": 14,
+        "samples": [
+          {
+            "id": "name01",
+            "hits": [
+              "Александр Сергеевич Пушкин",
+              "Анну Андреевну Ахматову"
+            ],
+            "misses": [],
+            "hypothesis": "Александр Сергеевич Пушкин встретил Анну Андреевну Ахматову у здания библиотеки."
+          },
+          {
+            "id": "name02",
+            "hits": [
+              "Илья Варламов",
+              "Екатериной Романовой",
+              "Михаилом Кузнецовым"
+            ],
+            "misses": [],
+            "hypothesis": "Вчера Илья Варламов созвонился с Екатериной Романовой и Михаилом Кузнецовым."
+          },
+          {
+            "id": "name03",
+            "hits": [
+              "Сергей Брин",
+              "Мария Захарова"
+            ],
+            "misses": [
+              "Николай Свиридов"
+            ],
+            "hypothesis": "На встрече выступали Сергей Брин, Николай Сверидов и Мария Захарова."
+          },
+          {
+            "id": "name04",
+            "hits": [
+              "Артёмом Ковалёвым",
+              "Юлией Соловьёвой",
+              "Фёдором Достоевским"
+            ],
+            "misses": [],
+            "hypothesis": "Мы обсуждали проект с Артёмом Ковалёвым, Юлией Соловьёвой и Фёдором Достоевским."
+          },
+          {
+            "id": "name05",
+            "hits": [
+              "Нижний Новгород",
+              "Петропавловск-Камчатский"
+            ],
+            "misses": [
+              "Йошкар-Олу"
+            ],
+            "hypothesis": "Сначала поедем в Нижний Новгород, затем посетим и Шкаралу и Петропавловск-Камчатский."
+          }
+        ]
+      },
+      "code_switch": {
+        "matched": 6,
+        "total": 22,
+        "samples": [
+          {
+            "id": "mix01",
+            "hits": [],
+            "misses": [
+              "SwiftUI",
+              "Task",
+              "async await"
+            ],
+            "hypothesis": "В ZiftUI я использую Teska Sync evade, чтобы не блокировать главный поток."
+          },
+          {
+            "id": "mix02",
+            "hits": [
+              "Android SDK"
+            ],
+            "misses": [
+              "GitHub Actions",
+              "Gradle"
+            ],
+            "hypothesis": "В GitHub Action сборка упала, потому что Грэдл не нашёл Android SDK."
+          },
+          {
+            "id": "mix03",
+            "hits": [],
+            "misses": [
+              "TinyASR",
+              "Whisper",
+              "timestamps"
+            ],
+            "hypothesis": "Для распознавания речи сравним тайное ESR и Wispр, сохраним тайм-stemк для каждого слова."
+          },
+          {
+            "id": "mix04",
+            "hits": [
+              "timeout"
+            ],
+            "misses": [
+              "pull request",
+              "memory leak",
+              "race condition"
+            ],
+            "hypothesis": "В новом пул реквест проверь моему релик, raise condition и обработку timeout."
+          },
+          {
+            "id": "mix05",
+            "hits": [
+              "Apple Metal",
+              "Kotlin"
+            ],
+            "misses": [
+              "Jetpack Compose",
+              "Python"
+            ],
+            "hypothesis": "Я использую Apple Metal, Kotlin, Jetpic Tempose Epison в разных проектах."
+          },
+          {
+            "id": "mix06",
+            "hits": [
+              "unit tests",
+              "build"
+            ],
+            "misses": [
+              "Xcode",
+              "benchmark",
+              "TestFlight"
+            ],
+            "hypothesis": "Разработчик запустил Unit Tests через X-код, записал бенчморк и отправил build в Test Flight."
+          }
+        ]
+      }
+    },
+    "ggml-tiny": {
+      "names": {
+        "matched": 5,
+        "total": 14,
+        "samples": [
+          {
+            "id": "name01",
+            "hits": [
+              "Александр Сергеевич Пушкин"
+            ],
+            "misses": [
+              "Анну Андреевну Ахматову"
+            ],
+            "hypothesis": "Александр Сергеевич Пушкин встретил Анну Андреевную\nХматого у здания библиотеки."
+          },
+          {
+            "id": "name02",
+            "hits": [
+              "Екатериной Романовой",
+              "Михаилом Кузнецовым"
+            ],
+            "misses": [
+              "Илья Варламов"
+            ],
+            "hypothesis": "Вчера и Лиа Варламов созвонился с Екатериной Романовой Михаилом Кузнецовым."
+          },
+          {
+            "id": "name03",
+            "hits": [
+              "Сергей Брин"
+            ],
+            "misses": [
+              "Николай Свиридов",
+              "Мария Захарова"
+            ],
+            "hypothesis": "На встречи выступали Сергей Брин, Николай Сверидов и Марья Захарова."
+          },
+          {
+            "id": "name04",
+            "hits": [],
+            "misses": [
+              "Артёмом Ковалёвым",
+              "Юлией Соловьёвой",
+              "Фёдором Достоевским"
+            ],
+            "hypothesis": "Мы обсуждали проект с Артемом Кавалёвым, Юлии Соловьёвый Фёдром Достоевским."
+          },
+          {
+            "id": "name05",
+            "hits": [
+              "Нижний Новгород"
+            ],
+            "misses": [
+              "Йошкар-Олу",
+              "Петропавловск-Камчатский"
+            ],
+            "hypothesis": "Сначала поедем нижний новгород, затем посетим лишь\nкоролую петроповлов с комчатский."
+          }
+        ]
+      },
+      "code_switch": {
+        "matched": 3,
+        "total": 22,
+        "samples": [
+          {
+            "id": "mix01",
+            "hits": [],
+            "misses": [
+              "SwiftUI",
+              "Task",
+              "async await"
+            ],
+            "hypothesis": "Взади в TUI я использую теской синтывает, чтобы не блокировать\nглавный поток."
+          },
+          {
+            "id": "mix02",
+            "hits": [
+              "Android SDK"
+            ],
+            "misses": [
+              "GitHub Actions",
+              "Gradle"
+            ],
+            "hypothesis": "в гитхап экшенс-борка упала, потому что Гредл не нашел Android SDK."
+          },
+          {
+            "id": "mix03",
+            "hits": [],
+            "misses": [
+              "TinyASR",
+              "Whisper",
+              "timestamps"
+            ],
+            "hypothesis": "Для распознавания речи с ровним тайна я и я с Арвиспер, сохраним таймстым\nдля каждого слова."
+          },
+          {
+            "id": "mix04",
+            "hits": [],
+            "misses": [
+              "pull request",
+              "memory leak",
+              "race condition",
+              "timeout"
+            ],
+            "hypothesis": "В новом полриквест проверь моему релик, Рейскан Дишине обработку Таймout."
+          },
+          {
+            "id": "mix05",
+            "hits": [
+              "Kotlin"
+            ],
+            "misses": [
+              "Apple Metal",
+              "Jetpack Compose",
+              "Python"
+            ],
+            "hypothesis": "Я используя пил-метle, Kotlin, Jet PICT-MPOS и писын в разных проектах."
+          },
+          {
+            "id": "mix06",
+            "hits": [
+              "Xcode"
+            ],
+            "misses": [
+              "unit tests",
+              "benchmark",
+              "build",
+              "TestFlight"
+            ],
+            "hypothesis": "Разработчик запустил юнит тест с через Xcode, записал Бенчморкет правил\nбилт в тест Flight."
+          }
+        ]
+      }
+    },
+    "ggml-small-q5_1": {
+      "names": {
+        "matched": 12,
+        "total": 14,
+        "samples": [
+          {
+            "id": "name01",
+            "hits": [
+              "Александр Сергеевич Пушкин",
+              "Анну Андреевну Ахматову"
+            ],
+            "misses": [],
+            "hypothesis": "Александр Сергеевич Пушкин встретил Анну Андреевну\nАхматову у здания библиотеки."
+          },
+          {
+            "id": "name02",
+            "hits": [
+              "Илья Варламов",
+              "Екатериной Романовой",
+              "Михаилом Кузнецовым"
+            ],
+            "misses": [],
+            "hypothesis": "Вчера Илья Варламов созвонился с Екатериной Романовой\nМихаилом Кузнецовым."
+          },
+          {
+            "id": "name03",
+            "hits": [
+              "Сергей Брин",
+              "Мария Захарова"
+            ],
+            "misses": [
+              "Николай Свиридов"
+            ],
+            "hypothesis": "На встрече выступали Сергей Брин, Николай Сверидов\nи Мария Захарова."
+          },
+          {
+            "id": "name04",
+            "hits": [
+              "Артёмом Ковалёвым",
+              "Юлией Соловьёвой",
+              "Фёдором Достоевским"
+            ],
+            "misses": [],
+            "hypothesis": "Мы обсуждали проект с Артемом Ковалевым, Юлией Соловьевой\nи Фёдором Достоевским."
+          },
+          {
+            "id": "name05",
+            "hits": [
+              "Нижний Новгород",
+              "Петропавловск-Камчатский"
+            ],
+            "misses": [
+              "Йошкар-Олу"
+            ],
+            "hypothesis": "Сначала поедем в Нижний Новгород, затем посетим и Шкаралу\nи Петропавловск-Камчатский."
+          }
+        ]
+      },
+      "code_switch": {
+        "matched": 8,
+        "total": 22,
+        "samples": [
+          {
+            "id": "mix01",
+            "hits": [],
+            "misses": [
+              "SwiftUI",
+              "Task",
+              "async await"
+            ],
+            "hypothesis": "в ZIFT UI я использую tsync-weight, чтобы не блокировать главный поток."
+          },
+          {
+            "id": "mix02",
+            "hits": [
+              "GitHub Actions"
+            ],
+            "misses": [
+              "Gradle",
+              "Android SDK"
+            ],
+            "hypothesis": "в GitHub Actions сборка упала, потому что Градыл не нашел\nAndroid и SDK."
+          },
+          {
+            "id": "mix03",
+            "hits": [],
+            "misses": [
+              "TinyASR",
+              "Whisper",
+              "timestamps"
+            ],
+            "hypothesis": "Для распознавания речи сравним тайной ISR и Виспер, сохраним\nтаймстмпс для каждого слова."
+          },
+          {
+            "id": "mix04",
+            "hits": [],
+            "misses": [
+              "pull request",
+              "memory leak",
+              "race condition",
+              "timeout"
+            ],
+            "hypothesis": "В новом пул реквест проверь моему релик рейс-кондишену\nи обработку тайм-аут."
+          },
+          {
+            "id": "mix05",
+            "hits": [
+              "Apple Metal",
+              "Kotlin",
+              "Jetpack Compose"
+            ],
+            "misses": [
+              "Python"
+            ],
+            "hypothesis": "я использую Apple Metal, Kotlin, Jetpack Compose и PCN в разных проектах."
+          },
+          {
+            "id": "mix06",
+            "hits": [
+              "Xcode",
+              "benchmark",
+              "build",
+              "TestFlight"
+            ],
+            "misses": [
+              "unit tests"
+            ],
+            "hypothesis": "Разработчик запустил UnitTests через Xcode, записал Benchmark и отправил Build в TestFlight."
+          }
+        ]
+      }
+    }
+  },
+  "whisper-default.json": {
+    "ggml-tiny": {
+      "names": {
+        "matched": 4,
+        "total": 14,
+        "samples": [
+          {
+            "id": "name01",
+            "hits": [
+              "Александр Сергеевич Пушкин"
+            ],
+            "misses": [
+              "Анну Андреевну Ахматову"
+            ],
+            "hypothesis": "Александр Сергеевич Пушкин встретил Анну Андрей Ивнахматого\nУсдания Библиотеки."
+          },
+          {
+            "id": "name02",
+            "hits": [
+              "Екатериной Романовой",
+              "Михаилом Кузнецовым"
+            ],
+            "misses": [
+              "Илья Варламов"
+            ],
+            "hypothesis": "Вчера и Леавар Ламов созвонился с Екатериной Романовой Михаилом Кузнецовым."
+          },
+          {
+            "id": "name03",
+            "hits": [
+              "Сергей Брин"
+            ],
+            "misses": [
+              "Николай Свиридов",
+              "Мария Захарова"
+            ],
+            "hypothesis": "На встрече выступали Сергей Брин, Николай Сверидов и Марья Захарова."
+          },
+          {
+            "id": "name04",
+            "hits": [],
+            "misses": [
+              "Артёмом Ковалёвым",
+              "Юлией Соловьёвой",
+              "Фёдором Достоевским"
+            ],
+            "hypothesis": "Мы обсуждали проект с Артемом Кавалёвым, Юлии Соловьёвый Фёдром Достоевским."
+          },
+          {
+            "id": "name05",
+            "hits": [],
+            "misses": [
+              "Нижний Новгород",
+              "Йошкар-Олу",
+              "Петропавловск-Камчатский"
+            ],
+            "hypothesis": "Сначала поедем в нижний нов город, затем посетим лишь\nкоролую Петропавловск Комчатский."
+          }
+        ]
+      },
+      "code_switch": {
+        "matched": 1,
+        "total": 22,
+        "samples": [
+          {
+            "id": "mix01",
+            "hits": [],
+            "misses": [
+              "SwiftUI",
+              "Task",
+              "async await"
+            ],
+            "hypothesis": "Взади в TUI я использую теской синтогоит, чтобы не блокировать\nглавный поток."
+          },
+          {
+            "id": "mix02",
+            "hits": [
+              "Android SDK"
+            ],
+            "misses": [
+              "GitHub Actions",
+              "Gradle"
+            ],
+            "hypothesis": "в гитхап экшенс-борка упала, потому что уградил не\nнашел Android SDK."
+          },
+          {
+            "id": "mix03",
+            "hits": [],
+            "misses": [
+              "TinyASR",
+              "Whisper",
+              "timestamps"
+            ],
+            "hypothesis": "Для распознавания речи сравним тайная яяя САР виспер, сохраним таймстым\nдля каждого слова."
+          },
+          {
+            "id": "mix04",
+            "hits": [],
+            "misses": [
+              "pull request",
+              "memory leak",
+              "race condition",
+              "timeout"
+            ],
+            "hypothesis": "В новом полриквест проверим моему релик, Рейскан Дишине обработку Таймout."
+          },
+          {
+            "id": "mix05",
+            "hits": [],
+            "misses": [
+              "Apple Metal",
+              "Kotlin",
+              "Jetpack Compose",
+              "Python"
+            ],
+            "hypothesis": "Я используя пилметил, котлин, jet-пыктым поусеписен в разных проектов."
+          },
+          {
+            "id": "mix06",
+            "hits": [],
+            "misses": [
+              "unit tests",
+              "Xcode",
+              "benchmark",
+              "build",
+              "TestFlight"
+            ],
+            "hypothesis": "Разработчик запустил юнит тест с через X-Code, записал Бенчморкет Правил Билт в тест Flight."
+          }
+        ]
+      }
+    },
+    "ggml-small-q5_1": {
+      "names": {
+        "matched": 12,
+        "total": 14,
+        "samples": [
+          {
+            "id": "name01",
+            "hits": [
+              "Александр Сергеевич Пушкин",
+              "Анну Андреевну Ахматову"
+            ],
+            "misses": [],
+            "hypothesis": "Александр Сергеевич Пушкин встретил Анну Андреевну\nАхматову издание библиотеки."
+          },
+          {
+            "id": "name02",
+            "hits": [
+              "Илья Варламов",
+              "Екатериной Романовой",
+              "Михаилом Кузнецовым"
+            ],
+            "misses": [],
+            "hypothesis": "Вчера Илья Варламов созвонился с Екатериной Романовой\nМихаилом Кузнецовым."
+          },
+          {
+            "id": "name03",
+            "hits": [
+              "Сергей Брин",
+              "Николай Свиридов",
+              "Мария Захарова"
+            ],
+            "misses": [],
+            "hypothesis": "На встрече выступали Сергей Брин, Николай Свиридов\nи Мария Захарова."
+          },
+          {
+            "id": "name04",
+            "hits": [
+              "Артёмом Ковалёвым",
+              "Фёдором Достоевским"
+            ],
+            "misses": [
+              "Юлией Соловьёвой"
+            ],
+            "hypothesis": "Мы обсуждали проект с Артемом Ковалевым, Юлией Соловьева и Фёдором Достоевским."
+          },
+          {
+            "id": "name05",
+            "hits": [
+              "Нижний Новгород",
+              "Петропавловск-Камчатский"
+            ],
+            "misses": [
+              "Йошкар-Олу"
+            ],
+            "hypothesis": "Сначала поедем в Нижний Новгород, затем посетим ежкоролу\nи Петропавловск-Камчатский."
+          }
+        ]
+      },
+      "code_switch": {
+        "matched": 13,
+        "total": 22,
+        "samples": [
+          {
+            "id": "mix01",
+            "hits": [],
+            "misses": [
+              "SwiftUI",
+              "Task",
+              "async await"
+            ],
+            "hypothesis": "В ZIFT UI я использую теской SYNCOV8, чтобы не блокировать главный поток."
+          },
+          {
+            "id": "mix02",
+            "hits": [
+              "GitHub Actions",
+              "Gradle"
+            ],
+            "misses": [
+              "Android SDK"
+            ],
+            "hypothesis": "В GitHub actions сборка упала, потому что Gradle не нашел Android и SDK."
+          },
+          {
+            "id": "mix03",
+            "hits": [],
+            "misses": [
+              "TinyASR",
+              "Whisper",
+              "timestamps"
+            ],
+            "hypothesis": "Для распознавания речи сравним тайной ISR и виспер, сохраним\nтаймстмпс для каждого слова."
+          },
+          {
+            "id": "mix04",
+            "hits": [
+              "pull request",
+              "race condition",
+              "timeout"
+            ],
+            "misses": [
+              "memory leak"
+            ],
+            "hypothesis": "В новом Pull Request проверь моему релик, Race Condition и обработку Timeout."
+          },
+          {
+            "id": "mix05",
+            "hits": [
+              "Apple Metal",
+              "Kotlin",
+              "Jetpack Compose"
+            ],
+            "misses": [
+              "Python"
+            ],
+            "hypothesis": "Я использую Apple Metal, Kotlin, Jetpack Compose и Pson в разных проектах."
+          },
+          {
+            "id": "mix06",
+            "hits": [
+              "unit tests",
+              "Xcode",
+              "benchmark",
+              "build",
+              "TestFlight"
+            ],
+            "misses": [],
+            "hypothesis": "Разработчик запустил Unit Tests через Xcode, записал Benchmark и отправил Build в TestFlight."
+          }
+        ]
+      }
+    }
+  }
+}
